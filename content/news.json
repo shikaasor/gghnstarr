@@ -374,6 +374,160 @@
     "doi": "10.1080/21505594.2026.2664989"
   },
   {
+    "id": "43158517",
+    "source": "PubMed",
+    "title": "Carbapenemase genes and virulence-associated loci in public bacterial genomes from Türkiye",
+    "authors": "Oryasin E et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "Lett Appl Microbiol",
+    "abstract": "Public bacterial genomes from T&#xfc;rkiye have not been summarized across species while controlling for species identity, redundancy and provenance. We re-analyzed 2,699 GenBank assemblies with one pipeline: ANI species verification, AMRFinderPlus with curated exclusion of intrinsic genes, exact-profile sequence typing, Kleborate and Mash-based removal of near-identical genomes. Three of 114 BioSample owners supplied 58.9% of genomes. Among near-identical-genome clusters (one representative each), 68.6% of 283 K. pneumoniae clusters (589 genomes) and 93.7% of 127 A. baumannii clusters (177 genomes) carried an acquired carbapenemase (mainly OXA-48-like, NDM and KPC; OXA-23). ST2096, a locally prominent lineage that is not an international high-risk clone, was the largest K. pneumoniae lineage by genomes (141 genomes, 122 from two owners; 29 clusters; blaOXA-232 in 133 genomes); 18 of 29 ST2096 clusters carried blaOXA-232 with an intact aerobactin locus. ST307 carried blaKPC, ST101 and ST14 blaOXA-48-like and/or blaNDM, and A. baumannii ST2 blaOXA-23. Carbapenemase proportions ranged from 57 to 72% in K. pneumoniae across clustering settings, and lineage rankings depended on thresholds, projects and owners. All findings are genotypic predictions for deposited genomes, not national prevalence.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158517/",
+    "doi": "10.1093/lambio/ovag116"
+  },
+  {
+    "id": "43158501",
+    "source": "PubMed",
+    "title": "Comparison of bacterial and antibiotic resistance gene profiles among bioaerosols found in pig confinement buildings and their surrounding environment",
+    "authors": "Khalloufi A et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "Appl Environ Microbiol",
+    "abstract": "Research on antimicrobial resistance (AMR) has often ignored the dynamic exchange of bacteria and antibiotic resistance genes (ARGs) across environments. Recent work highlights the role of bioaerosols from livestock buildings in spreading ARGs over long distances. Air in such facilities is contaminated, posing growing health risks as farms expand. This study investigated bioaerosols from swine confinement buildings (SCBs) in Qu&#xe9;bec, Canada, characterizing their bacterial and ARG profiles and assessing fan exhaust sampling as a monitoring method. Air from eight SCBs was sampled inside, at the fan exhaust, and at a distance of 1 km downwind. The concentration of particulate matter (PM) was measured, and total DNA was extracted. Total airborne bacteria and abundance of 33 ARGs and three mobile genetic elements (MGEs) were quantified, and the bacterial profile of the recovered bioaerosols was characterized. PM and bacterial concentrations were highest inside SCBs, slightly lower at the fan exhaust, and lowest 1 km downwind. Sampling location significantly influenced all PM fractions and bacterial levels, while antibiotic use on farms had no measurable effect on bacterial or ARG abundances. ARGs for tetracycline and macrolide resistance, along with MGE-associated genes, were most abundant inside and at the exhaust (up to 10&#x2077; copies/m&#xb3;). Bacterial communities were similar indoors and at the exhaust but became more diverse and distinct 1 km downwind. This study highlights how intensive livestock farming can contribute to the spread of bioaerosols carrying PM and ARGs, underscoring the need for judicious antibiotic use.IMPORTANCEThis study shows that air coming from swine confinement buildings can carry bacteria and antibiotic-resistance genes into the surrounding environment. By comparing air inside, at the exhaust fans, and 1 km downwind of these farms, we demonstrated that swine confinement buildings release large amounts of particles and resistant bacteria, which then disperse and mix with local microbial communities. The findings highlight that fan exhaust sampling is a useful, practical way to monitor what swine farms emit. More broadly, this work underscores that livestock operations are not closed systems, so what happens inside can affect air quality and microbial exposure outside. Understanding these airborne pathways is important for managing antimicrobial resistance and for guiding policies that promote responsible antibiotic use in agriculture.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158501/",
+    "doi": "10.1128/aem.01238-26"
+  },
+  {
+    "id": "43158495",
+    "source": "PubMed",
+    "title": "mGem: Infection-conditioned bacterial metabolic states-linking the infectious microenvironment to antibiotic response",
+    "authors": "Christensen MH et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "mBio",
+    "abstract": "Bacteria behave differently in host environments than under standardized laboratory conditions. In chronic infections, pathogens may remain antibiotic-susceptibleyet fail to respond to treatment, indicating that reversible, non-genetic physiological states contribute to treatment failure. Here, we focus on infection-conditioned bacterial metabolic states shaped by local constraints, including oxygen availability, nutrient composition, pH, redox stress, and host-derived pressures. These states are not fixed categories but dynamic physiological configurations linking the infectious microenvironment, bacterial metabolism, and antibiotic responsiveness. In cystic fibrosis lung disease, prosthetic joint infection, and osteomyelitis, bacteria may occupy metabolically constrained states associated with reduced growth, altered respiration, and increased antibiotic tolerance without genetic resistance. An infection-conditioned metabolic-state perspective may therefore help explain why standard susceptibility testing fails to predict treatment outcomesand support more physiologically relevant models, improved interpretation of susceptibility data, and therapeutic strategies better aligned with infection biology.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158495/",
+    "doi": "10.1128/mbio.02760-26"
+  },
+  {
+    "id": "43158477",
+    "source": "PubMed",
+    "title": "Tolerance to nitrofurans in Escherichia coli is impacted by single-cell chromosome copy number",
+    "authors": "Buvarp EM et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "mSphere",
+    "abstract": "The number of chromosome copies (#Chr) contained in individualcan vary within isogenic populations, and it has been shown previously that #Chr is a phenotypic variable that influences tolerance to fluoroquinolone (FQ) antibiotics. Bacteria with two copies of the chromosome (2Chr) had significantly higher tolerance to FQs compared to cells with only one copy (1Chr), and this difference was found to depend on homologous recombination machinery for the repair of DNA double-strand breaks (DSBs). To determine whether that phenomenon applies to other antibiotics, we examined the role of #Chr in tolerance to nitrofurans. We found that cells with 2Chr were significantly more tolerant to nitrofurans than cells with 1Chr, and that the survival difference depended on homologous recombination machinery for the repair of single-strand gaps (SSGs) and DSBs. We observed that this phenomenon was conserved with a uropathogenic(UPEC) isolate, UTI89, and present in situations where nitrofuran activity was potentiated by metabolites. These results show that the role of #Chr in antibiotic tolerance goes beyond a single antibiotic class and thereby underscores the potential of #Chr as a target of interest for antibiotic adjuvants. Tolerance to antibiotics refers to when bacteria die more slowly from treatment than susceptible standards. The longer time it takes to kill antibiotic-tolerant bacteria can leave some bacteria surviving treatment, giving them an opportunity to cause a relapsing infection. Further, antibiotic tolerance has been found to be a stepping stone to antibiotic resistance. To address antibiotic treatment failure, understanding the mechanisms that bacteria use to tolerate antibiotics will be informative. Here, we found that the number of chromosome copies contained in individualinfluenced their tolerance to nitrofurans, of which nitrofurantoin is used as a first-line treatment for urinary tract infections. Specifically,with one copy of their chromosome were less tolerant to nitrofurans than those with two copies, because bacteria with two chromosome copies could use homologous recombination to repair nitrofuran-induced DNA damage. This knowledge could eventually lead to new treatments that reduce tolerance to nitrofurans.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158477/",
+    "doi": "10.1128/msphere.00678-26"
+  },
+  {
+    "id": "43158468",
+    "source": "PubMed",
+    "title": "Course-based research experience (CURE) in microbiology shifted community college and university students' identities toward seeing themselves as contributors to science and as STEM professionals",
+    "authors": "Okochi C et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "J Microbiol Biol Educ",
+    "abstract": "Course-based undergraduate research experiences (CUREs) are designed to engage students in collaboration, iteration, and discovery while investigating a topic of relevance beyond the classroom and expand student access to valuable research experience by bringing the scientific process into college courses. In this study, we explored how a microbiology CURE developed through a collaboration between instructors at a research-intensive university and a community college impacted students' self-efficacy, science identity,, and career plans. The CURE was taught in a geomicrobiology course at the University of Colorado Boulder, while an adapted version was integrated into the lab component of an existing microbiology course at Red Rocks Community College that primarily serves students preparing for careers in healthcare. The curriculum modified from the Small World Initiative focuses on building students' understanding of antibiotic resistance and guides students to screen novel soil bacteria for the production of antibiotics and finally situates their findings in the broader context of the antibiotic resistance crisis. After the completion of the research throughout the course, community college and university students reported an increase in self-efficacy and a stronger sense of science identity, as well as a shift in self-perception, seeing themselves as contributors to science knowledge and as science, engineering, technology, and math (STEM) professionals. Implications for instruction, cross-institutional collaboration, and science identity development for healthcare students are discussed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158468/",
+    "doi": "10.1128/jmbe.00247-26"
+  },
+  {
+    "id": "43125461",
+    "source": "PubMed",
+    "title": "Self-Assembling Peptide Materials for the Treatment of Infectious and Biofilm-Related Diseases",
+    "authors": "Canales CSC et al.",
+    "publishedDate": "2026-12-09",
+    "journal": "Nano Lett",
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125461/",
+    "doi": "10.1021/acs.nanolett.6c03464"
+  },
+  {
+    "id": "43158080",
+    "source": "PubMed",
+    "title": "Azithromycin treatment failure in Neisseria gonorrhoeae Infection in a β-Lactam-Allergic Patient: Molecular Characterization and Phenotypic Changes Pre- and Post-Therapy",
+    "authors": "Sánchez-Ramos D et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Sex Transm Dis",
+    "abstract": "Management of Neisseria gonorrhoeae infection in patients with &#x3b2;-lactam allergy remains challenging. We describe a case of recurrent gonococcal urethritis following azithromycin monotherapy, with molecular analysis confirming the same ST7822 strain and an increased azithromycin MIC, highlighting the limitations of azithromycin monotherapy and the need to verify &#x3b2;-lactam allergy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158080/",
+    "doi": "10.1097/OLQ.0000000000002473"
+  },
+  {
+    "id": "43155174",
+    "source": "PubMed",
+    "title": "Gram-negative bacteria and antimicrobial susceptibility in early-onset sepsis evaluation: national cross-sectional analysis, Israel, 2013-2022",
+    "authors": "Binyaminy B et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Pediatr Res",
+    "abstract": "Antimicrobial resistant (AMR) Gram-negative bacteria (GNB) challenge standard empirical treatments for early-onset sepsis (EOS). We characterized GNB distribution and susceptibility among newborns with suspected EOS over a decade. We analyzed GNB isolates from sterile body fluids (days 0-3) in 30 Israeli hospitals (2013-2022), by day-of-life, gestational age, sex, and antimicrobial susceptibility. A medical records substudy was conducted to assess the risk factors for multiple AMR Escherichia coli (E. coli) and Klebsiella pneumoniae (K. pneumoniae) cases. Among 548 GNB, E. coli (66.1%) and K. pneumoniae (12.4%) predominated. Highest GNB burden occurred on day 0 and among preterm newborns. Gentamicin non-susceptibility affected 12.5% of E. coli and 25.4% of K. pneumoniae isolates, with minimal amikacin non-susceptibility. Cefotaxime/ceftriaxone non-susceptibility affected 10.4% of E. coli and 41.5% of K. pneumoniae isolates. Non-susceptibility to ampicillin-gentamicin and ampicillin-gentamicin-cefotaxime/ceftriaxone combinations affected 11.7% and 3.9% of E. coli and 25.0% and 22.4% of K. pneumoniae isolates, respectively. While AMR to multiple antibiotics was more frequent following vaginal delivery or antimicrobial exposure in pregnancy, these differences were not statistically significant. The non-susceptibility to EOS empirical antibiotic combinations detected in this study requires vigilant surveillance and cautious updating of empirical protocols. Antimicrobial resistance in Gram-negative bacteria (GNB) increasingly challenges standard empirical treatment for early-onset sepsis (EOS). This national study identified concerning GNB resistance to commonly used EOS empirical antibiotics, both individually and in combination. This national surveillance study encompasses a full decade, while providing one of the most extensive retrospective analyses. Our findings highlight the need to balance several measures simultaneously: maintaining vigilant susceptibility monitoring for EOS GNB, revising preventive strategies, identifying alternative empirical regimens, and determining the necessity, timing, clinical context, and target neonatal populations for empirical antibiotic protocol updates.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155174/",
+    "doi": "10.1038/s41390-026-05609-w"
+  },
+  {
+    "id": "43155052",
+    "source": "PubMed",
+    "title": "Conjugation promotes allele segregation in multicopy plasmids",
+    "authors": "Hartmann LM et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Nat Commun",
+    "abstract": "Plasmids reside within prokaryotic cells in multiple copies and can spread horizontally between hosts. Their multicopy nature enables intracellular allele diversity (heteroplasmy), and their segregation depends on the modes of plasmid replication and partition. Horizontal plasmid transfer has the potential to alter plasmid allele composition, however its impact on plasmid allele dynamics remains poorly understood. Here, we show that conjugative plasmid transfer accelerates the segregation of plasmid heteroplasmy by promoting the emergence of homoplasmic hosts. Using a quantitative experimental system to track plasmid allele dynamics in Acinetobacter baylyi under non-selective conditions, we followed the fate of a novel antibiotic resistance allele introduced into an ancestral donor population. While alleles in heteroplasmic donors segregated over time, conjugation produced almost only homoplasmic recipients whose allele composition closely mirrored that of the donor pool. Heteroplasmic recipients were rare and arose primarily from multiple plasmid transfer events prior to plasmid establishment. A mathematical model calibrated to the experimental setup predicts that conjugation accelerates plasmid allele segregation, with effects scaling with plasmid copy number and conjugation frequency. Our findings identify horizontal plasmid transfer as a previously unrecognized segregation pathway shaping the evolution of mobile genetic elements.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155052/",
+    "doi": "10.1038/s41467-026-79454-0"
+  },
+  {
+    "id": "43154504",
+    "source": "PubMed",
+    "title": "β-strand ligand disables multidrug efflux via interception of TolC biogenesis",
+    "authors": "Sukthankar PR et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "J Biol Chem",
+    "abstract": "Antibiotic resistance in Gram-negative bacteria is frequently driven by multidrug efflux systems that limit intracellular drug accumulation, yet strategies to disable multidrug efflux systems remain limited. The homotrimeric outer-membrane channel TolC serves as a mix-and-match outer membrane pore for multiple efflux transporters, enabling export of chemically diverse substrates such as antibiotics, antimicrobial peptides, biocides, disinfectants, toxins and dyes. Because numerous transporters use TolC, disrupting its assembly could simultaneously impair multiple efflux pathways. Guided by the structural architecture of the TolC &#x3b2;-barrel, we engineered &#x3b2;1245, a minimal 101-residue &#x3b2;-strand ligand derived from the outer-membrane &#x3b2;-barrel strands of TolC to disrupt trimeric TolC assembly. &#x3b2;1245when endogenously expressed in the presence of TolC in E. coli abolished efflux and potentiated multiple antibiotics to susceptibility levels comparable to that of a TolC deletion strain. Biochemical analyses detected &#x3b2;1245complexes consistent with mixed TolC oligomer formation. These observations support a dominant-negative mechanism in which &#x3b2;-strand complementation during assembly produces efflux-inactive channels. Together, the results identify TolC &#x3b2;-barrel assembly as a vulnerable stage in efflux biogenesis and support minimal &#x3b2;-strand ligands as dominant-negative interceptors of outer-membrane efflux channel assembly.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154504/",
+    "doi": "10.1016/j.jbc.2026.113823"
+  },
+  {
+    "id": "43154467",
+    "source": "PubMed",
+    "title": "Antimicrobial Resistance Trends and Phenotypic Patterns of Ureaplasma urealyticum and Mycoplasma hominis in the Urogenital Tract, 2018-2025: A Retrospective Single-Center Study",
+    "authors": "Lu D et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "J Glob Antimicrob Resist",
+    "abstract": "Urogenital Ureaplasma urealyticum (UU) and Mycoplasma hominis (MH) are common, especially among women of reproductive age; yet long-term Chinese AMR surveillance remains limited, hampering empirical treatment. A retrospective analysis of 7,408 Mycoplasma isolates (7,353 patients) from positive urogenital cultures (2018-2025, single center) was conducted. Species identification and susceptibility used a commercial kit per the manufacturer; temporal trends across 12 antibiotics were tested by Cochran-Armitage, and resistance phenotypes by hierarchical clustering (Jaccard co-resistance; Ward). MH showed very high macrolide resistance (>88%), whereas tetracyclines and josamycin retained &#x2265;89% susceptibility in both species. Cochran-Armitage testing revealed a significant decline in UU macrolide resistance (P<0.001) and a marked rise in sparfloxacin resistance (P<0.001). Clustering grouped the four macrolides into one co-resistance cluster and tetracyclines into a low-resistance clade; UU resolved into five phenotypic clusters (largest 31.1% fully susceptible), while 93.6% of MH isolates fell into macrolide-resistant clusters. Multi-agent resistance (&#x2265;2 agents) was 56.5% (UU) versus 95.9% (MH); MDR (Magiorakos-inspired, R-only, &#x2265;3 classes) was 28.2% (UU) and 20.3% (MH). Tetracyclines and josamycin retain high susceptibility and form a limited number of class-driven clusters, supporting their preferential use pending susceptibility testing. The divergent resistance trends and the near-uniform multidrug-resistant structure of MH underscore the need for species-specific treatment guided by continuous regional surveillance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154467/",
+    "doi": "10.1016/j.jgar.2026.11.018"
+  },
+  {
+    "id": "43153777",
+    "source": "PubMed",
+    "title": "Knowledge, attitudes and practices on antibiotic use and antimicrobial resistance among MBBS students in Kerala",
+    "authors": "Anand RS et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Indian J Med Microbiol",
+    "abstract": "Antimicrobial resistance (AMR) is a significant issue which results in treatment failure and the development and emergence of multidrug-resistant organisms. This leads to extended morbidity rates, high levels of mortality and increased cost of healthcare. As future prescribers, medical students are instrumental in the fight against this global health threat, although there are still gaps in their knowledge and practices. This study evaluates the KAP of antimicrobial use and AMR in MBBS students in Kerala with the aim of implementing the necessary educational enhancements. A cross-sectional, questionnaire-based survey was conducted between October 2025 and March 2026 among 766 MBBS students and interns from several medical colleges across Kerala. A validated KAP questionnaire was used. Data were analyzed using descriptive statistics, chi-square test, and correlation analysis, with significance set at p&#x202f;<&#x202f;0.05. The study involved 766 participants and revealed a significant improvement in knowledge, with mean scores significantly increasing from Phase I (9.45&#x202f;&#xb1;&#x202f;2.41) to Internship (12.08&#x202f;&#xb1;&#x202f;1.43). Participants consistently maintained a positive attitude throughout all phases of the study. Interestingly, practice scores reached their highest point during Phase III Part I, averaging 9.96&#x202f;&#xb1;&#x202f;1.68, before stabilizing. Weak positive correlations were observed between knowledge, attitude, and practice domains even though the relationships were statistically significant (p&#x202f;<&#x202f;0.001) indicating that just having strong theoretical knowledge doesn't necessarily translate into responsible clinical behavior. Despite better understanding and positive attitudes, a significant gap still exists in turning theoretical learning into consistent clinical behavior. These results indicate that current teaching methods do not adequately impact real-world situations. As a result, medical programs need to focus on building practical skills and professional habits. This focus will help future prescribers effectively fight antimicrobial resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153777/",
+    "doi": "10.1016/j.ijmmb.2026.101336"
+  },
+  {
+    "id": "43153090",
+    "source": "PubMed",
+    "title": "Harnessing bacteriophages: a new era in antibacterial therapy and biotechnology",
+    "authors": "Umar M et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Folia Microbiol (Praha)",
+    "abstract": "Bacteriophages, the most abundant biological entities on Earth, play critical roles in bacterial regulation and are increasingly explored as innovative tools in medicine and biotechnology. Their ability to specifically target bacterial strains has inspired novel applications, including biofilm eradication, pathogen detection, and phage display technology. In light of rising antibiotic resistance, phages are being re-evaluated as viable alternatives to traditional therapies, particularly for treating multidrug-resistant infections and biofilm-associated complications. Phage enzymes such as lysins and depolymerases exhibit strong antibiofilm activities by degrading extracellular matrices and lysing dormant persister cells. Additionally, engineered phages are being utilized for rapid and specific pathogen detection through reporter systems and biosensors. Phage display further enhances drug discovery by enabling the identification of peptides or antibodies with high affinity for disease-specific targets. Phage-based strategies demonstrate promising therapeutic potential, but they have some limitations, such as narrow host range, regulatory hurdles, and risk of horizontal gene transfer. This review highlights the medical relevance and biotechnological versatility of bacteriophages, advocating for their broader adoption to address current healthcare challenges.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153090/",
+    "doi": "10.1007/s12223-026-01643-7"
+  },
+  {
+    "id": "43152945",
+    "source": "PubMed",
+    "title": "Correction: Bacterial etiology and antimicrobial resistance patterns of urinary tract infections in Beni Mellal, Morocco",
+    "authors": "Hnini R et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "Braz J Microbiol",
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152945/",
+    "doi": "10.1007/s42770-026-02173-7"
+  },
+  {
     "id": "43152686",
     "source": "PubMed",
     "title": "Effects of Phage 474 × 1 and ε-Polylysine on Controlling Vibrio parahaemolyticus and Its Biofilms",
@@ -471,6 +625,16 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43125060/",
     "doi": "10.1021/acs.est.6c06125"
+  },
+  {
+    "id": "2612.13310",
+    "source": "arXiv",
+    "title": "Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules",
+    "authors": "Maarten R. Dobbelaere et al.",
+    "publishedDate": "2026-12-08",
+    "journal": "cs.LG",
+    "abstract": "Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. Designing them to degrade in the environment requires an estimate of biodegradability before synthesis. However, existing in silico tools are not accurate enough. Here, we show that the chemical knowledge of large language models (LLMs) can be transferred into a graph neural network that predicts ready biodegradability in the closed-bottle test (OECD 301D) from molecular structure alone. The network learns to reproduce LLM-written descriptions of 115,000 molecules and is fine-tuned on closed-bottle data of 623 compounds. In cross-validation, the distilled model ranked compounds as well as an LLM prompted directly, with about a third of its false positives. On unseen scaffolds, it recognized 51% of the readily biodegradable compounds, against 37% for a network trained without the descriptions. Of 50 pharmaceuticals excluded from training, it classified 76% correctly, including 14 of the 15 it predicted readily biodegradable, and 88% of the 16 that passed three reliability checks. Among 2.66 million screened molecules, 1.8% were predicted readily biodegradable, and only 1.3% resembled a training compound. With its reliability checks and a biodegradability atlas, the model can help prioritize candidates for testing in Safe and Sustainable by Design.",
+    "url": "https://arxiv.org/abs/2612.13310"
   },
   {
     "id": "43124924",
@@ -704,6 +868,28 @@
     "doi": "10.1080/14786419.2026.2768912"
   },
   {
+    "id": "43153839",
+    "source": "PubMed",
+    "title": "Experimental evidence and influential factors of horizontal gene transfer under simulated aerosol conditions",
+    "authors": "Chen Y et al.",
+    "publishedDate": "2026-12-05",
+    "journal": "J Hazard Mater",
+    "abstract": "Horizontal gene transfer (HGT) serves as a mechanism underlying environmental propagation of antimicrobial resistance genes (ARGs). As carriers of microorganisms and ARGs, aerosol acts as an medium for their cross-media transmission and long-distance transport. Studies focus on aerosol-associated ARG abundance and diversity, while evidence confirming HGT occurrence in aerosols remains lacking. This gap may underestimate bioaerosols' contribution to ARG dissemination. In this study, we provide strong experimental evidence that Acinetobacter baylyi ADP1 can acquire plasmid DNA through natural transformation following joint exposure of recipient cells and plasmid DNA under simulated aerosol conditions. HGT efficiency in aerosols depended on plasmid type, and the kanamycin-resistance plasmid pBAV1K-T5-KanR exhibited higher transformation efficiency (maximal 11.96&#x202f;&#xb1;&#x202f;0.84&#x202f;&#xd7;10) than the ampicillin-resistance plasmid pUC57-AmpR (maximal 2.54&#x202f;&#xb1;&#x202f;0.19&#x202f;&#xd7;10). Optimal conditions for aerosol HGT were a recipient cell content of 5&#x202f;&#xd7;&#x202f;10CFU/mL in source liquid (2.5&#x202f;&#xd7;10CFU/min aerosol), plasmid-to-cell ratio of 1000:1, PMlevel of 6.0&#x202f;mg/mand temperature of 30&#xb0;C. A collision-calibrated model suggested natural transformation could occur in aerosols under simulated scenarios. These findings suggest that aerosols may act not merely as passive ARG carriers but also as transient microenvironments supporting natural transformation, highlighting a potential pathway for airborne ARG propagation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153839/",
+    "doi": "10.1016/j.jhazmat.2026.144456"
+  },
+  {
+    "id": "43153063",
+    "source": "PubMed",
+    "title": "Nanopore-based 16 S rRNA gene amplicon sequencing of periodontitis and evaluation of rosemary extract",
+    "authors": "Abo Bakr RA et al.",
+    "publishedDate": "2026-12-05",
+    "journal": "AMB Express",
+    "abstract": "Periodontitis is a highly prevalent disease worldwide, and the rise in antibiotic resistance necessitates the exploration of alternative treatments. This work used Oxford Nanopore 16&#xa0;S rRNA gene amplicon sequencing to compare bacteria recovered using cultivation techniques with bacteria found directly in plaque samples before and after bacterial cultivation to describe the subgingival bacterial communities linked to periodontitis. In addition, this study aimed to evaluate the effect of rosemary extract as an adjuvant therapy. Subgingival plaque samples were collected from four patients with periodontitis and two healthy controls. Nanopore sequencing was performed before and after bacterial cultivation. Comparative 16&#xa0;S rRNA gene amplicon analysis was conducted. Phenotypic characteristics of culturable samples, including growth at different pH levels, biofilm formation, and antimicrobial susceptibility, were assessed. Several herbal extracts were screened, with rosemary ethanolic extract selected for further evaluation, including MIC, antibiofilm activity, and cytotoxicity on oral epithelial cells (OECs). Rosemary ethanolic extract showed preliminary antimicrobial potential, with an ICof 140.77&#xa0;&#xb5;g/ml in OECs. Despite its low selectivity index, further purification and comprehensive safety assessments, including in vivo studies, are warranted to evaluate its therapeutic potential. Periodontitis patients exhibited greater microbial diversity than healthy individuals. Bacterial growth was suppressed at pH 5 and enhanced at pH 8. Levofloxacin exhibited the greatest inhibitory activity against the examined bacterial isolates under the experimental conditions among those tested against pathogens. While aqueous herbal extracts showed no activity, ethanolic extracts, particularly from rosemary, demonstrated broad-spectrum antibacterial and antibiofilm effects. In conclusion, this pilot exploratory study suggests that periodontitis may be associated with an individualized increase in diversity of microbial species rather than the simple overgrowth of specific pathogens. Biofilm formation results suggest the contribution of bacteria not recovered by the cultivation methods used in biofilm formation. Rosemary extract may present a promising natural alternative for periodontitis management, however, additional clinical research is necessary for future research to evaluate safety in human use.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153063/",
+    "doi": "10.1186/s13568-026-02139-w"
+  },
+  {
     "id": "43143527",
     "source": "PubMed",
     "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
@@ -728,11 +914,11 @@
   {
     "id": "43143302",
     "source": "PubMed",
-    "title": "Companion animal hospitals as convergence points for multidrug-resistant Enterococcus faecium: Local-to-global genomic epidemiology in Shanghai, China",
+    "title": "Companion Animal Hospitals as Convergence Points for Multidrug-Resistant Enterococcus faecium: Local-to-Global Genomic Epidemiology in Shanghai, China",
     "authors": "Huang J et al.",
     "publishedDate": "2026-12-05",
     "journal": "Environ Pollut",
-    "abstract": "Antibiotic-resistant bacteria are priority contaminants of emerging concern worldwide, and the built environments driving their cross-host convergence remain underexplored. Companion animal hospitals represent a largely uncharacterized interface where multidrug-resistant Enterococcus faecium (MDR-EF) circulates across pet, human and hospital environmental compartments. We characterized the prevalence, genomic diversity and mobile genetic element (MGE) architecture of MDR-EF from 1,139 samples collected across 15 Shanghai companion animal hospitals (2022-2024). Among 260 recovered isolates, overall MDR prevalence reached 75.0%, with the highest rates in environmental (88.9%, 16/18), canine (80.6%) and feline (77.0%) sources and the lowest in personnel-associated strains (14.3%, 3/21). Whole-genome sequencing of 92 representative isolates, analyzed together with global genomes for a total of 29,000, revealed the recent emergence of clonal complex 94 (CC94) as the dominant companion animal lineage (44.7% of pet-derived strains), contrasting with the historical CC17 dominance in animal-associated genomes, and its synchronous expansion across humans, animals and hospital environments within two years. CC17 and CC94 differed by an order of magnitude in MGE load, driven by IS256, with environmental isolates showing a bimodal MGE distribution, consistent with the hospital acting as a resistance convergence point. A putative plasmid-borne vanM-related region in a vancomycin-resistant canine isolate indicates that last-resort resistance determinants may be reaching the companion animal reservoir. These findings identify companion animal hospitals as putative evolutionary niches of biological pollution under the One Health framework, highlighting the necessity to integrate veterinary environmental genomic surveillance into One Health safety monitoring.",
+    "abstract": "Antibiotic-resistant bacteria are priority contaminants of emerging concern worldwide, and the built environments driving their cross-host convergence remain underexplored. Companion animal hospitals represent a largely uncharacterized interface where multidrug-resistant Enterococcus faecium (MDR-EF) circulates across pet, human and hospital environmental compartments. We characterized the prevalence, genomic diversity and mobile genetic element (MGE) architecture of MDR-EF from 1139 samples collected across 15 Shanghai companion animal hospitals (2022-2024). Among 260 recovered isolates, overall MDR prevalence reached 75.0%, with the highest rates in environmental (88.9%, 16/18), canine (80.6%) and feline (77.0%) sources and the lowest in personnel-associated strains (14.3%, 3/21). Whole-genome sequencing of 92 representative isolates, analyzed together with global genomes for a total of 29,000, revealed the recent emergence of clonal complex 94 (CC94) as the dominant companion animal lineage (44.7% of pet-derived strains), contrasting with the historical CC17 dominance in animal-associated genomes, and its synchronous expansion across humans, animals and hospital environments within two years. CC17 and CC94 differed by an order of magnitude in MGE load, driven by IS256, with environmental isolates showing a bimodal MGE distribution, consistent with the hospital acting as a resistance convergence point. A putative plasmid-borne vanM-related region in a vancomycin-resistant canine isolate indicates that last-resort resistance determinants may be reaching the companion animal reservoir. These findings identify companion animal hospitals as putative evolutionary niches of biological pollution under the One Health framework, highlighting the necessity to integrate veterinary environmental genomic surveillance into One Health safety monitoring.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43143302/",
     "doi": "10.1016/j.envpol.2026.129690"
   },
@@ -768,6 +954,17 @@
     "abstract": "Edwardsiella anguillarum is an important bacterial pathogen causing edwardsiellosis in red seabream (Pagrus major), an economically important cultured marine fish in Japan. Ongoing outbreaks associated with this bacterium cause economic losses to the marine aquaculture sector, with antimicrobial-resistant strains also being reported at the same time. However, genomic information on E. anguillarum associated with red seabream in Japan remains limited. This study aimed to characterize five E. anguillarum isolates obtained from diseased red seabream in Ehime Prefecture during 2023-2024 using whole-genome sequencing and comparative genomic analysis. Analysis of average nucleotide identity (>&#x2009;99.9%) and core-genome phylogeny as well as pangenome analysis demonstrated close genetic relationships with previously reported Japanese red seabream strains. Notably, strain E24-04 harboured an 88&#x2009;kb plasmid carrying tetA and a class 1 integron containing dfrA1, aadA1, qacE&#x394;1, and sul1, which are related to resistance to tetracycline, trimethoprim, sulfamonomethoxine, and streptomycin, respectively. The plasmid also carried genes associated with mercury resistance and conjugative transfer. Conjugation experiments confirmed the plasmid was transferred to E. piscicida, remaining detectable after 8&#x2009;days without antibiotic selection. These findings highlight the potential role of conjugative plasmids in the dissemination of antimicrobial resistance and raise concerns about their spread in the Japanese marine aquaculture sector.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43142263/",
     "doi": "10.1111/jfd.70336"
+  },
+  {
+    "id": "43154005",
+    "source": "PubMed",
+    "title": "Virulence factors, phylogenetic-group distribution, and antimicrobial-resistance profiles of Escherichia coli isolates from patients with sepsis in Japan",
+    "authors": "Ohmura-Hoshino M et al.",
+    "publishedDate": "2026-12-04",
+    "journal": "J Infect Public Health",
+    "abstract": "Extraintestinal pathogenic Escherichia coli (ExPEC) strains cause various infections, including urinary tract infections, sepsis, and neonatal meningitis. Although numerous studies have investigated the virulence factors (VFs) of uropathogenic E. coli (UPEC) and their global antimicrobial susceptibility, relatively few have investigated VFs and antimicrobial-resistance profiles of E. coli from patients with sepsis, particularly in Japan. Using a modified multiplex PCR assay, we investigated a broad range of VF genes and determined the main phylogenetic structure of ExPEC strains through analyzing blood E. coli isolates from patients with sepsis and E. coli fecal isolates from patients with diarrhea. We also determined the antimicrobial resistance profiles of these isolates. iutA, iha, iucD(aer), cnf1, sat, and agn43 were significantly more prevalent in sepsis-associated E. coli (SepEC) than in fecal isolates; EprIH (ETTT), ibeA, and neuC were more prevalent in fecal isolates. The remaining VF genes showed comparable prevalence. Most blood and fecal isolates could be categorized into phylogroup B2. Among the 18 VFs common between SepEC and fecal E. coli isolates, many VFs were significantly associated with phylogenetic group B2 except EprIH (ETTT) and fimH, which was significantly associated with phylogenetic group B1. In addition, iha, cnf1, sat, and agn43 among SepEC and hlyA among fecal isolates were detected within B2. For the antibiotics tested, blood isolates exhibited resistance levels comparable to those of fecal isolates, although resistance to ciprofloxacin and ceftazidime was significantly higher among SepEC; resistance to cefmetazole and minocycline was significantly higher among fecal isolates. The VF genes and antimicrobial resistant profiles differed partially but significantly between blood and fecal isolates although the observed differences in virulence-gene prevalence and antimicrobial-resistance rates cannot be directly attributed to sepsis-specific pathogenic characteristics. Most isolates belonged to B2, with almost all VFs significantly associated with this phylogroup.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154005/",
+    "doi": "10.1016/j.jiph.2026.103448"
   },
   {
     "id": "43148435",
@@ -853,7 +1050,7 @@
     "authors": "Dias ME et al.",
     "publishedDate": "2026-12-04",
     "journal": "Microb Pathog",
-    "abstract": "Staphylococcus coagulans and Staphylococcus schleiferi are increasingly recognized as opportunistic pathogens in humans and animals. These species are commonly involved in dermatopathies in dogs. This study aimed to characterize S. coagulans and S. schleiferi isolates recovered from dogs with otitis externa. Sixty Staphylococcus spp. isolates were initially identified by MALDI-TOF MS, of which 22 were subsequently classified based on phenotypic characteristics as presumptive S. coagulans (n&#x202f;=&#x202f;13) or S. schleiferi (n&#x202f;=&#x202f;9). The coa gene was investigated by PCR, antimicrobial susceptibility by disk diffusion, and biofilm formation using the microtiter plate assay. Principal coordinates analysis (PCoA) combined with unsupervised hierarchical clustering was performed to investigate potential discriminatory patterns. The coa gene was detected in 76.9% of S. coagulans and 33.3% of S. schleiferi isolates. The multiple antibiotic resistance index ranged from 0 to 0.44, and multidrug resistance was observed in 76.9% and 66.7% of isolates, respectively. Phenotypic methicillin resistance was detected in 15.4% and 11.1%, respectively. Resistance was most frequently observed among aminoglycosides and quinolones. Biofilm formation was detected in 95.5% (21/22) of the isolates, with predominantly weak biofilm-forming phenotypes. Multivariate analysis identified four clusters (mean silhouette width&#x202f;=&#x202f;0.666), with partial concordance with presumptive species assignments (ARI&#x202f;=&#x202f;0.460). These findings demonstrate variability in antimicrobial susceptibility, a high prevalence of multidrug resistance, and the biofilm-forming ability of both species. Overall, the results reinforce their clinical relevance in canine otitis externa and highlight the difficulty of differentiating these closely related species.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139182/",
     "doi": "10.1016/j.micpath.2026.108952"
   },
@@ -864,7 +1061,7 @@
     "authors": "Eraghieh Farahani H et al.",
     "publishedDate": "2026-12-04",
     "journal": "J Microbiol Methods",
-    "abstract": "Artificial intelligence (AI) has emerged as a promising adjunct to clinical microbiology; however, the methodological robustness, generalizability, and clinical utility of AI-assisted diagnostic approaches remain incompletely established. This narrative review critically synthesizes evidence on machine learning and deep learning applications in microbial identification, automated microscopy, digital culture interpretation, antimicrobial susceptibility testing, and genomic prediction of antimicrobial resistance. Relevant literature was identified through PubMed and Google Scholar, with particular emphasis on study design, dataset representativeness, diagnostic performance, reference standards, validation strategies, and clinical applicability. Available studies demonstrate promising performance in selected diagnostic applications, although substantial variability exists across microbial species, specimen types, antimicrobial agents, and laboratory environments. Importantly, many investigations rely on retrospective or institution-specific datasets, with limited independent external validation and insufficient prospective evidence of clinical benefit. Furthermore, reported improvements in analytical accuracy and workflow efficiency do not necessarily translate into reduced diagnostic errors or improved patient outcomes. Distinguishing AI-driven predictive methods from conventional laboratory automation is therefore essential for accurately interpreting technological contributions. Persistent challenges include data heterogeneity, limited model interpretability, algorithmic bias, privacy concerns, and evolving regulatory requirements. Advancing clinical implementation will require standardized evaluation frameworks, representative multicenter datasets, rigorous assessment of clinically consequential errors, prospective validation, and continuous performance monitoring. Ultimately, AI should be regarded as a complementary diagnostic and decision-support approach whose clinical adoption must be guided by reproducible performance, demonstrable clinical utility, and appropriate professional oversight.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139180/",
     "doi": "10.1016/j.mimet.2026.107798"
   },
@@ -875,7 +1072,7 @@
     "authors": "Zaman P et al.",
     "publishedDate": "2026-12-04",
     "journal": "J Glob Antimicrob Resist",
-    "abstract": "Typhoid fever is an enteric fever caused by Salmonella enterica serovar Typhi. It has become a significant health problem due to the emergence of extensively drug-resistant (XDR) strains, leaving few treatment options. Hence, this study focused on the isolation of a lytic bacteriophage against an XDR Salmonella Typhi strain. A lytic bacteriophage was isolated from hospital wastewater and characterized for host range, stability, adsorption kinetics, one-step growth parameters, and genomic safety. PZ-1 showed cross-serovar lytic activity within Salmonella (S. Typhi, S. Paratyphi A, and S. Typhimurium) but showed no activity against E. coli or S. aureus. The phage was stable over temperatures of 4-45&#xb0;C and pH 5-13, with rapid adsorption (more than 90% within 2-3 min), a latent period of 16 min, and a burst size of 180 plaque-forming units (PFU) per infected cell. PZ-1 reduced S. Typhi by &#x223c;2.36 log in milk at a multiplicity of infection (MOI) of 1, suggesting its potential in food safety applications. The genome sequence identified a 38,941-bp double-stranded DNA with 50.21% GC content, which classified it into the family Autographiviridae, subfamily Studiervirinae, and genus Kayfunavirus. VIRIDIC analysis showed 85.1% maximum identity to its closest relative, identifying PZ-1 as a novel species within this genus, with no known antibiotic resistance, lysogeny-associated, or virulence genes detected. PhageAI predicted a virulent lifestyle with 99.98% confidence. These results show PZ-1 as a promising in vitro candidate against Salmonella Typhi, including an XDR strain. Further in vivo studies are needed.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139095/",
     "doi": "10.1016/j.jgar.2026.11.016"
   },
@@ -886,7 +1083,7 @@
     "authors": "Wertheim HFL et al.",
     "publishedDate": "2026-12-04",
     "journal": "Lancet Infect Dis",
-    "abstract": "The conflict ecosystem, including forced displacement, amplifies the spread of antimicrobial resistance (AMR) by creating conditions that favour the emergence and transmission of multidrug-resistant organisms. In some settings, particularly those with already fragile health systems, baseline multidrug-resistant (MDR) organism prevalence might already be high preconflict, with conflict acting as an amplifier. In particular, third-generation cephalosporin-resistant Gram-negative bacteria, extended-spectrum &#x3b2;-lactamase producers, carbapenem-resistant Enterobacterales, and meticillin-resistant Staphylococcus aureus prevalence could be high. Conflicts vary by acuity, intensity, duration, and complexity. The conflict might destroy health systems, interrupt water and sanitation, weaken health system governance, and reduce health workforce capacity. This effect can contribute to delays in health-care access (including antimicrobial therapy), surgical care for traumatic injuries, weakened prevention strategies for AMR (infection prevention and antimicrobial stewardship), and reduced microbiology diagnostics capacity. These factors can contribute to increased community and nosocomial transmission of MDR organisms, default use of empirical broad-spectrum antimicrobials, and interruptions to pathogen-directed therapies. In this Series paper, we build on previously published literature on the topic and explore current evidence on AMR in conflict settings, pragmatic approaches to control and management of infections in settings of high MDR organism rates, and the role of diagnostic innovation to improve clinical outcomes. This paper is part of a Series on conflict and infectious diseases.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43139056/",
     "doi": "10.1016/S1473-3099(26)00534-7"
   },
@@ -897,7 +1094,7 @@
     "authors": "Zhang L et al.",
     "publishedDate": "2026-12-04",
     "journal": "J Environ Manage",
-    "abstract": "Intensive bullfrog aquaculture may enrich antimicrobial resistance in freshwater environments, yet the fate of sediment antibiotic resistance genes (ARGs) remains unclear. We applied shotgun metagenomics to sediments from upstream, pond, and downstream sites across three intensive bullfrog systems. We detected 872 ARG subtypes across 28 drug classes, dominated by multidrug, tetracycline, sulfonamide, and aminoglycoside resistance. ARG abundance, richness, and high-risk fractions increased from upstream to pond sediments and declined downstream, though downstream levels in two systems remained at least 1.3-fold above upstream. Source tracking attributed 38% of downstream resistome to pond sediments versus 18% to upstream, suggesting a potential pond influence downstream. Although overall resistome composition was broadly similar, high-risk and mobile genetic element (MGE)-associated ARGs differed among the three sampled facilities, with multidrug-resistant metagenome-assembled genomes (MAGs) enriched in the bullfrog-tilapia polyculture facility. Putative hosts included Actinomycetota and Pseudomonadota, with ARG-carrying contigs assigned to potential foodborne and ESKAPE pathogens. MGEs and microbial community composition accounted for unique adjusted fractions of 30.32% and 15.50% of resistome variation, respectively, whereas the environmental fraction was 1.14%. This comprehensive metagenomic characterization of bullfrog sediment resistomes reveals spatial ARG enrichment and downstream occurrence, supporting the inclusion of sediments in future One Health AMR monitoring.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43138845/",
     "doi": "10.1016/j.jenvman.2026.131534"
   },
@@ -908,7 +1105,7 @@
     "authors": "Ailloud F et al.",
     "publishedDate": "2026-12-04",
     "journal": "Int J Med Microbiol",
-    "abstract": "Helicobacter pylori is a highly prevalent human pathogen that chronically colonizes the gastric mucosa. Although most infections remain asymptomatic, H. pylori can contribute to a wide range of stomach diseases, including chronic gastritis, peptic ulcer disease, gastric adenocarcinoma, and gastric lymphoma of mucosa-associated lymphoid tissue (MALT). Since 1996, the German National Reference Center (NRC) for H. pylori has been a contact point for physicians and diagnostic laboratories across Germany; since 2017, it is located at the Max von Pettenkofer Institute in Munich. In the context of genomic surveillance, we sequenced the genomes of 552 clinical H. pylori isolates characterized by the NRC during the period 2021-2025. Phenotypic resistance rates to six antibiotics used in first-line or rescue eradication therapies remained stable over the sampling period. Genetic resistance markers circulating in Germany and commonly targeted by molecular assays showed high concordance with phenotypic resistance. Genetically, the collection was structured into two major (HpEurope-HpAsia2 and HpEurope-HpNEAfrica) and two minor (HpAfrica1 and HpNorthAsia-hspEastAsia) phylogeographic clusters, which displayed distinct patterns of virulence factors, including the cag pathogenicity island, the oncoprotein CagA, the vacuolating cytotoxin VacA and several adhesins. Over the five-year period, the proportion of isolates carrying the cag pathogenicity island, a major contributor to gastric cancer risk, declined significantly. Similarly, the frequency of the vacA s1/m1 genotype, associated with more severe gastric disease, decreased, whereas the s2/m2 variant, associated with lower disease risk, increased. The carriage of other virulence factors remained stable. Altogether, this study provides a snapshot of the diversity of H. pylori strains across Germany and characterizes the prevalence and temporal dynamics of clinically relevant resistance and virulence markers.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43138669/",
     "doi": "10.1016/j.ijmm.2026.151754"
   },
@@ -919,7 +1116,7 @@
     "authors": "Elpers L et al.",
     "publishedDate": "2026-12-04",
     "journal": "PLoS Pathog",
-    "abstract": "Salmonella enterica serovar Infantis (SIN) has rapidly become the dominant serovar in poultry worldwide, a success largely linked to the acquisition of the 285 kb megaplasmid pESI. While pESI-encoded antibiotic-resistance and iron-uptake systems are well characterized, pESI&#x2011;mediated adhesion mechanisms remain poorly understood. Here we identify a novel pESI-encoded monomeric autotransporter adhesin, designated PeaP (pESI&#x2011;encoded autotransporter protein), and demonstrate its pivotal role in atypical biofilm formation, interference with motility, and colonization of the chicken host. Biofilm assays revealed that pESI-harboring strain SIN 119944 forms robust biofilms at 37 &#xb0;C and 42 &#xb0;C, temperatures at which CsgD-dependent biofilm formation is negligible. Deletion of csgD did not impair this phenotype, whereas deletion of peaP abolished high&#x2011;temperature biofilm development and restored motility to wild-type levels. Proteomic profiling of sessile versus planktonic cells highlighted PeaP as the most abundant pESI-derived protein in the biofilm fraction. AlphaFold&#x2011;based modelling and negative-stain transmission electron microscopy showed that PeaP comprises a C&#x2011;terminal &#x3b2;&#x2011;barrel and a 1,500 aa passenger domain with three tandem repeats, projecting filamentous appendages ~37 nm from the outer membrane. Antibody blockade of PeaP reduced surface adhesion >6-fold, confirming its adhesive function. In an infection model of 2-day-old chicken, the peaP mutant displayed lower colonization, indicating PeaP function in vivo. Collectively, pESI-positive SIN deploys PeaP for CsgD-independent, temperature&#x2011;tolerant biofilm formation and enhanced gastrointestinal colonization, providing a mechanistic basis for the epidemic spread of this multidrug&#x2011;resistant pathogen in poultry.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43138406/",
     "doi": "10.1371/journal.ppat.1014846"
   },
@@ -930,7 +1127,7 @@
     "authors": "Poirette P et al.",
     "publishedDate": "2026-12-04",
     "journal": "PLoS Genet",
-    "abstract": "Natural transformation (NT), a major mechanism of horizontal gene transfer, promotes bacterial genome plasticity and contributes to the dissemination of antibiotic resistance. NT requires the development of competence, a transient and tightly regulated physiological state that is induced by environmental cues. Although competence has recently been demonstrated in the human pathogen Staphylococcus aureus, the regulatory architecture and temporal coordination governing its development remain poorly understood. Using a highly sensitive luciferase-based transcriptional reporter, we demonstrate that NT gene expression in S. aureus is transient, thereby defining a temporal window during which DNA uptake and recombination can occur. We further identify two classes of NT genes with distinct regulatory requirements and activation kinetics: Class I genes require both SigH and ComK1 and are activated approximately 2.5 hours later than Class II genes, which are regulated exclusively by ComK1. Mechanistically, we demonstrate that ComK1 activates sigH transcription, establishing a hierarchical regulatory cascade that explains its essential role in Class I gene expression. Finally, time-resolved transcriptomic analyses identify the global regulator CodY as an early regulator of competence differentially modulating comK1 and sigH transcription, thereby linking metabolic adaptation to competence development. Together, our findings define the regulatory architecture that governs competence development in S. aureus and reveal how a hierarchical cascade integrates environmental and metabolic cues to restrict horizontal gene transfer to a precise developmental window. This work provides a mechanistic framework for understanding how bacteria coordinate physiological adaptation with genome diversification through NT.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43138393/",
     "doi": "10.1371/journal.pgen.1012396"
   },
@@ -1087,6 +1284,28 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43106704/",
     "doi": "10.1002/cmdc.70590"
+  },
+  {
+    "id": "43153895",
+    "source": "PubMed",
+    "title": "A Limosilactobacillus reuteri-derived tripeptide kills bacteria and suppresses virulence via membrane disruption and QseC signaling attenuation",
+    "authors": "Lu Q et al.",
+    "publishedDate": "2026-12-03",
+    "journal": "Microbiol Res",
+    "abstract": "The escalating crisis of antimicrobial resistance (AMR) necessitates innovative antimicrobial strategies beyond conventional antibiotics. Although the beneficial effects of probiotics are well recognized, the specific molecular effectors responsible for their systemic protective functions remain largely unexplored. Here, we screened the piglet gut microbiota and identified Limosilactobacillus reuteri P190 as a strain with potent, broad-spectrum activity against diverse bacterial pathogens and robust protection against lethal systemic Salmonella infection in vivo. Mechanistic investigations identified a novel tripeptide, Ser-Lys-Leu (SKL), as a key bioactive component within a complex antimicrobial secretome. SKL exerts a unique dual mode of action: it rapidly disrupts bacterial membrane integrity at inhibitory concentrations, while simultaneously suppressing virulence by attenuating QseC-dependent quorum sensing even at sub-inhibitory concentrations. Notably, through tandem-repeat engineering, we developed a highly potent variant, (SKL), which dramatically enhances direct antimicrobial efficacy while retaining low hemolysis and cytotoxicity. Both SKL and (SKL)retain protective activity against lethal systemic Salmonella infection in cyclophosphamide-treated immunocompromised mice. Furthermore, topical applications of these peptides markedly reduced methicillin-resistant Staphylococcus aureus wound burden and accelerated healing, with efficacy comparable to that of mupirocin. Collectively, our findings identify SKL as a promising probiotic-derived lead antimicrobial scaffold with dual membrane-disrupting and anti-virulence capabilities, offering a compelling strategy to combat multidrug-resistant pathogens.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153895/",
+    "doi": "10.1016/j.micres.2026.128868"
+  },
+  {
+    "id": "43153725",
+    "source": "PubMed",
+    "title": "Supramolecular triplet-state engineering of a heterometallic Ru(II)-Pt(II) metallacycle for photodynamic antibacterial therapy",
+    "authors": "Zhao Q et al.",
+    "publishedDate": "2026-12-03",
+    "journal": "Biomaterials",
+    "abstract": "Antibiotic resistance and the limited photochemical efficiency of conventional photosensitizers underscore the need for rationally engineered antibiotic-sparing antimicrobial therapeutics. Here, we establish a supramolecular triplet-state engineering strategy by constructing a heterometallic Ru(II)-Pt(II) metallacycle through coordination-driven self-assembly. The photoactive Ru(II) centers and heavy-atom Pt(II) nodes cooperatively reshape the excited-state landscape, strengthening spin-orbit coupling, accelerating intersystem crossing to 15.8 ps, and increasing the triplet-state yield to 59.47%. Femtosecond transient absorption spectroscopy reveals ultrafast excited-state evolution and accelerated triplet-state formation, providing mechanistic insight into the photophysical regulation achieved through supramolecular assembly. Consequently, Ru-Pt M exhibits 3.28- and 3.92-fold higher apparent singlet oxygen-associated DMA consumption rates than Ru-L1 and Pt-L2, respectively. Light activation further translates this molecular-level excited-state engineering into potent broad-spectrum antibacterial activity at 4&#x202f;&#x3bc;M, characterized by simultaneous membrane disruption, respiratory-chain dysfunction, and intracellular energy-metabolism dysregulation. In a polymicrobial infected-wound model, the metallacycle achieves near-complete bacterial clearance and promotes tissue regeneration, reaching 96.85&#x202f;&#xb1;&#x202f;2.95% wound closure by day 14 without evident systemic toxicity. By establishing a mechanistic link between supramolecular coordination, ultrafast excited-state dynamics, ROS-mediated bacterial damage, and tissue-level therapeutic outcomes, this study demonstrates heterometallic supramolecular assembly as a generalizable platform for molecularly programmed photodynamic nanomedicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153725/",
+    "doi": "10.1016/j.biomaterials.2026.124819"
   },
   {
     "id": "43149368",
@@ -1414,7 +1633,7 @@
     "authors": "Bai J et al.",
     "publishedDate": "2026-12-02",
     "journal": "Int J Food Microbiol",
-    "abstract": "Antimicrobial resistance poses a serious threat to food safety by undermining the control of foodborne pathogens, and in turn fuels the need for effective biopreservatives. Endolysins-peptidoglycan hydrolases encoded by bacteriophages-exhibit potent bactericidal activity and carry a low risk of resistance development. We developed PhaLysioNet (PLN), a protein language model-based framework, to mine endolysins from metagenomic data and to identify candidate molecules, via AI-assisted screening, for potential application in food preservation. Among the identified candidates, Lys6 displayed the broadest spectrum, active against both Gram-positive and Gram-negative bacteria, with a minimum inhibitory concentration (MIC) as low as 9.3&#x202f;&#x3bc;g/mL. Scanning electron microscopy (SEM) showed that Lys6 causes extensive cell wall disruption. Subsequent validation showed that Lys6 effectively suppressed Staphylococcus aureus in both skimmed and whole milk, maintaining its antibacterial efficacy in complex food matrices. Collectively, this work establishes an AI-driven pipeline for discovering food-preservation molecules and identifies Lys6 as a promising candidate for further development as a natural biopreservative.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43138860/",
     "doi": "10.1016/j.ijfoodmicro.2026.112170"
   },
@@ -1672,6 +1891,105 @@
     "doi": "10.1016/j.ijfoodmicro.2026.112020"
   },
   {
+    "id": "43158610",
+    "source": "PubMed",
+    "title": "New Aromatic Furanone Derivatives Interfere With Quorum Sensing Systems and Iron Metabolism as Anti-Virulence and Anti-Biofilm Agents",
+    "authors": "Zhang P et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "Arch Pharm (Weinheim)",
+    "abstract": "Anti-virulence therapeutics constitute an attractive strategy to help address challenges associated with bacterial antimicrobial resistance. Rather than exerting direct bactericidal activity, this approach attenuates bacterial pathogenicity by disarming virulence determinants. Herein, we report a novel aromatic furanone derivative that concurrently modulates the quorum sensing (QS) systems and iron metabolism of Pseudomonas aeruginosa. Among the synthesized analogs, compound 20p exhibited the most potent inhibitory effect on biofilm formation, showing an inhibition rate of 61.4&#x2009;&#xb1;&#x2009;2.31% at 64&#x2009;&#xb5;g&#x2009;mL. Moreover, it markedly suppressed the production of multiple virulence factors, including pyocyanin and rhamnolipids. Mechanistic investigations revealed that 20p interfered with the las and pqs QS systems and perturbed bacterial iron metabolism. Furthermore, combination assays demonstrated that 20p could effectively enhance the ability of ciprofloxacin to eradicate P. aeruginosa, while toxicity assays confirmed that it was negligibly toxic under the tested concentrations. Collectively, these findings suggest that this novel furanone scaffold represents a promising anti-virulence candidate for further development.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158610/",
+    "doi": "10.1002/ardp.70394"
+  },
+  {
+    "id": "43158420",
+    "source": "PubMed",
+    "title": "The genomic landscape of head and neck cancer-associated streptococci",
+    "authors": "Mai L et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "Microb Genom",
+    "abstract": "Disruption of the oral microbiome is increasingly implicated in head and neck cancer (HNC), yet the genomic adaptations that commensal bacteria acquire in tumour-associated environments remain unclear. We performed genome-resolved analyses of 101 completegenomes from the tumours and oral cavities of 31 HNC patients. Phylogenomic analysis identified 35 species including 10 putative novel lineages belonging to the Mitis group. Genomic analysis showed extensive horizontal gene transfer (HGT), supported by 247 integrative and conjugative element clusters, 81 prophages and 4 plasmid groups. Comparison with 391 published genomes from the oral cavities of healthy individuals showed that tumour-associated isolates exhibited niche-specific expansions of carbohydrate-active enzymes and enrichment of genes involved in sugar transport, thiamine biosynthesis and antimicrobial resistance. Together, these findings reveal distinct HGT-driven genomic remodelling in tumour-associatedand provide the first comprehensive genomic resource for examining microbiome adaptation in HNC.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158420/",
+    "doi": "10.1099/mgen.0.001865"
+  },
+  {
+    "id": "43156682",
+    "source": "PubMed",
+    "title": "Biases, blind spots and signals in public One Health genome data for carbapenemase-producing Enterobacterales",
+    "authors": "Miliotis G",
+    "publishedDate": "2026-12-01",
+    "journal": "One Health",
+    "abstract": "Carbapenemase-producing Enterobacterales (CPE) are critical-priority antimicrobial-resistance pathogens, but their genomic visibility across One Health compartments remains uneven. Here, the NCBI Pathogen Detection Isolates Browser was used as a single, curated public repository integrating pathogen genomes, isolate metadata and AMRFinderPlus-derived AMR genotypes. Records carrying NDM, KPC, VIM, IMP or OXA-48-like carbapenemase families were retained for target Enterobacterales organism groups. After source curation, 139,466 CPE records and 149,473 family-level records were analysed. Human/clinical records dominated (117,742; 84.42%); wastewater (2.32%), animal (2.07%), other environment (0.97%), water/environment (0.21%) and food (0.16%) records were sparse. Source category and carbapenemase family were associated in the exploratory analysis (&#x3c7;&#xa0;=&#xa0;6047.99, df&#xa0;=&#xa0;24,&#xa0;<&#xa0;0.001; Cram&#xe9;r's V&#xa0;=&#xa0;0.101). Animal-associated NDM enrichment was driven mainly byand, whereas wastewater-associated KPC enrichment was led by,andThese findings show that NCBI Pathogen Detection can provide valuable repository-derived One Health signals, but that such signals primarily reflect repository composition and should not be interpreted as prevalence surveillance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156682/",
+    "doi": "10.1016/j.onehlt.2026.101677"
+  },
+  {
+    "id": "43156454",
+    "source": "PubMed",
+    "title": "Salmonella vaccination in poultry: immunological mechanisms, current advances, and future perspectives",
+    "authors": "Naeem M",
+    "publishedDate": "2026-12-01",
+    "journal": "Comp Immunol Rep",
+    "abstract": "remains one of the leading foodborne pathogens associated with poultry production, posing significant challenges to animal health, food safety, and public health worldwide. Vaccination has become a cornerstone of preharvestcontrol, particularly in response to increasing concerns over antimicrobial resistance and the limitations of conventional biosecurity measures. This narrative review critically examines current advances invaccination in poultry, covering conventional live attenuated and inactivated vaccines alongside emerging technologies, including subunit, recombinant, nanoparticle-based, outer membrane vesicle, and self-destructive bacterial vaccines. The review further explores the roles of maternal immunity, IgY-mediated passive protection, and vaccine-associated modulation of the intestinal microbiota in enhancing resistance tocolonization. Practical challenges affecting vaccine performance, including serovar diversity, field variability, administration strategies, microbiota interactions, and commercial implementation, are also discussed within the context of integrated multi-hurdle control programs. Finally, future perspectives highlight the potential of conserved antigen discovery, precision vaccine design, microbiota-informed interventions, and One Health approaches to improve vaccine efficacy and sustainability. Collectively, current evidence indicates that vaccination is a cornerstone of comprehensivecontrol programs, although optimal protection depends on integration with biosecurity, management, and microbiota-directed strategies to achieve consistent reductions in pathogen transmission throughout the poultry production chain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156454/",
+    "doi": "10.1016/j.cirep.2026.200309"
+  },
+  {
+    "id": "43156379",
+    "source": "PubMed",
+    "title": "Probiotics as Vibrio-suppressing agents in Litopenaeus vannamei culture: A comprehensive review",
+    "authors": "Minhaz TM et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "Comp Immunol Rep",
+    "abstract": "The Pacific white shrimp,, is the most widely farmed shrimp species globally, contributing significantly to seafood production and coastal economies. However, intensified shrimp farming has increased disease outbreaks caused by pathogenicspecies, particularly, and. These bacteria are responsible for diseases such as Acute Hepatopancreatic Necrosis Disease, vibriosis, and other infections that cause high mortality and reduced growth. Although antibiotics have traditionally been used to control bacterial diseases, their excessive and indiscriminate application has led to antimicrobial resistance, environmental contamination, and food safety concerns. As a result, environmentally sustainable alternatives such as probiotics have gained attention for improving shrimp health and suppressing pathogens. Probiotic microorganisms, including specific strains of(CDM8 & CDA22), and(CBG01), help maintain microbial balance, inhibit pathogen growth, and stimulate host immunity. Their protective mechanisms include competitive exclusion, antimicrobial compound production, interference with bacterial quorum sensing, and modulation of innate immune responses. Probiotics also enhance digestion, improve water quality, stabilize gut microbiota, and promote shrimp growth and survival. The integration of probiotics with modern practices such as biofloc technology and zero-water-exchange systems further strengthens disease management and environmental sustainability. This review summarizes the role of probiotics as-suppressing agents inculture and highlights emerging strategies for sustainable shrimp aquaculture.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156379/",
+    "doi": "10.1016/j.cirep.2026.200303"
+  },
+  {
+    "id": "43154837",
+    "source": "PubMed",
+    "title": "Changing serotype distribution and uncertain serotype-associated invasiveness in Group B Streptococcus: Vaccine implications from South Korea",
+    "authors": "Jung EJ et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "Hum Vaccin Immunother",
+    "abstract": "Group B Streptococcus (GBS) remains an important cause of invasive disease, while temporal and geographic variation in capsular serotype distribution may affect the coverage of candidate vaccines. We characterized serotype distribution, antimicrobial resistance, and invasive potential of GBS and assessed their implications for vaccine development. We retrospectively analyzed 804 GBS isolates collected from routine clinical specimens at a tertiary-care hospital in South Korea between 2013 and 2016. Capsular serotypes were determined by latex agglutination and PCR, and antimicrobial susceptibility was assessed using broth microdilution. Serotype III was most prevalent (26.1%), followed by Ib (18.0%), VIII (13.8%), and V (11.4%). Serotype VIII increased significantly from 8.2% in 2013 to 19.6% in 2016 (&#x2009;<&#x2009;.0001), becoming a major circulating serotype. Antimicrobial resistance varied substantially by serotype, with high erythromycin and clindamycin resistance among serotypes III and V and high levofloxacin resistance among serotype Ib isolates. No capsular serotype was significantly associated with invasiveness. Estimated serotype coverage of candidate trivalent and hexavalent CPS-conjugate vaccines was 51.0% and 65.5%, respectively, increasing to 64.8% and 79.4% with inclusion of serotype VIII. The additional predicted coverage conferred by serotype VIII was greatest among pregnant women. These findings highlight the importance of regional serotype surveillance in informing GBS vaccine development. Although inclusion of serotype VIII may increase predicted serotype coverage, its potential impact on preventing invasive GBS disease requires further evaluation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154837/",
+    "doi": "10.1080/21645515.2026.2773964"
+  },
+  {
+    "id": "43154582",
+    "source": "PubMed",
+    "title": "Estimating copy number evolution in images of a disc diffusion antibiotic susceptibility assay",
+    "authors": "Beardmore RE et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "J R Soc Interface",
+    "abstract": "When a disc-diffusion antibiotic susceptibility test (ddAST) is applied to a bacterial pathogen, the antibiotic diffuses across an agar plate and generates a high-concentration zone in which bacterial growth is inhibited, the size of which is used as a measure of antibiotic susceptibility. To quantify spatio-temporal decreases in susceptibility that occur during a ddAST, we use quantitative data from ddAST images to estimate copy-number changes in the acr operon that is amplified under selection for antibiotic efflux. Using doxycycline and synthetic strains of Escherichia coli that report aspects of their own genome's structure, this image-based approach enables the measurement of acr copy number changes in a space-time continuum. Moreover, qPCR measurements are consistent with imaging data whereby both indicate an approximately three-fold increase in acr copies per genome near the antibiotic source. We also observe that bacterial populations form emergent spatial ring structures during ddASTs and that the image data can be represented in ways that reveal patterns reminiscent of the theory of evolutionary branching. Finally, we show that both the observed copy number variation and the emergent spatial structures are consistent with a spatio-temporal ecological-genetics model that clarifies how selection for resistance occurs at the edge of the zone of inhibition.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154582/",
+    "doi": "10.1098/rsif.2026.0611"
+  },
+  {
+    "id": "43154157",
+    "source": "PubMed",
+    "title": "Antimicrobial resistance in China: challenges and countermeasures",
+    "authors": "Yang W et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "Lancet Public Health",
+    "abstract": "Antimicrobial resistance (AMR) imposes a substantial clinical and economic burden. Over the past two decades, national action plans, AMR surveillance, antimicrobial stewardship, and infection prevention have been progressively strengthened. This Review comprehensively analyses long-term resistance trends, national governance, and technical platform development for AMR control in China. The data show divergent pathogen-specific trends: meticillin-resistant Staphylococcus aureus and carbapenem-resistant Pseudomonas aeruginosa have declined, whereas carbapenem-resistant Klebsiella pneumoniae, carbapenem-resistant Acinetobacter baumannii, and vancomycin-resistant Enterococcus faecium remain major challenges. Following the ban on colistin as an animal growth promoter, mcr-1 prevalence in Escherichia coli from animals and humans declined markedly. Although current measures in China provide a reference for the control of bacterial resistance, more work is needed, including linking AMR, antimicrobial use, and health-care-associated infection surveillance through comparable indicators and standardised denominators; coordination in human, animal, food, and environmental resistance surveillance to effectively contain bacterial resistance from a One Health perspective; and establishing China's own performance standards for antimicrobial susceptibility testing and reference laboratories. In the next phase of AMR control for China, progress should be measured by reduced resistant infections and improved health outcomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154157/",
+    "doi": "10.1016/S2468-2667(26)00257-4"
+  },
+  {
+    "id": "43153437",
+    "source": "PubMed",
+    "title": "Anthelmintic resistance is missing from drug resistance frameworks",
+    "authors": "Burton AM et al.",
+    "publishedDate": "2026-12-01",
+    "journal": "PLoS Negl Trop Dis",
+    "abstract": "Antimicrobial resistance (AMR) is a broad term, theoretically covering drug resistance across a range of pathogen taxa. In practice, however, AMR policies were developed in response to the growing burden of antibiotic-resistant bacteria, resulting in non-bacterial AMR being neglected. Gastrointestinal helminth infections are key neglected tropical diseases, threatening animal and human health, and contributing to economic losses in livestock industries. Anthelmintic resistance (AHR) is therefore a critical global challenge for food security, livelihoods, and One Health, threatening the sustainability of helminth parasite control. Evidence for the burden, distribution, and drivers of AHR remains scarce, particularly in low- and middle-income countries, constraining effective mitigation strategies in endemic countries where livestock underpin rural livelihoods, and where surveillance systems, diagnostic capacity, and stewardship of anthelmintic drugs are often limited. Here we argue that AHR should be explicitly incorporated into existing AMR and One Health frameworks. Building on established AMR infrastructure offers a cost-effective opportunity to strengthen surveillance, improve stewardship of anthelmintic medicines, expand diagnostic and laboratory capacity, and promote context-specific parasite control strategies. Explicitly integrating AHR into AMR policy is a necessary step to protect livestock productivity, food security, public health, and the long-term effectiveness of anthelmintic drugs.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153437/",
+    "doi": "10.1371/journal.pntd.0014911"
+  },
+  {
     "id": "43152857",
     "source": "PubMed",
     "title": "Genomic epidemiology of non-typhoidal Salmonella from Zimbabwe's broiler supply chain and wastewater treatment plants reveals evidence of transmission and emerging antimicrobial resistance",
@@ -1832,7 +2150,7 @@
     "authors": "Yajnesh RK et al.",
     "publishedDate": "2026-12-01",
     "journal": "Curr Res Microb Sci",
-    "abstract": "ST7-Ia is an emerging aquaculture pathogen increasingly linked to streptococcosis worldwide. However, its evolutionary relationship with human isolates and zoonotic potential remain unclear. We analysed the genomes of 19 isolates recovered from streptococcosis outbreaks in Indian aquaculture between 2017 and 2022, together with 23,127 publicly availablegenomes. All Indian isolates belonged to a single clonal ST7-Ia lineage. Recombination-filtered core-genome phylogeny of 128 global ST7-Ia genomes resolved ST7-Ia into two deeply separated clinical and aquatic host-associated lineages. Bayesian evolutionary analysis estimated the emergence of ST7-Ia around 1908.7 (95% highest posterior density (HPD):1868-1933), with divergence of aquatic and clinical populations around 1942.2 (95% HPD:1908-1972) coinciding with aquaculture intensification. CRISPR1 spacer profiles mirrored this host-specific diversification with aquatic isolates showing progressive spacer loss. Aquatic isolates showed loss of thetransposon and lacked antimicrobial resistance genes, whereas 31% of clinical isolates carriedwithin a Tn916-like integrative and conjugative element (ICE). Pangenome analysis and association studies identified five host-associated genomic-islands, including an aquatic lineage-specific 74.1-kb ICE enriched in secretion systems, adhesins, and mobile genetic elements, together with lineage-specific loss-of-function mutations affecting transport, metabolism and regulatory pathways, indicating ongoing reductive evolution and aquatic niche specialization. Despite this, two recent invasive human isolates clustered within the aquatic lineage and retained aquatic-specific CRISPR profiles and genomic signatures, providing evidence of fish-to-human host transition. Overall, these findings indicate that ST7-Ia is undergoing host-adaptive genome remodeling associated with aquatic specialization while retaining zoonotic potential, underscoring the need for integrated genomic surveillance across aquaculture and clinical settings.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43141769/",
     "doi": "10.1016/j.crmicr.2026.100684"
   },
@@ -1843,7 +2161,7 @@
     "authors": "M'ikanatha NM",
     "publishedDate": "2026-12-01",
     "journal": "JAC Antimicrob Resist",
-    "abstract": "is a leading bacterial cause of gastroenteritis worldwide, yet publicly available genomic surveillance data remain less representative than those for. This study evaluated the representativeness of genomic surveillance data and characterized antimicrobial resistance determinants amongandisolates from the USA, Denmark, Kenya and South Africa. I queried the NCBI Pathogen Detection database on 23 September 2026 forandisolate records from the four countries. Isolates were categorized by source, sequencing rates were normalized per 100&#x200a;000 population, and resistance determinants relevant to treating severe infections were assessed. The database included 100&#x200a;474 USisolates compared with 559&#x200a;026 USisolates, despite's greater disease burden. Similar gaps occurred in Kenya (&#x200a;=&#x200a;107) and South Africa (&#x200a;=&#x200a;54). South Africa'sclinical rate (17.87/100&#x200a;000) was comparable to Denmark's (18.03/100&#x200a;000). Amongisolates,QRDR mutations (fluoroquinolone resistance) occurred in 19.6% (21/107) of Kenyan, 22.2% (12/54) of South African, 24.9% (25&#x200a;035/100&#x200a;397) of US and 45.6% (1684/3690) of Danish isolates. Macrolide resistance determinants occurred in 0% (0/107), 14.8% (8/54), 2.5% (2479/100&#x200a;397) and 0.7% (24/3690) of isolates, respectively. Amongisolates,QRDR mutations occurred in 11.8% (65&#x200a;899/558&#x200a;843) of US isolates andin 1.5% (8254/558&#x200a;843) of US, 1.0% (17/1732) of Danish, 3.1% (376/12&#x200a;165) of South African and 6.9% (39/562) of Kenyan isolates. Lower representativeness ofthanin publicly shared genomic sequence data and geographic variation across countries underscore the need to enhance microbial genomic surveillance for antimicrobial resistance.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43141534/",
     "doi": "10.1093/jacamr/dlag263"
   },
@@ -1854,7 +2172,7 @@
     "authors": "Kevill JL et al.",
     "publishedDate": "2026-12-01",
     "journal": "One Health",
-    "abstract": "Recent cases of gastrointestinal illness among swimmers in UK bathing waters classified as \"excellent\" highlight limitations in current water quality regulations. This short communication examines the EU Urban Wastewater Treatment Directive and Bathing Water Directives and UK reforms to the Bathing Water Regulations, both recently revised, in the context of emerging pathogens, antimicrobial resistance (AMR), and climate change. We suggest that reliance on faecal indicator bacteria (FIB), together with fragmented disease surveillance, and poor integration of environmental and public health data, limits public health protection, and impedes the adoption of One Health principles in monitoring and decision-making. Treated and untreated wastewater discharges remain potential exposure pathways for viruses and AMR organisms, particularly under increasing rainfall and overflow events associated with climate change. We identify limitations in current monitoring and governance frameworks, and propose a One Health approach integrating wastewater, environmental, and health surveillance to enable real-time, preventative risk modelling to improve public health protection.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43141400/",
     "doi": "10.1016/j.onehlt.2026.101673"
   },
@@ -1865,7 +2183,7 @@
     "authors": "Hajdó S et al.",
     "publishedDate": "2026-12-01",
     "journal": "One Health",
-    "abstract": "infection is a leading zoonotic diarrheal disease, mainly acquired through contaminated poultry meat, with rising antimicrobial resistance linked to the extensive use of antibiotics in animal production. In this study, we aimed to characterize the antimicrobial resistance profiles and phylogenetic relationships ofstrains isolated from retail chicken meat products and clinical samples in T&#xe2;rgu Mure&#x219;, Romania, within a One Health framework. We analyzed the contamination rates of 60 chicken meat samples. We tested the antimicrobial susceptibilities of 22 strains isolated from meat. Meanwhile, we analyzed 87 human isolates during the same timeframe. In 32 isolatedandstrains, we investigated the presence of the C257Tpoint mutation using the Mismatch Amplification Mutation Assay PCR technique. Moreover, we investigated additional resistance-conferring genes/mutations and phylogenetic relationships using whole genome sequencing of 57 isolates. We found a high rate of contamination among chicken meat samples (31/60 samples). The rates of resistance to ciprofloxacin and tetracycline were high both among the meat and clinical isolates. None of the ciprofloxacin-susceptible and all of the resistant isolates tested harbored the C257Tmutation, with one exception. In addition, we identified the presence ofandresistance genes (27/52, 51.9%), the presence of the A103V mutation of the L22 ribosomal protein (9/52, 17.3%), aminoglycoside resistance genes (6/52, 11.53%), andfamily resistance genes (39/52, 75%). Furthermore, we identified two phylogenetic clusters containing isolates from both meat and clinical samples.These findings emphasize the relevance of the One Health approach in understanding the epidemiological relationship between poultry-associatedand human infections, particularly in the context of antimicrobial resistance.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43141383/",
     "doi": "10.1016/j.onehlt.2026.101661"
   },
@@ -1876,327 +2194,8 @@
     "authors": "Gutti P et al.",
     "publishedDate": "2026-12-01",
     "journal": "Cell Surf",
-    "abstract": "The review examines the molecular mechanisms surrounding bacterial pili-triggered biofilm formation inwhich is a primary nosocomial pathogen. Bacterial biofilm formation is one of the major biomedical challenges driving antibiotic resistance and persistent hospital-associated and biomedical implant-associated infections. Recent reports suggest a crucial role of pili-based surface sensing aka \"toe dipping response\" in biofilm formation of both Gram-negative and Gram-positive bacteria. However, this phenomenon is grossly neglected while designing antibiofilm strategies. We thoroughly review various pili-dependent and pili-independent molecular pathways in biofilm formation of, and their inter-relations. We reviewed the currently practiced antibiofilm strategies against, including antibiotics, peptides, etc., and their limitations. Moreover, our review concludes that disrupting pili-based surface sensing could be a highly effective strategy to prevent substrate-dependent biofilm formation inand other Gram-negative bacteria. This phenomenon provides leads toward a new generation of antibiofilm targets that could be manipulated to prevent the bacteria from building their protective slime shields and the consequent development ofantimicrobial resistance. The review also hints at a combination of molecular and computational approaches to tactically identify potential surface chemistry that could discourage pili adhesion. In addition to biomedical impacts, pili-sensing disruption strategies will also have immense applications in anti-fouling technologies developed for food, water, sanitation, and space exploration-based applications.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43141370/",
     "doi": "10.1016/j.tcsw.2026.100185"
-  },
-  {
-    "id": "43141283",
-    "source": "PubMed",
-    "title": "Antibiotic Resistance Patterns in Bacterial Urinary Tract Infections: A 5-year Cross-Sectional Study at the Holy Family Hospital, Nkawkaw, Ghana",
-    "authors": "Amankwah PK et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Health Sci Rep",
-    "abstract": "Urinary tract infection is one of the public health problems globally. The infection can occur at any part of the urinary system. This infection is treated by the administration of antibiotics. However, antimicrobial resistance among the uropathogens is on the ascendency. This study aimed to fill this gap by analysing a 5-year of data on urine culture and susceptibility at Holy Family Hospital in the Eastern Region of Ghana. A hospital-based retrospective cross-sectional study was conducted. Secondary data on bacterial urinary tract infections and their antimicrobial resistance profile were retrieved from the laboratory archives. Data were sorted and entered into a Microsoft Excel 2019 file and prepared for analysis. Analysis was done using STATA 18.-values&#x2009;<&#x2009;0.05 were considered statistically significant. The study included data on 2217 participants. The overall prevalence of urinary tract infection was 21.2% (95% CI: 19.7%-23.1%).species andwere found to be the most prevalent, each accounting for 40.9% (95% CI: 35.0%-45.4%) of the isolates. The highest prevalence of bacterial infection was seen in participants aged 61-70 years (36.0%). All the isolates tested against penicillin and cloxacillin were resistant to these antibiotics. Amikacin showed high efficacy (92.0%) against the uropathogens. The prevalence of urinary tract infection was 21.2%, withandspecies as predominant organisms. The antimicrobial resistance was 65.5%. This calls for stringent infection prevention and control programmes, and continuous antimicrobial resistance surveillance to curb the spread of antibiotic-resistant organisms.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141283/",
-    "doi": "10.1002/hsr2.73631"
-  },
-  {
-    "id": "43138915",
-    "source": "PubMed",
-    "title": "Efficacy of a lytic bacteriophage and competitive exclusion clones on the reduction of fluoroquinolone resistant Escherichia coli lineage ST744",
-    "authors": "Rahman MA et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Vet Microbiol",
-    "abstract": "Antimicrobial resistance (AMR) in Escherichia coli of livestock origin threatens animal health, food safety and public health. Resistance limits treatment options and resistant bacteria can spread to humans through the food chain and the environment. Fluoroquinolone-resistant (FQ-R) E. coli lineage ST744 is a dominant lineage among pig populations globally, highlighting the need for non-antibiotic interventions to control its spread. The current study aimed to assess the potential of a lytic bacteriophage alone and in combination with commensal E. coli strains (competitive exclusion clones; CECs), to control FQ-R E. coli ST744. Three phages targeting ST744 were isolated from porcine faeces, and based on its preliminary lytic activity in the spot test assay, one phage was selected for further characterisation and in vitro assessment. The phage remained viable across pH 3-7 and over a wide range of temperatures and had an average burst size of approximately 1055 virions per infected cell and a latency period of 11&#x202f;min. The phage had a 40794&#x202f;bp genome containing active components including DNA polymerase, holin, and helicase. It belonged to the family Straboviridae and had no lysogenic, virulence, or antibiotic resistance genes. Five CEC strains were selected based on the presence of colicin or microcin genes, susceptibility to ceftriaxone and ciprofloxacin, harbouring no virulence or toxin genes, being negative in a spot testing assay with the Escherichia phage ST744, and consistent, quantifiable growth kinetics. The phage alone and a combined phage-CEC treatment completely lysed (8.7&#x202f;logCFU reduction) the target bacteria (p&#x202f;&#x2264;&#x202f;0.05) after 48&#x202f;h. Regrowth of the target bacterium occurred 24&#x202f;h post-treatment in the phage-only group but not in the combined phage-CEC group, indicating a superior suppressive effect of the combined treatment. These findings provide in vitro evidence that combined phage-CEC treatment offers a promising antibiotic-free approach for suppressing and limiting FQ-R E. coli ST744 regrowth following phage treatment. Evaluation under simulated gastrointestinal conditions, followed by in vivo trials in pigs, is required to further assess efficacy, delivery, and practical applicability of this approach in livestock production.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138915/",
-    "doi": "10.1016/j.vetmic.2026.111312"
-  },
-  {
-    "id": "43138814",
-    "source": "PubMed",
-    "title": "Exploration of putative bioactive constituents in animal plasma as novel antibacterial agents against drug-resistant bacteria",
-    "authors": "Panigrahi A et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Vet Immunol Immunopathol",
-    "abstract": "Antimicrobial resistance requires the identification of antibacterial modalities other than classical antibiotics. The vertebrate plasma contains an array of host-defense molecules that may exhibit species-specific antibacterial action. In this study, the plasma from pig, buffalo, horse, fowl and healthy human was screened against multidrug resistant (MDR) Escherichia coli and Staphylococcus aureus to find the most potential source and to study its antibacterial phenotype and associated mechanisms. Antibacterial activity was examined by agar well diffusion, followed by broth microdilution, crystal violet biofilm assay, scanning electron microscopy (SEM) and DCFH-DA-based intracellular reactive oxygen species (ROS) quantification. Porcine plasma showed the highest and most consistent action, with inhibition zones of 10&#x202f;&#xb1;&#x202f;0.2&#x202f;mm against E. coli and 8&#x202f;&#xb1;&#x202f;0.3&#x202f;mm against S. aureus at 100&#x202f;&#x3bc;L and was therefore selected for further characterizations. Its minimal inhibitory concentration was 25&#x202f;&#x3bc;L/mL for both species. Porcine plasma did not significantly prevent biofilm development at sub-MIC values. However, SEM showed significant surface deformation and loss of cellular architectural integrity especially in E. coli while ROS generation showed a concentration dependent rise with 10,934&#x202f;&#xb1;&#x202f;474 and 13,876&#x202f;&#xb1;&#x202f;597 RFU in E. coli and S. aureus respectively at 100&#x202f;&#x3bc;L. Results show that pig plasma has a broad-spectrum antibacterial activity against highly resistant Gram-negative and Gram-positive infections linked with oxidative stress and bacterial envelope perturbation. The work indicates that pig plasma is a viable source for isolation and characterization of its putative antibacterial constituents in the future.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43138814/",
-    "doi": "10.1016/j.vetimm.2026.111266"
-  },
-  {
-    "id": "43137976",
-    "source": "PubMed",
-    "title": "The potential of N-acetylcysteine as an antimicrobial adjuvant to tackle antimicrobial resistance",
-    "authors": "Bragg J et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "J Med Microbiol",
-    "abstract": "Antimicrobial resistance (AMR) is increasing the need for strategies that extend the therapeutic utility of existing antimicrobial agents.-Acetylcysteine (NAC), an established mucolytic and antioxidant, has attracted interest as a potential antimicrobial adjuvant because of its intrinsic antimicrobial and antibiofilm properties and its ability to alter microbial physiology. This review evaluates interactions between NAC with antibacterial and antifungal agents, with a particular emphasis on the mechanisms underlying synergistic and antagonistic effects. NAC has been shown to potentiate multiple antimicrobial classes against both planktonic and biofilm-associated micro-organisms, although the mechanisms appear to vary considerably between drug classes and microbial species. Proposed synergistic mechanisms include disruption of the extracellular biofilm matrix, alterations in membrane and envelope properties, improved antimicrobial accessibility and changes in microbial physiology. In contrast, antagonistic interactions have been associated with modulation of cellular redox homeostasis, metabolic and stress responses, altered antimicrobial transport and pH-dependent effects. NAC-antifungal interactions similarly range from synergy to antagonism, although their molecular basis remains comparatively poorly defined. The clinical relevance of these interactions is further influenced by NAC concentration, route of administration, infection site, formulation and experimental conditions. Local treatment of biofilm-associated infections represents a potentially viable application. Overall, NAC represents a promising candidate for repurposing as an antimicrobial adjuvant; however, its effects are highly context dependent, emphasizing the need to understand the determinants of synergy and antagonism before individual combinations can be rationally translated into clinical use.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43137976/",
-    "doi": "10.1099/jmm.0.002231"
-  },
-  {
-    "id": "43137933",
-    "source": "PubMed",
-    "title": "Challenges Posed by Microplastic-Antibiotic Complexes to Drinking-Water Safety: From Interaction Mechanisms to Process Interference",
-    "authors": "Li J et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Water Environ Res",
-    "abstract": "Microplastics (MPs) and antibiotics (ABs) are pervasive emerging contaminants whose co-occurrence in aquatic systems poses significant challenges to drinking-water safety. In natural and engineered waters, MPs can adsorb ABs to form MP-AB associations through interfacial interactions, including hydrophobic partitioning, electrostatic adsorption, &#x3c0;-&#x3c0; stacking, and hydrogen bonding. The formation and persistence of MP-AB associations depend on plastic aging and water-matrix conditions, including surface oxidation, fragmentation, dissolved organic matter, and ionic strength, all of which can affect their removal during treatment. Within drinking-water treatment trains, MPs-ABs disrupt conventional processes by impairing coagulation efficiency and sedimentation kinetics, exacerbate membrane fouling in advanced filtration, catalyze disinfection by-product (DBPs) formation, and facilitate the horizontal transfer of antibiotic resistance genes (ARGs). Previous reviews have mainly discussed MPs and ABs separately or focused on individual treatment units. This review compares how MP-AB interactions affect coagulation, filtration, disinfection, and advanced treatment, while considering particle size-dependent behavior where size-resolved evidence is available. Particular attention is paid to submicron and nanoscale fractions because their transport and retention may differ from those of larger MPs, and smaller plastic particles may also be generated through treatment-induced fragmentation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43137933/",
-    "doi": "10.1002/wer.70703"
-  },
-  {
-    "id": "43136348",
-    "source": "PubMed",
-    "title": "Abstract Supplement: Basic Science and Pathogenesis",
-    "authors": "Shukla R et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Alzheimers Dement",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43136348/",
-    "doi": "10.1002/alz71965_005689"
-  },
-  {
-    "id": "43135706",
-    "source": "PubMed",
-    "title": "Epidemiology and public health risks of antimicrobial-resistant Klebsiella pneumoniae in the food chain",
-    "authors": "Yu Q et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "One Health",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43135706/",
-    "doi": "10.1016/j.onehlt.2026.101675"
-  },
-  {
-    "id": "43134002",
-    "source": "PubMed",
-    "title": "Beyond the antibacterial spectrum: Repurposing FDA-approved drugs for antivirulence strategies against Acinetobacter baumannii",
-    "authors": "Kardam P et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Virulence",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43134002/",
-    "doi": "10.1080/21505594.2026.2771708"
-  },
-  {
-    "id": "43133150",
-    "source": "PubMed",
-    "title": "Two-component systems in Gram-negative pathogens: Stress sensing, antimicrobial resistance regulation, and antibiotic adjuvant strategies",
-    "authors": "Huang Y et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Virulence",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43133150/",
-    "doi": "10.1080/21505594.2026.2771642"
-  },
-  {
-    "id": "43129697",
-    "source": "PubMed",
-    "title": "Nanomaterials for combating antimicrobial resistant pathogens: From mechanism to clinical translation",
-    "authors": "Lakharwal P et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Mater Today Bio",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43129697/",
-    "doi": "10.1016/j.mtbio.2026.103846"
-  },
-  {
-    "id": "43127210",
-    "source": "PubMed",
-    "title": "Ecological factors associated with the prevalence of antimicrobial-resistant Escherichia coli in red fox (Vulpes vulpes) feces in Hokkaido Prefecture, Japan",
-    "authors": "Nakata M et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "J Vet Med Sci",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43127210/",
-    "doi": "10.1292/jvms.26-0128"
-  },
-  {
-    "id": "43123808",
-    "source": "PubMed",
-    "title": "Update on Antibiotic Resistance Trends in Localized Impetigo and Implications for Short-Course Topical Therapies - A Practical Consensus",
-    "authors": "Schachner L et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "J Drugs Dermatol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123808/",
-    "doi": "10.36849/JDD.10281"
-  },
-  {
-    "id": "43123630",
-    "source": "PubMed",
-    "title": "Evaluating genomic surveillance methods for Shigella sonnei in a high-income setting",
-    "authors": "Wei KC et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Microb Genom",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123630/",
-    "doi": "10.1099/mgen.0.001875"
-  },
-  {
-    "id": "43123508",
-    "source": "PubMed",
-    "title": "Agricultural Nonpoint Source Pollution and Waterborne Diseases: Pathways and Applications of Conventional and AI-Based Modeling",
-    "authors": "Waqas M et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Water Environ Res",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123508/",
-    "doi": "10.1002/wer.70708"
-  },
-  {
-    "id": "43122340",
-    "source": "PubMed",
-    "title": "From individual cases to hospital implementation: a pathway for clinical phage therapy",
-    "authors": "Lin Z et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Emerg Microbes Infect",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43122340/",
-    "doi": "10.1080/22221751.2026.2769730"
-  },
-  {
-    "id": "43122246",
-    "source": "PubMed",
-    "title": "Subspecies Distribution and Antibiotic Resistance Gene Profiles of Mycobacterium abscessus Isolates From South Korea: A Multicenter Retrospective Study",
-    "authors": "Kim DH et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Open Forum Infect Dis",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43122246/",
-    "doi": "10.1093/ofid/ofag764"
-  },
-  {
-    "id": "43122141",
-    "source": "PubMed",
-    "title": "An Appraisal of the Pathogens Associated With Otitis Externa and Their Antimicrobial Resistance: A Retrospective Cohort Study",
-    "authors": "O'Byrne L et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "World J Otorhinolaryngol Head Neck Surg",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43122141/",
-    "doi": "10.1002/wjo2.70181"
-  },
-  {
-    "id": "43121916",
-    "source": "PubMed",
-    "title": "Clinical, relational and nested logics underpin antibiotic prescribing among French poultry veterinarians",
-    "authors": "Moya S et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "JAC Antimicrob Resist",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121916/",
-    "doi": "10.1093/jacamr/dlag259"
-  },
-  {
-    "id": "43121689",
-    "source": "PubMed",
-    "title": "Incidence and antimicrobial resistance trends of Pseudomonas aeruginosa bloodstream infections in southeastern Spain: a 13-year population-based retrospective study",
-    "authors": "García-Rivera C et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "JAC Antimicrob Resist",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121689/",
-    "doi": "10.1093/jacamr/dlag258"
-  },
-  {
-    "id": "43120924",
-    "source": "PubMed",
-    "title": "Open Pangenome and Accessory Genome Plasticity in Phocaeicola vulgatus: Strain Level Comparative Genomics",
-    "authors": "Safdar S et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Microbiologyopen",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120924/",
-    "doi": "10.1002/mbo3.70468"
-  },
-  {
-    "id": "43120814",
-    "source": "PubMed",
-    "title": "Biofilm-Associated Pyroptosis in Infection: Microbial Persistence, Immune Activation, and Tissue Pathology",
-    "authors": "Abuhassan Q et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "APMIS",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120814/",
-    "doi": "10.1111/apm.70300"
-  },
-  {
-    "id": "43120364",
-    "source": "PubMed",
-    "title": "Correction: The healthy human gut as a covert reservoir for mobile antimicrobial resistance: nationwide genomic surveillance of Enterobacter cloacae complex in China",
-    "authors": "Lun H et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "BMC Microbiol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120364/",
-    "doi": "10.1186/s12866-026-05894-9"
-  },
-  {
-    "id": "43120195",
-    "source": "PubMed",
-    "title": "Individually Active Plant-Derived Products Exhibit Species-Dependent Antagonistic Interactions When Combined In Vitro",
-    "authors": "Brugnera HC et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Microbiologyopen",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120195/",
-    "doi": "10.1002/mbo3.70470"
-  },
-  {
-    "id": "43120176",
-    "source": "PubMed",
-    "title": "An Update on Diagnostic Recommendations and Antimicrobial-Stewardship Pitfalls for Selected Skin and Soft Tissue Infections",
-    "authors": "Peykova TZ et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Infect Dis Ther",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120176/",
-    "doi": "10.1007/s40121-026-01482-6"
-  },
-  {
-    "id": "43120083",
-    "source": "PubMed",
-    "title": "Inhibition of Quorum Sensing and Biofilm Formation in Clinical Carbapenem-Resistant Pseudomonas aeruginosa by Bacillus subtilis",
-    "authors": "Jiang B et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Curr Microbiol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120083/",
-    "doi": "10.1007/s00284-026-05162-z"
-  },
-  {
-    "id": "43119315",
-    "source": "PubMed",
-    "title": "PhoP regulates environmental adaptation and pathogenesis in Pseudomonas plecoglossicida",
-    "authors": "Mao M et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Microb Pathog",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119315/",
-    "doi": "10.1016/j.micpath.2026.108946"
-  },
-  {
-    "id": "43119309",
-    "source": "PubMed",
-    "title": "From cyclic to constant tetracycline and sulfamethoxazole exposure during sequencing batch biofilm reactor operation: nitrogen transformation, divergent sludge/biofilm succession, and antibiotic resistance genes",
-    "authors": "Fan XY et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Bioresour Technol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119309/",
-    "doi": "10.1016/j.biortech.2026.136407"
-  },
-  {
-    "id": "43119149",
-    "source": "PubMed",
-    "title": "The Infection Burden of Gunshot Trauma in a Conflict-Affected Setting: Predictors and Antimicrobial Resistance in a Four-Year Cohort from a Tertiary Center in Northern Palestine",
-    "authors": "Kmail H et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "Int J Infect Dis",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119149/",
-    "doi": "10.1016/j.ijid.2026.109305"
-  },
-  {
-    "id": "43119079",
-    "source": "PubMed",
-    "title": "Knowledge, Attitudes and Practices Regarding Antibiotic Use and Residues Among Smallholder Dairy Producers in Mbala and Kasama, Zambia",
-    "authors": "Zulu GE et al.",
-    "publishedDate": "2026-12-01",
-    "journal": "J Food Prot",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119079/",
-    "doi": "10.1016/j.jfp.2026.100983"
   }
 ]
