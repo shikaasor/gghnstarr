@@ -451,6 +451,138 @@
     "doi": "10.1080/21505594.2026.2664989"
   },
   {
+    "id": "43212321",
+    "source": "PubMed",
+    "title": "Bacterial recovery and antimicrobial resistance phenotypes in pediatric sputum cultures: an eight-year retrospective laboratory study",
+    "authors": "Chen T et al.",
+    "publishedDate": "2026-12-19",
+    "journal": "Eur J Clin Microbiol Infect Dis",
+    "abstract": "To describe bacteria recovered from pediatric sputum cultures over eight years by year, age, and clinical setting, with semi-quantitative growth and selected antimicrobial resistance phenotypes. Organism recovery was not interpreted as proof of causative infection. This single-center retrospective laboratory study analyzed positive pediatric sputum culture records dated 2018-2025. Because the export had already been de-duplicated to one record per encounter identifier-reported organism, encounter-organism records were analyzed and specimen positivity was not calculated. Organism names were standardized, growth grades were summarized for selected Gram-negative organisms, and resistance phenotypes were inferred from structured AST fields among records with an interpretable result. Pooled proportions are reported with Wilson 95% confidence intervals; annual values are descriptive. Of 18,195 supplied rows, 18,186 eligible encounter-organism records (16,260 encounter identifiers) remained after exclusions. Streptococcus pneumoniae (23.7%), Haemophilus influenzae (22.0%), Staphylococcus aureus (15.9%), and Moraxella catarrhalis (10.4%) predominated. Among E. coli, K. pneumoniae, A. baumannii complex, and P. aeruginosa, 2,345/3,652 records with an interpretable growth grade (64.2%) were 1+. MRSA was identified in 38.1% of S. aureus records (1,103/2,892), and third-generation cephalosporin resistance in 37.0% of E. coli and 17.7% of K. pneumoniae records. Carbapenem resistance ranged from 0.1% in E. coli to 8.5% in P. aeruginosa. The records describe age-, setting-, and year-specific variation in bacteria recovered from pediatric sputum and frequent low-grade growth among selected Gram-negative organisms. These laboratory findings cannot distinguish infection from colonization or contamination and do not estimate specimen positivity, acquisition, or treatment effects.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212321/",
+    "doi": "10.1007/s10096-026-05741-9"
+  },
+  {
+    "id": "43212820",
+    "source": "PubMed",
+    "title": "Integrating Biofilms and Antimicrobial Resistance in Graduate Education: Evaluation of a Hands-On International Winter School",
+    "authors": "Afonso AC et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Biochem Mol Biol Educ",
+    "abstract": "Antimicrobial resistance (AMR) and biofilm formation are complex molecular bioscience challenges that require educational approaches integrating conceptual understanding, laboratory practice, data interpretation, and interdisciplinary collaboration. This study presents an exploratory evaluation of an international winter school on AMR and biofilms implemented within the InnovAntiBiofilm project and the European University Alliance for Global Health (EUGLOH). The program combined lectures, hands-on laboratory activities, case-based discussions, data analysis, and collaborative tasks for MSc and PhD students from diverse academic backgrounds. A structured anonymous post-course questionnaire was completed by 16 participants from five nationalities, assessing perceived knowledge, skills, attitudes, educational experience, learning gains, and networking outcomes. Participants reported high levels of agreement across the evaluated domains, particularly regarding interdisciplinary collaboration, the global relevance of AMR, and the contribution of biofilms to antimicrobial resistance. Perceived learning gains were strongest for understanding AMR and biofilm-associated antimicrobial tolerance, with participants also reporting increased confidence in scientific discussion and data analysis. Correlation analysis indicated positive associations between perceived knowledge and confidence, learning gains and confidence, and educational experience and perceived learning outcomes. Qualitative responses identified hands-on laboratory activities, interdisciplinary interaction, and networking as the most valued aspects of the winter school. Participants also reported greater awareness of biofilms as contributors to AMR and intentions to apply the acquired knowledge in research, industrial, and collaborative contexts. Overall, the findings suggest that short-term, hands-on, interdisciplinary training can provide a valuable model for introducing and consolidating AMR and biofilm concepts in graduate-level molecular bioscience education.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212820/",
+    "doi": "10.1002/bmb.70098"
+  },
+  {
+    "id": "43212320",
+    "source": "PubMed",
+    "title": "Design of dual-function antibiotics using deep learning",
+    "authors": "Cesaro A et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Nat Chem Biol",
+    "abstract": "The rise of antimicrobial resistance has rendered many treatments ineffective, posing public health challenges. Intracellular infections are particularly difficult to treat because conventional antibiotics fail to neutralize pathogens hidden within human cells. Designing molecules that penetrate human cells while preserving antimicrobial activity has historically been a major challenge. Here we introduce ApexDuo, a deep learning workflow that couples peptide generation with downstream antimicrobial and cell-penetrating prioritization to identify peptides with both properties. From 50 million artificial intelligence-generated peptides, 60 candidates were selected for synthesis and 52 were sufficiently soluble for testing. Of these, 9 and 43 showed antibacterial activity against Staphylococcus aureus and Listeria monocytogenes, respectively. Turingcin-46 penetrated mammalian cells and reduced intracellular S. aureus and L. monocytogenes. In mouse models of skin abscess and peritonitis, Turingcin-46 reduced bacterial loads by up to two orders of magnitude. ApexDuo generated dual-acting peptide antibiotics, opening avenues for designing molecules with more than one function. ApexDuo uses an encoder, latent space, decoder, and property predictors to generate dual-acting peptide candidates. The schematic illustrates intracellular infections caused by Staphylococcus aureus and Listeria monocytogenes and highlights Turingcin-46 as a representative candidate.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212320/",
+    "doi": "10.1038/s41589-026-02400-0"
+  },
+  {
+    "id": "43211957",
+    "source": "PubMed",
+    "title": "Structure-guided engineering of a phage-derived depolymerase Gp50 targeting the K3-type capsule of drug-resistant Acinetobacter baumannii",
+    "authors": "Li G et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Int J Biol Macromol",
+    "abstract": "Multidrug-resistant Acinetobacter baumannii represents a severe global public-health challenge owing to pervasive antibiotic resistance. Phage-encoded depolymerases serve as promising anti-virulence therapeutics, yet their clinical translation is hampered by structural fragility, limited antibacterial potency and host-range constraints. KL3 is among the most prevalent K locus (KL) types identified in clinical A. baumannii isolates, rendering its predicted K3 capsular polysaccharide (CPS) a key target for depolymerase-based interventions. In this work, we functionally characterized phage tail fiber protein Gp50 and confirmed its intrinsic depolymerase activity toward K3-type CPS. Removal of the unstable N-terminal domain yielded a truncated variant, Gp50-RC, which exhibited substantially improved tolerance to thermal, chemical, and proteolytic stresses while maintaining robust CPS-degrading capacity. Gp50-RC facilitated complement-dependent immune clearance, inhibited surface-associated bacterial motility, and resensitized resistant isolates to conventional antibiotics. Using this stable scaffold, we developed an N-terminal fusion protein with elevated potency. We further optimized a lyophilized formulation compatible with pulmonary and systemic delivery, and systematically verified the biosafety and multi-route in vivo therapeutic performance of Gp50-RC and its fusion derivative. Collectively, this study establishes a rational protein-engineering workflow and delivers lead candidates to tackle multidrug-resistant A. baumannii infections.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211957/",
+    "doi": "10.1016/j.ijbiomac.2026.155710"
+  },
+  {
+    "id": "43211941",
+    "source": "PubMed",
+    "title": "Porphyrin-loaded electrospun pullulan/ethyl cellulose nanofibers as antimicrobial photodynamic materials",
+    "authors": "Lopes A et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Int J Biol Macromol",
+    "abstract": "Antimicrobial resistance is a global health threat, driving the search for alternative strategies such as antimicrobial photodynamic therapy (aPDT). Here, porphyrin-loaded electrospun polysaccharide nanofibers were fabricated from ethyl cellulose (EC) and pullulan by monoaxial and coaxial electrospinning, using two tetracationic porphyrins (TPyOHP or TMPyP) differing in the peripheral substituents (2-hydroxyethyl and methyl, respectively). Fibers were uniform and randomly oriented, with electrospinning configuration causing no substantial change in overall morphology. However, polymer composition and porphyrin type strongly influenced fiber diameter, encapsulation efficiency (EE), and nanoscale mechanical and interfacial properties. EE was highest in core-shell fibers with the porphyrin in the pullulan core protected by an EC and poly(ethylene oxide) (PEO) shell. Coaxial fibers containing TPyOHP in a pullulan-rich core and an EC/PEO shell showed the best combination of aqueous stability, EE, and photodynamic performance. Encapsulated TPyOHP displayed superior photodynamic activity toward a methicillin-resistant Staphylococcus aureus (MRSA) strain compared with TMPyP, despite comparable activity in solution, which may reflect more favorable porphyrin-polymer interactions and improved accessibility of reactive oxygen species (ROS). These findings suggest that biological performance may depend not only on overall ROS generation, but also on its spatial localization at the fiber-bacterium interface, highlighting microenvironmental control as a potential design principle for antimicrobial photodynamic biomaterials.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211941/",
+    "doi": "10.1016/j.ijbiomac.2026.155671"
+  },
+  {
+    "id": "43211680",
+    "source": "PubMed",
+    "title": "Evidence-Based Management of Acute Pseudomembranous Oral Candidiasis Using the Homeopathic Nosode Candida albicans: A Clinical Case Report and Review of the Contemporary Medical Literature",
+    "authors": "Khan E",
+    "publishedDate": "2026-12-18",
+    "journal": "Homeopathy",
+    "abstract": "Oral candidiasis, predominantly caused by, is a common opportunistic fungal infection, particularly among immunocompromised individuals. Increasing antifungal resistance and recurrent infections highlight the need for additional therapeutic approaches. Homeopathic nosodes, prepared from potentized microorganisms, are proposed to stimulate host defense mechanisms and may offer a complementary treatment option. A 32-year-old female presented with white, scrapable oral plaques and an intense burning sensation. Acute pseudomembranous oral candidiasis was diagnosed after excluding potentially malignant disorders. The patient received30C in fractional doses according to homeopathic susceptibility and isopathic principles. Clinical progress was assessed weekly, and the Modified Naranjo Criteria for Homeopathy (MONARCH) was applied to evaluate causal attribution. Complete resolution of oral lesions and symptoms occurred within 14 days. No adverse effects or homeopathic aggravations were observed. The MONARCH score was +&#x2009;8, suggesting a potentially causal relationship between the intervention and clinical improvement. This case demonstrates successful management of acute oral candidiasis using thenosode without conventional antifungal therapy. It highlights the importance of accurate diagnosis and suggests that homeopathic nosodes warrant further investigation as a potential therapeutic option amid growing antimicrobial resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211680/",
+    "doi": "10.1055/a-2913-8387"
+  },
+  {
+    "id": "43210600",
+    "source": "PubMed",
+    "title": "Implementing the AI-PLA teaching philosophy in antimicrobial education: An exploratory evaluation of student acceptance and learning outcomes",
+    "authors": "He J et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Medicine (Baltimore)",
+    "abstract": "Amid the serious global challenge of antimicrobial resistance, cultivating pharmaceutical professionals with competence in rational medication use is of critical importance. Traditional teaching models show significant limitations in knowledge updating and in training for clinical decision-making. To address these gaps, this study evaluated an innovative teaching philosophy, artificial intelligence-integrated problem-based learning, among pharmacy-related students from 4 Chinese universities. The approach builds a closed-loop learning cycle from knowledge to application, using artificial intelligence to generate dynamic case scenarios, integrate evidence-based knowledge, and simulate clinical assessments. In a comparative study of 120 students, the intervention group achieved a higher mean test score than the control group (77.80&#x2005;&#xb1;&#x2005;25.92 vs 71.05&#x2005;&#xb1;&#x2005;23.11), although the overall difference was not statistically significant (Hedges' g&#x2005;=&#x2005;0.27, 95% confidence interval&#x2005;=&#x2005;-0.12 to 0.66). The distribution of score tiers differed significantly between groups (Fisher exact P&#x2005;=&#x2005;.003), with a markedly higher proportion of top-tier (81-100) scorers in the intervention group (39.0% vs 10.5%), a pattern that persisted within every academic-stage stratum (standardized excellent rate 37.0% vs 6.0%); however, no individual stratum remained significant after false-discovery-rate control, and these exploratory findings require confirmation. Artificial intelligence-integrated problem-based learning may offer a promising pathway for reforming education in dynamic disciplines such as antimicrobial therapy, although its long-term efficacy warrants further validation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210600/",
+    "doi": "10.1097/MD.0000000000052007"
+  },
+  {
+    "id": "43210090",
+    "source": "PubMed",
+    "title": "Natural Products for Pathogen Disarmament: Antivirulence Compounds from Streptomyces",
+    "authors": "Beaton ADM et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "J Appl Microbiol",
+    "abstract": "Traditional antibiotic therapies impose strong selective pressure on bacteria, driving the evolution and spread of antimicrobial resistance. Consequently, there is an urgent need to develop alternative strategies for treating bacterial infections while minimising this selective pressure. Antivirulence (AV) therapies represent a promising alternative by disarming pathogens through targeting key components of their virulence machinery at sub-inhibitory concentrations. By interfering with processes such as toxin production, host cell adhesion, and secretion systems, AV compounds are proposed to reduce the selective pressure for resistance compared with conventional antibiotics, potentially extending their clinical lifespan. Furthermore, owing to their targeted mode of action, these therapies are expected to have a reduced impact on the host microbiota. Natural products have long served as a rich source of antimicrobial agents, and members of the genus Streptomyces remain the most prolific producers of bioactive specialised metabolites. Although Streptomyces-derived compounds have traditionally been investigated for bactericidal or bacteriostatic activity, growing evidence indicates that these organisms also produce a diverse range of metabolites capable of selectively modulating bacterial virulence. In this review, we summarise the current knowledge of AV compounds produced by Streptomyces. We discuss well-characterised examples, including the type III secretion system inhibitors guadinomines and aurodox, quorum-sensing inhibitors such as piericidins, and biofilm inhibitors including acidonemycins. We highlight their biological activities, biosynthetic origins, and emerging mechanisms of action, and consider broader themes that unite Streptomyces-derived AV molecules, including their potential ecological roles in microbial competition and communication.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210090/",
+    "doi": "10.1093/jambio/lxag308"
+  },
+  {
+    "id": "43209807",
+    "source": "PubMed",
+    "title": "Dietary supplementation with low-dose Sophora alopecuroides reshapes gut microbiome succession and suppresses resistome expansion in laying chicks",
+    "authors": "Zhao H et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "mSphere",
+    "abstract": "Plant-derived feed additives are increasingly used as alternatives to in-feed antibiotics, but their effects on gut microbiome maturation and resistome development remain unclear. This study investigated the effects of different doses ofand Maxing Shigan decoction (MXSGD) on gut microbiome maturation and resistome dynamics in laying chicks. A total of 300 chicks were assigned to four treatments: control (CON), high-dose(KH; 5.0 g/kg feed), low-dose(KL; 2.5 g/kg feed), and MXSGD (MX; 1.0 g/kg feed), with three replicate pens of 10 chicks per treatment, and sampling on days 3, 28, and 49. Cecal contents from three chicks per replicate were pooled, yielding 30 metagenomic samples. Compared with the other treatments, low-doseinduced the most pronounced restructuring of gut microbial composition during early intestinal maturation, with prominent effects on day 49. Functional annotation revealed increased representation of pathways associated with carbohydrate metabolism, energy metabolism, and xenobiotics biodegradation and metabolism. KL significantly reduced antibiotic resistance gene (ARG) richness (Kruskal-Wallis test,= 0.0497) and altered resistome composition (permutational multivariate analysis of variance [PERMANOVA],= 0.481,= 0.003). Multidrug efflux, tetracycline, macrolide, and &#x3b2;-lactam resistance genes predominated. ARG-host co-occurrence networks showed fewer associations following KL supplementation, suggesting reduced ecological connectivity and potential resistance dissemination. KH and MX had comparatively weaker effects on microbial succession, functional pathways, and resistome organization. Overall, low-dosemodulated gut microbiome maturation and microbial functional potential while constraining resistome expansion, supporting its potential as a phytogenic feed additive for antibiotic-reduction strategies in poultry production. Poultry gut microbiota development shapes pathogen carriage and antibiotic resistance dissemination. We found low-dosereshapes gut microbial succession rather than accelerating normal microbiota maturation. This herbal intervention reduces opportunistic pathogens, enriches short-chain fatty acids (SCFA) -producing bacteria, and suppresses resistance-related functions. It markedly reduces antimicrobial resistance gene abundance and resistome complexity and breaks Proteobacteria-dominated ARG-host networks. This work provides a promising botanical strategy to control resistome risks in poultry production.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209807/",
+    "doi": "10.1128/msphere.00658-26"
+  },
+  {
+    "id": "43209798",
+    "source": "PubMed",
+    "title": "Plant-Associated Organic Acids Differentially Affect Antibiotic Resistance Gene Abundance in Wheat-Planted and Unplanted Soils",
+    "authors": "Shao T et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "J Agric Food Chem",
+    "abstract": "Antibiotic resistance genes (ARGs) pose potential food-chain risks in agricultural soils. Plant-associated organic acids may influence soil ARGs, but their effects under different planting conditions remain unclear. We investigated how DL-malic acid, caffeic acid, and hexadecanoic acid affected ARGs and mobile genetic elements (MGEs) in wheat-planted and unplanted soils. In unplanted soil, DL-malic acid significantly decreased eight of the nine ARGs and intI1 but increased blaPER; caffeic acid decreased seven ARGs but increased tetO; and hexadecanoic acid decreased five ARGs but increased tetO and blaTEM. In wheat-planted soil, DL-malic acid decreased blaOXA1 but increased tetA, sul1, and blaPER; caffeic acid caused no significant changes in the nine ARGs; and hexadecanoic acid decreased six ARGs but increased blaPER. Environmental and microbial analyses suggested associations with soil properties, bacterial communities, and MGE markers. These results suggest that organic acid effects on selected ARGs vary between wheat-planted and unplanted soils.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209798/",
+    "doi": "10.1021/acs.jafc.6c10410"
+  },
+  {
+    "id": "43209370",
+    "source": "PubMed",
+    "title": "In vitro and in vivo antimicrobial activity of Phage_Pae01 against Pseudomonas aeruginosa isolates from wound infections",
+    "authors": "Li Z et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Microbiol Spectr",
+    "abstract": "is a major opportunistic pathogen in wound infections and remains difficult to eradicate because of its biofilm-forming capacity and increasing antimicrobial resistance. Bacteriophage therapy has emerged as a promising alternative to conventional antibiotics. In this study, we systematically evaluated theandantimicrobial activity of the previously characterized lytic phage Phage_Pae01 against clinicalisolates recovered from wound infections. At 10plaque-forming units (PFU)/mL, Phage_Pae01 produced positive spot assay results for 54 of 76 wound-derived clinical isolates (71.1%). Subsequent efficiency of plating (EOP) testing identified 30 isolates with EOP values >0.001, accounting for 39.5% of the full collection. Minimum inhibitory titers (MITs) varied widely among the 54 spot assay-positive isolates. MITs ranged from 10 to 10PFU/mL in 40.7% of isolates, from 10to 10PFU/mL in 5.6%, and from 10to 10PFU/mL in 35.2%; the remaining 18.5% had MITs >10PFU/mL. Ininfection models, Phage_Pae01 treatment significantly improved the survival of larvae infected with Pa021 or PA-wd30 compared with the corresponding untreated controls (< 0.0001), whereas protection against PA-wd78 was limited. In addition, in a rat wound infection model, topical administration of Phage_Pae01 significantly accelerated wound healing, resulting in a wound closure rate of 95% by day 12. Together, these findings demonstrate that Phage_Pae01 has promising therapeutic activity against wound-derived, including carbapenem-resistant(CRPA) and non-CRPA strains, and support its further preclinical development as a potential antibacterial agent. Bacteriophage therapy is widely recognized as a promising antibiotic alternative for multidrug-resistant bacterial infections. However, standardized laboratory workflows for evaluating phage performanceandremain unavailable for clinical microbiology laboratories. Adapting established antibiotic assessment frameworks and previously reported phage therapy protocols, this study systematically characterized the therapeutic performance of lytic phage Phage_Pae01 against wound-derived clinicalisolates including carbapenem-resistant strains. Usingand rat wound infection models, we validated its antibacterial and woundhealing activity. These results provide reference data to support future development of standardizedevaluation criteria for clinical phage therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209370/",
+    "doi": "10.1128/spectrum.02442-26"
+  },
+  {
+    "id": "43209284",
+    "source": "PubMed",
+    "title": "Draft genome sequence of a multidrug-resistant E. coli Ec-AP06F strain isolated from cattle in Mymensingh, Bangladesh",
+    "authors": "Pondit A et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Microbiol Resour Announc",
+    "abstract": "We report the draft genome sequence of anEc-AP06F strain isolated from Cattle in Mymensingh City, with a total length of 4,490,022 bp, 49 antimicrobial resistance genes, and 41 predicted virulence factor genes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209284/",
+    "doi": "10.1128/mra.00895-26"
+  },
+  {
     "id": "43207571",
     "source": "PubMed",
     "title": "Environmental reservoirs and high-risk clones of Pseudomonas aeruginosa: genomic adaptation, antimicrobial resistance evolution, and clinical transmission",
@@ -460,6 +592,72 @@
     "abstract": "is a major cause of healthcare-associated infections and multidrug-resistant (MDR) Gram-negative disease. Genomic and epidemiological evidence highlights the circulation of epidemic high-risk clones (HiRCs), including ST235, ST111, ST175, ST308, and ST395, across aquatic and clinical environments. Wastewater, natural waters, drinking water distribution networks, and hospital plumbing may serve as reservoirs supporting bacterial persistence and transmission, although culture-based surveillance may underestimate non-culturable populations. These lineages combine intrinsic resistance, mutational adaptation, horizontal gene acquisition, and physiological mechanisms, including biofilm formation, persister cells, and viable-but-nonculturable states. Environmental stressors, particularly heavy metals, disinfectants, and subinhibitory antibiotic concentrations, may promote antimicrobial resistance through co-selection. Metal-resistance systems, such as CzcRS, can experimentally influence antibiotic susceptibility, although their environmental contribution remains insufficiently established. Genomic similarities between environmental and clinical isolates further suggest potential water-associated transmission. This review examines the genomic architecture, evolutionary mechanisms, resistance biology, environmental ecology, and clinical implications of these clones. It proposes an integrated mitigation framework for the water-hospital continuum, combining genomic surveillance, infrastructure engineering, wastewater management, and antimicrobial stewardship. Focusing on the human-environment interface, it also identifies animal, agricultural, soil, and food reservoirs as knowledge gaps requiring investigation within a comprehensive One Health framework.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207571/",
     "doi": "10.1080/09603123.2026.2781269"
+  },
+  {
+    "id": "43198838",
+    "source": "PubMed",
+    "title": "Molecular mechanisms by which quorum sensing regulates the conjugative transfer of antibiotic resistance plasmid",
+    "authors": "Nie J et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Environ Res",
+    "abstract": "The dissemination of antibiotic resistance genes (ARGs) in the environment poses a serious threat to human health and ecological security. Conjugation is a major route for the horizontal transfer of ARGs, and quorum sensing (QS), a key mechanism of microbial communication, is believed to influence this process. In this study, a conjugation model was established using Escherichia coli DH5&#x3b1; carrying the RP4 plasmid as the donor and E. coli HB101 as the recipient. We examined the effects of exogenous C8-HSL and the QS inhibitor coumarin on plasmid conjugative transfer, and further explored the underlying mechanisms by combining analyses of bacterial physiological and biochemical characteristics with transcriptomic data. The results showed that 0.01&#x202f;mg/L C8-HSL significantly promoted conjugative transfer by 208.85%, whereas coumarin inhibited it by 89.28% at sub-inhibitory concentrations. At the physiological and biochemical levels, both compounds affected cell surface hydrophobicity, lactate dehydrogenase activity, and EPS secretion in the donor-recipient system, with different response trends. Transcriptomic analysis further revealed distinct molecular responses related to conjugative transfer. C8-HSL enhanced QS-related responses and transport functions, and affected biofilm remodeling, cell surface structure, and DNA repair. This was accompanied by overall upregulation of RP4 plasmid tra/trb genes. In contrast, coumarin disrupted QS-related responses, impaired transport and energy metabolism, and downregulated key conjugation genes. Together, these changes likely promoted or suppressed RP4 plasmid conjugative transfer, respectively. These findings provide experimental evidence for controlling the horizontal spread of ARGs through QS-based intervention.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198838/",
+    "doi": "10.1016/j.envres.2026.126457"
+  },
+  {
+    "id": "43211567",
+    "source": "PubMed",
+    "title": "Microalgae-bacteria-fungi symbiosis for removing nutrients and antibiotic resistance genes from swine wastewater under polyethylene microplastic stress",
+    "authors": "Mei Y et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "J Hazard Mater",
+    "abstract": "Swine wastewater contains co-occurring polyethylene microplastics (PE-MPs) and antibiotic resistance genes (ARGs), posing serious ecological risks to aquatic and farmland soil environments. A ternary symbiotic pellet system of Chlorella vulgaris-Bacillus licheniformis-Aspergillus niger was built to explore PE-MPs toxic effects on swine wastewater treatment and intracellular/extracellular ARGs (iARGs, eARGs) attenuation. Gradient tests revealed the consortium exhibited a non-monotonic response consistent with aggregation-dependent bioavailability under PE-MPs exposure. Under 10&#x202f;mg&#x202f;LPE-MP exposure, COD and TN removal dropped from 87.79% and 68.82-71.49% and 48.86%. PE-MPs destroyed fungal 3D hyphal networks and triggered oxidative stress and cytolysis. On day 10, higher extracellular ARGs abundances were observed under PE&#x2011;MPs stress, pointing to a correlative hypothetical hazard of horizontal gene transfer. Since direct transformation&#x2011;conjugation experiments were not carried out, a causal relationship between PE&#x2011;MP exposure and real HGT events cannot be verified. Multi-omics uncovered three disturbed pathways: tricarboxylic acid cycle, aminoacyl-tRNA biosynthesis and lipid homeostasis. Time-controlled partial correlation showed biomass and EPS strongly correlated with ARGs removal, while aqueous PE-MPs showed marginally non-significant negative correlation for iARGs removal (P&#x202f;=&#x202f;0.07). This study provides theoretical basis for low-carbon remediation of microplastic-ARGs co-contaminated livestock wastewater.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211567/",
+    "doi": "10.1016/j.jhazmat.2026.144540"
+  },
+  {
+    "id": "43211517",
+    "source": "PubMed",
+    "title": "Imipenem/Cilastatin/Relebactam for severe gram-negative infections in critically Ill patients: a real-world retrospective cohort study",
+    "authors": "Soulountsi V et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "Diagn Microbiol Infect Dis",
+    "abstract": "Real-world evidence on the use of imipenem/cilastatin/relebactam (IMI/REL) in critically ill patients remains limited. We describe the utilization, clinical outcomes and safety of IMI/REL in an intensive care unit (ICU) cohort with a high burden of antimicrobial resistance. This retrospective single-center study included adult ICU patients receiving IMI/REL for &#x2265;72 hours for suspected or confirmed Gram-negative infections. The primary analysis included patients who completed the planned IMI/REL course and patients discontinuing because of treatment failure. Primary outcomes included clinical cure and 28-day all-cause mortality (ACM). Secondary outcomes included Day-14 clinical status, microbiological eradication, recurrence, and safety. Of 35 patients, 26 completed treatment, seven discontinued because of treatment failure, and two discontinued for unrelated reasons. Hospital-acquired or ventilator-associated pneumonia accounted for 62.9% of infections and Pseudomonas aeruginosa was isolated in 77.1%. New Delhi Metallo-&#x3b2;-lactamase producing organisms and pandrug-resistant isolates accounted for 28.6% and 17.1%, respectively. In the primary analysis population (n&#x202f;=&#x202f;33), clinical cure was 57.6% (19/33; 95% CI 39.2-74.5) and 28-day ACM was 36.4% (12/33; 95% CI 20.4-54.9). Among completers, corresponding rates were 73.1% and 30.8%. Combination therapy was used in 68.6%. Treatment-related acute kidney injury occurred in four completers; no toxicity-related discontinuations were reported. In our cohort with a high antibiotic resistance burden, IMI/REL was used mainly for P. aeruginosa pneumonia, frequently in combination with other agents, with encouraging clinical outcomes and no toxicity-related treatment discontinuations. Although the study design precludes definitive conclusions regarding effectiveness, these findings provide valuable real-world data and warrant further investigation in larger prospective studies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211517/",
+    "doi": "10.1016/j.diagmicrobio.2026.117830"
+  },
+  {
+    "id": "43211398",
+    "source": "PubMed",
+    "title": "Integron architecture and the divergent fates of resistance determinants in Salmonella Infantis carrying the pESI megaplasmid",
+    "authors": "Cheng DW",
+    "publishedDate": "2026-12-17",
+    "journal": "Int J Food Microbiol",
+    "abstract": "The pESI megaplasmid of emergent Salmonella enterica serovar Infantis is the best-documented antimicrobial-resistance development in the United States meat supply. The dominant clone, ESI-CTX-M-65, rose from 3.6% to 31.8% of Salmonella isolates from US chicken between 2014 and 2022, yet mean resistance-gene content per plasmid fell from approximately nine to five. Both observations are secure; their joint interpretation is not. This work re-examines the plasmid architecture underlying that decline and argues that the standard reading is inverted. Resistance genes on pESI occupy two integron-defined compartments: a replicon-proximal class 1 integron region (aadA1, qacE&#x394;1, sul1, the mer operon and tet(A)) that held above 0.8 prevalence throughout, and a distal class 2 integron region that was progressively lost. The stable compartment carries no determinant that constrains therapy for invasive non-typhoidal salmonellosis, and two of its loci are not antibiotic-resistance genes at all. The clinically decisive gene, bla, lies in the labile compartment and is declining (52.4% in human versus 30.0% in food-animal isolates by 2022). A determinant-weighting rubric defined for invasive non-typhoidal salmonellosis replaces gene counting, and a co-selection hypothesis is advanced for the stable compartment. Set against the lineage's vertically co-inherited components (chromosomal gyrA D87Y and nfsA, and the prophage &#x3a6;ESI, reported to accompany pESI carriage at an odds ratio of 147), every element of the co-adapted core is of low therapeutic weight, and blais best interpreted as a passenger rather than a constituent. Three analyses executable on public data are specified.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211398/",
+    "doi": "10.1016/j.ijfoodmicro.2026.112188"
+  },
+  {
+    "id": "43209138",
+    "source": "PubMed",
+    "title": "Elizabethkingia infections-Diagnosis, antimicrobial resistance, treatment, and infection control: A review",
+    "authors": "Asiri T et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "Biomol Biomed",
+    "abstract": "Elizabethkingia&#xa0;species are emerging opportunistic Gram-negative pathogens with intrinsic resistance to multiple antimicrobial agents. Healthcare-associated outbreaks have been linked to contaminated water systems and medical devices. Infections, particularly those caused by E. anophelis&#xa0;and E. meningoseptica, include meningitis, sepsis, and pneumonia and can be fatal in neonates, immunocompromised patients, and critically ill patients. This narrative review synthesizes evidence on species identification, epidemiology, antimicrobial resistance, treatment, and infection control, integrating genomic and clinical perspectives. Conventional biochemical assays and matrix-assisted laser desorption/ionization-time-of-flight mass spectrometry (MALDI-TOF MS) may misidentify species when reference databases are incomplete. Molecular methods, including 16S rRNA gene sequencing, polymerase chain reaction (PCR)-based assays, and whole-genome sequencing (WGS), improve species delineation, although some closely related species remain difficult to distinguish and routine WGS implementation faces practical limitations. Antimicrobial susceptibility varies across species, isolates, and testing methods, and no standardized treatment regimen has been established. Minocycline, rifampin, fluoroquinolones, and piperacillin-tazobactam show variable activity; antimicrobial combinations have demonstrated promising findings in laboratory studies, animal models, and selected clinical reports. Intraventricular therapy has been reported as part of multimodal management of complicated central nervous system (CNS) infection, but its independent contribution to recovery is uncertain. Bacteriophage-based approaches remain experimental, with no established human efficacy. Accurate identification, susceptibility-guided treatment, surveillance, hand hygiene, and environmental source control are central to management. Further clinical studies are needed to validate emerging therapies and define optimal regimens while distinguishing preclinical activity from clinical effectiveness.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209138/",
+    "doi": "10.17305/bb.2026.14876"
+  },
+  {
+    "id": "43209098",
+    "source": "PubMed",
+    "title": "Plasmid-dependent phage effectively suppress pathogenic bacteria and antibiotic resistance plasmids in the chicken gut microbiome",
+    "authors": "Li J et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "ISME J",
+    "abstract": "Conjugative plasmids are a major vehicle for the dissemination of antimicrobial resistance (AMR) in gut microbiomes. Plasmid-dependent phage (PDP) are a promising option for directly targeting AMR plasmids, but the efficacy of PDP therapy in microbial communities that act as reservoirs of AMR is poorly understood. Here we test PDP efficacy by colonizing the chicken gut with Salmonella Typhimurium carrying a conjugative AMR plasmid (RP4) and then treating with a phage that targets the RP4 plasmid (PRD1) and/or a phage that targets S. Typhimurium (pLT2). Treatments containing PRD1 effectively suppressed both S. Typhimurium and RP4 to undetectable levels and prevented the transmission of RP4 to resident E. coli. In contrast, the pLT2 phage transiently suppressed S. Typhimurium but had a weak impact on the density of the RP4 plasmid and did not prevent the transmission of RP4 to resident Escherichia coli. PDP treatments led to minimal perturbations of gut microbiome composition and were not associated with appreciable selection for phage resistance. Our findings demonstrate the translational potential of plasmid-dependent phage in the gut microbiome, an ecologically important reservoir of AMR, and highlight the need to better understand the ecological and evolutionary impacts of phage on plasmids.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209098/",
+    "doi": "10.1093/ismejo/wrag320"
   },
   {
     "id": "43206545",
@@ -682,6 +880,17 @@
     "doi": "10.1080/17425255.2026.2766271"
   },
   {
+    "id": "43211391",
+    "source": "PubMed",
+    "title": "Biosecurity on poultry farms in Europe: A meta-review of reporting gaps",
+    "authors": "Mahmood Q et al.",
+    "publishedDate": "2026-12-16",
+    "journal": "Res Vet Sci",
+    "abstract": "Biosecurity is central to disease prevention in poultry production, yet the consistency and completeness of reporting on biosecurity measures (BSMs) across reviews of European poultry systems remain unclear. A meta-review was conducted to map reported BSMs and identify gaps in review-level evidence. Four databases (Web of Science, CAB Abstracts, AGRICOLA, and PubMed) were searched for reviews published during 2010-2026. Following PRISMA guidelines, 1629 records were screened and 27 studies met the inclusion criteria. Data were extracted for 40 BSMs grouped into eight predefined categories. BSMs coverage was rated as not mentioned, poor, moderate, or extensive. Each level was summarized as a percentage of study-measure combination within each biosecurity category and as a study count for each measure. Combining poor, moderate, and extensive coverage, the proportion of study and measure combinations was highest for hygiene management (44.0%) and feed, bedding and stock management (38.5%), and lowest for personnel and visitor management (19.3%) and transport (23.1%). Vaccination (18/27 studies) and cleaning and disinfection (17/27) were the most frequently mentioned measures. While only one study mentioned proximity to slaughterhouses. Campylobacter spp. was the most frequent focus (10 studies), followed by highly pathogenic avian influenza, Escherichia coli, and antimicrobial resistance (three studies each). This pattern suggests greater emphasis on food safety than animal health. Additionally, screened literature frequently lacked explicit reporting of poultry species and production system types. The findings indicate a need for improved reporting of BSMs, clearer differentiation of poultry species and production systems, and greater consideration of animal health-related biosecurity risks beyond foodborne pathogens.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211391/",
+    "doi": "10.1016/j.rvsc.2026.106518"
+  },
+  {
     "id": "43205010",
     "source": "PubMed",
     "title": "Impacts of combined microplastic and tetracycline pollution on Chinese cabbage growth and soil ecosystems",
@@ -713,17 +922,6 @@
     "abstract": "We sought to determine the impact of gut decontamination strategies (selective decontamination of the digestive tract and selective oral decontamination) on patient-level clinical and microbiologic outcomes and unit-level ecologic outcomes in patients with critical illness requiring mechanical ventilation. We searched MEDLINE&#xae;, Embase&#xae;, the Cochrane Library, and trial registries from inception to 7 October 2025. We included randomized controlled trials (RCTs) evaluating gut decontamination compared with standard and cohort studies reporting ecologic surveillance data in intensive care units (ICUs) implementing gut decontamination. We identified 39 RCTs (N = 37,449 patients) and 24 cohort studies (N > 383,159 patients). Overall, gut decontamination strategies probably reduce hospital mortality (relative risk [RR], 0.92; 95% confidence interval [CI], 0.86 to 0.97; moderate certainty), with regimens including intravenous antibiotics driving the mortality benefit compared with topical-only regimens. Gut decontamination strategies reduce bloodstream infections (RR, 0.68; 95% CI, 0.57 to 0.80; high certainty), mechanical ventilation duration (mean difference [MD], -0.91 days; 95% CI, -1.23 to -0.58; high certainty) and probably reduce ventilator associated pneumonia (RR, 0.44; 95% CI, 0.35 to 0.54; moderate certainty) and therapeutic antibiotic administration (RR, 0.63; 95% CI, 0.49 to 0.82; moderate certainty). Gut decontamination strategies may not increase antimicrobial resistance at patient or unit levels (low to moderate certainty). Gut decontamination strategies reduce hospital mortality, the duration of mechanical ventilation, VAP, bloodstream infections, and therapeutic antibiotic administration (moderate to high certainty). Importantly, gut decontamination strategies may not increase antimicrobial resistance at the patient or ICU level (low certainty). PROSPERO ( CRD420251158377 ); first submitted 12 October 2025.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43199739/",
     "doi": "10.1007/s12630-026-03245-w"
-  },
-  {
-    "id": "43198838",
-    "source": "PubMed",
-    "title": "Molecular mechanisms by which quorum sensing regulates the conjugative transfer of antibiotic resistance plasmid",
-    "authors": "Nie J et al.",
-    "publishedDate": "2026-12-16",
-    "journal": "Environ Res",
-    "abstract": "The dissemination of antibiotic resistance genes (ARGs) in the environment poses a serious threat to human health and ecological security. Conjugation is a major route for the horizontal transfer of ARGs, and quorum sensing (QS), a key mechanism of microbial communication, is believed to influence this process. In this study, a conjugation model was established using Escherichia coli DH5&#x3b1; carrying the RP4 plasmid as the donor and E. coli HB101 as the recipient. We examined the effects of exogenous C8-HSL and the QS inhibitor coumarin on plasmid conjugative transfer, and further explored the underlying mechanisms by combining analyses of bacterial physiological and biochemical characteristics with transcriptomic data. The results showed that 0.01 mg/L C8-HSL significantly promoted conjugative transfer by 208.85%, whereas coumarin inhibited it by 89.28% at sub-inhibitory concentrations. At the physiological and biochemical level, both compounds affected cell surface hydrophobicity, lactate dehydrogenase activity, and EPS secretion in the donor-recipient system, with different response trends. Transcriptomic analysis further revealed distinct molecular responses related to conjugative transfer. C8-HSL enhanced QS-related responses and transport functions, and affected biofilm remodeling, cell surface structure, and DNA repair. This was accompanied by overall upregulation of RP4 plasmid tra/trb genes. In contrast, coumarin disrupted QS-related responses, impaired transport and energy metabolism, and downregulated key conjugation genes. Together, these changes likely promoted or suppressed RP4 plasmid conjugative transfer, respectively. These findings provide experimental evidence for controlling the horizontal spread of ARGs through QS-based intervention.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198838/",
-    "doi": "10.1016/j.envres.2026.126457"
   },
   {
     "id": "43198817",
@@ -761,7 +959,7 @@
   {
     "id": "43198750",
     "source": "PubMed",
-    "title": "The Second Bite: Microbial Infections Post-Snakebite",
+    "title": "The second bite: Microbial infections post-snakebite",
     "authors": "Thakuria J et al.",
     "publishedDate": "2026-12-16",
     "journal": "Toxicon",
@@ -974,9 +1172,20 @@
     "authors": "Hassan I et al.",
     "publishedDate": "2026-12-16",
     "journal": "Microb Pathog",
-    "abstract": "Infectious diseases of poultry impose enormous economic burdens on global agricultural systems. However, conventional control strategies including vaccination, antimicrobial therapy, and biosecurity are increasingly constrained by pathogen antigenic variation, the accelerating spread of antimicrobial resistance (AMR), and the structural vulnerabilities inherent to high-density commercial production. Long non-coding RNAs (lncRNAs), defined as non-protein-coding transcripts exceeding 200 nucleotides, have emerged as key regulators of immune gene expression, acting predominantly through epigenetic reprogramming of the host transcriptome. The review discusses the epigenetic regulation of immune responses by lncRNAs in the context of three major poultry bacterial pathogens, Salmonella enterica, avian pathogenic Escherichia coli (APEC) and Mycoplasma gallisepticum, and the three epigenetic axes in which lncRNAs have been proposed to work: DNA methylation regulated by DNA methyltransferases (DNMTs), post-translational modifications of histones regulated by histone acetyltransferases (HATs), histone deacetylases (HDACs) and histone methyltransferases, and ATP-dependent chromatin remodeling. The evidence base is markedly uneven, and we grade it explicitly. For APEC, two chicken macrophage lncRNAs have been functionally validated. For M. gallisepticum, a single chicken lncRNA has been functionally characterised, and it acts as a competing endogenous RNA rather than through a demonstrated chromatin mechanism. For Salmonella, no chicken lncRNA has yet been functionally characterised; the available non-coding RNA data come from duck granulosa cells, so a regulatory role for lncRNAs in chicken salmonellosis is suggested by microRNA and DNA-methylation studies but remains to be verified experimentally in chickens. Because almost all functional work to date has been performed in cultured macrophage or fibroblast cell lines, extrapolation to intact birds of different breeds, ages and tissues is not yet warranted. We emphasize this unequal evidence base as a key research gap and evaluate the potential translatability of lncRNAs as early-detection diagnostic markers, targets for antisense oligonucleotide (ASO)-based therapy, and markers for genomic selection of disease-resistant bird lines, while setting these prospects against the nucleic-acid delivery, flock-scale administration, cost and regulatory barriers that remain unresolved in poultry. Overall, lncRNA-mediated epigenetic regulation remains a promising yet under-characterised area in avian bacterial diseases.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192740/",
     "doi": "10.1016/j.micpath.2026.108970"
+  },
+  {
+    "id": "43211217",
+    "source": "PubMed",
+    "title": "pH and hyaluronidase responsive HPK nanospheres for refractory gram-negative bacterial infections: Coordinated antibacterial and anti-inflammatory therapy",
+    "authors": "Zhong W et al.",
+    "publishedDate": "2026-12-15",
+    "journal": "Biomaterials",
+    "abstract": "Refractory Gram-negative bacterial infections remain difficult to treat because antimicrobial resistance, biofilm-associated tolerance, intracellular persistence, and excessive inflammatory responses frequently coexist, while the systemic toxicity of last-line antibiotics such as polymyxin B (PMB) limits therapeutic use. Here, we developed HPK nanospheres by conjugating PMB to oxidized hyaluronic acid (OHA) through acid-labile Schiff-base linkages, followed by electrostatic incorporation of the anti-inflammatory peptide KAFAK. HPK exhibited accelerated PMB release under acidic and hyaluronidase-containing conditions, supporting responsiveness to infection-relevant microenvironments. The formulation retained antibacterial activity against Gram-negative bacteria and reduced established biofilm biomass and intracellular bacterial burden while attenuating infection-associated oxidative and inflammatory responses. In mouse models of severe pneumonia and sepsis, HPK showed greater accumulation at infected sites than free PMB and improved infection-associated pathological outcomes with reduced organ injury. Collectively, these findings demonstrate that HPK integrates microenvironment-responsive PMB delivery with antibacterial and inflammation-modulating functions, providing a nanotherapeutic strategy for refractory Gram-negative bacterial infections.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211217/",
+    "doi": "10.1016/j.biomaterials.2026.124845"
   },
   {
     "id": "43208483",
@@ -1062,7 +1271,7 @@
     "authors": "Wang S et al.",
     "publishedDate": "2026-12-15",
     "journal": "J Environ Manage",
-    "abstract": "Under the context of global climate warming, rising environmental temperatures may influence the dynamics of ARGs by disturbing the structure and function of the host and its holobiont. However, how warming affects the distribution and evolutionary patterns of ARGs within the holobiont of aquatic larvae remains largely unclear. In this study, larvae of Eriocheir sinensis were used as a model, and two progressive warming regimes were established: a low-temperature treatment (LT; temperature increased from 14&#xb0;C to 19&#xb0;C over 14 days) and a high-temperature treatment (HT; temperature increased from 14&#xb0;C to 23&#xb0;C over 14 days). The results showed that HT impaired larval development, as evidenced by decreased levels of T-AOC, CAT, and SOD, along with increased MDA content. Amino acid metabolism and neural signaling-related pathways were reprogrammed. HT also increased the Chao1, ACE, and Shannon indices of the holobiont, while decreasing the Simpson index. Meanwhile, both total microbial abundance and the number of unique microbial taxa increased. Microbial networks became simplified under HT, accompanied by an enhancement of antibiotic biosynthesis-related functions. Moreover, HT elevated the absolute abundance of ARGs and MGEs, and the complexity of resistance networks, thereby increasing the resistance risk in larvae. Overall, these findings suggest that elevated temperature disrupts oxidative homeostasis and systemically amplifies the resistome within the crustacean larval holobiont, thereby increasing the risk of resistance dissemination in aquatic ecosystems. This study provides new theoretical insights into the mechanisms underlying antibiotic resistance propagation in aquatic animals under global warming.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192284/",
     "doi": "10.1016/j.jenvman.2026.131630"
   },
@@ -1073,7 +1282,7 @@
     "authors": "Dzhemiliev A et al.",
     "publishedDate": "2026-12-15",
     "journal": "World J Surg",
-    "abstract": "The full-scale invasion of Ukraine has sharply increased civilian and military trauma, creating a large demand for plastic and reconstructive surgery (PRS) and burn care. We aimed to characterize the challenges faced by Ukrainian surgeons providing reconstructive care during wartime and to identify priority actions. We conducted semi-structured video interviews in Ukrainian with reconstructive, burn, otolaryngology (ENT), and maxillofacial surgeons between November 2023 and February 2024, using purposeful, maximum-variation sampling. Recordings and field notes were analyzed using rapid qualitative analysis until thematic saturation; themes, subthemes, and their frequency across participants were described. Thirteen surgeons participated (10 male; reconstructive 6, burn 3, ENT 2, and maxillofacial 2). Eight themes and 17 subthemes emerged. Equipment and supplies, adaptations, and international collaboration were discussed by all participants; fragmented evacuation by 12, complexity of war injuries by 11, training gaps and workload by 9, and antimicrobial resistance by 8. Surgeons described the absence of a structured PRS pathway, combined blast injuries requiring staged reconstruction, multidrug-resistant infection, shortages ranging from basic instruments to microscopes, new techniques and protocols, missions valued for training but lacking follow-up, informal teleconsultation, and preventable tourniquet-related limb loss. Reconstructive care in wartime Ukraine is constrained by training gaps, multidrug-resistant infection, resource scarcity, and fragmented care pathways, yet surgeons show substantial adaptation. Priorities include a competency-based national PRS training pathway, antimicrobial stewardship, needs-driven equipment support, standardized referral pathways, and international missions coordinated with the national health system with defined follow-up.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191739/",
     "doi": "10.1002/wjs.70730"
   },
@@ -1084,7 +1293,7 @@
     "authors": "Park S et al.",
     "publishedDate": "2026-12-15",
     "journal": "Food Funct",
-    "abstract": "Single-cell protein (SCP) has potential as a food ingredient, but its safety requires product-specific toxicological evaluation. Heat-treated, driedhemoP 10.2-derived SCP was assessed through production-strain and product characterisation, oral toxicity and genotoxicity studies, and dietary-exposure modelling. Genomic screening identified no reportable antimicrobial-resistance or virulence-associated determinants within the applied criteria, and all nine antibiotic minimum inhibitory concentrations were at or below the cut-offs. Exploratory allergen-sequence screening identified similarities without establishing allergenicity of the processed SCP. In the 13 week rat study conducted under good laboratory practice according to Organisation for Economic Co-operation and Development (OECD) Test Guideline 408, no treatment-related adverse effects were identified up to 2000 mg per kg body weight (bw) per day, the highest tested dose and the reported no-observed-adverse-effect level (NOAEL). In females, thyroxine (T4) concentrations were significantly lower at all doses and triiodothyronine (T3) concentrations at 2000 mg per kg bw per day; these potentially treatment-related differences were considered non-adverse in the absence of corresponding changes in thyroid-stimulating hormone (TSH), thyroid weight or thyroid histopathology. The bacterial reverse-mutation andchromosome-aberration assays were negative under the tested conditions. Themicronucleus assay showed no increase in micronucleated polychromatic erythrocyte frequency, but target-tissue exposure was not demonstrated, limiting the negative result. Using single-day dietary-recall data, the lowest margin of exposure based on modelled 95th-percentile intake was 102 in female consumers aged 3-5 years; this ratio partly reflected the NOAEL/100 screening benchmark used to select proposed inclusion levels. The findings support continued product-specific evaluation of the SCP for prospective food use.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191296/",
     "doi": "10.1039/d6fo04481f"
   },
@@ -1095,7 +1304,7 @@
     "authors": "Green JA et al.",
     "publishedDate": "2026-12-15",
     "journal": "Pediatr Crit Care Med",
-    "abstract": "To evaluate the impact of a Testing Stewardship for Antibiotic Reduction (BrighT STAR) diagnostic stewardship program on blood culture use in a U.K. PICU. Retrospective cohort evaluating a quality improvement (QI) program. PICU, Alder Hey Children's National Health Service Foundation Trust, Liverpool, United Kingdom. All patients admitted to a 21-bedded PICU during a 24-month pre-intervention period (from January 2022 to December 2023) and an 18-month post-intervention period (from February 2024 to July 2025). A QI program guided by the BrighT STAR collaborative and implemented by local Pediatric Critical Care and Infection Prevention and Control teams. The primary outcome was blood culture rate per 1000 patient-days. Secondary outcomes included culture positivity, proportion of peripheral cultures, central line-associated bloodstream infection (CLABSI) rates, antimicrobial use in patients receiving extracorporeal membrane oxygenation (ECMO), mortality, and length of stay. Baseline blood culture rates were 236.36 per 1000 patient-days. Following BrighT STAR implementation, average monthly rates decreased to 166.74 per 1000 patient-days, a 29.5% reduction (95% CI, 23.92-33.37%). Culture positivity remained stable (10.0%), while peripheral culture collection increased from 17.9% to 34.5%. CLABSI rates decreased from 2.58 to 2.10 per 1000 line-days. Among ECMO patients, blood culture rates per ECMO day fell from 1.17 to 0.54, a 54.7% reduction (95% CI, 47.24-61.28%). Antibiotic exposure decreased from 1.79 to 1.58 days of therapy per ECMO day (15.3% reduction; 95% CI, 6.24-23.4%). Program adherence was 89.8%. No delays in recognition or treatment of bacteremia were identified, and balancing measures were comparable between periods. Diagnostic stewardship using the BrighT STAR methodology was associated with a reduction in blood cultures and antimicrobial exposure, supporting practice change and improved alignment with consensus recommendations in pediatric critical care.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191215/",
     "doi": "10.1097/PCC.0000000000004105"
   },
@@ -1106,7 +1315,7 @@
     "authors": "Hasan MY et al.",
     "publishedDate": "2026-12-15",
     "journal": "Microbiol Resour Announc",
-    "abstract": "Here, we report the draft genome sequence of theYH4.5-KU-BD isolate with probiotic potential. This bacterium consists of 37 contigs totaling 1,879,897 bp with a GC content of 37.16% and encodes 1,810 protein-coding sequences. This predicted non-human pathogenic strain contains no plasmids, virulence factors, or antimicrobial resistance genes.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191005/",
     "doi": "10.1128/mra.01265-26"
   },
@@ -1117,7 +1326,7 @@
     "authors": "Ke X et al.",
     "publishedDate": "2026-12-15",
     "journal": "Biodegradation",
-    "abstract": "Artificial sweeteners are increasingly recognized as persistent emerging contaminants that may impose non-antibiotic selective pressure on environmental antimicrobial resistance. However, their effects on antibiotic resistance genes (ARGs) in counter-diffusional biofilms remain unclear. This study examined how sucralose exposure affected ARG profiles, microbial communities, and functional genes in oxygen-based membrane biofilm reactors (O-MBfRs). Four parallel reactors were operated at different influent sucralose/sucrose ratios and analyzed by metagenomic sequencing. Sucralose removal was generally below 5%, indicating persistence rather than use as a biodegradable carbon source. Increasing sucralose fractions shifted communities from Undibacterium and Pelomonas toward stress-tolerant and resistance-associated taxa, including Phytobacter, Raoultella, Comamonas, Klebsiella, Escherichia, and Enterobacter. High-sucralose/low-sucrose conditions enriched co-selection markers, particularly mer- and ars-related genes, together with plasmid- or transposon-prone ARGs such as bla, ampC, aph(3'), arr, and oqxB. Functional analysis indicated enhanced carbohydrate transport, central carbon metabolism, biofilm surface remodeling, and oxidative stress responses. Principal component analysis linked residual sucralose, effluent COD, ARG abundance, and key taxa, suggesting that sucralose-driven community restructuring promoted ARG persistence. These findings show that persistent sucralose can reshape resistomes in engineered biofilms and should be considered in wastewater antimicrobial resistance risk control.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43190861/",
     "doi": "10.1007/s10532-026-10410-x"
   },
@@ -1128,7 +1337,7 @@
     "authors": "Vashishtha A et al.",
     "publishedDate": "2026-12-15",
     "journal": "Biofouling",
-    "abstract": "The extracellular polymeric substance matrix, metabolic heterogeneity, persister cells, polymicrobial interactions, and impaired host immunity make chronic biofilm-associated infections difficult to cure with conventional antimicrobial therapy. This review discusses precision nanotherapeutic approaches aimed at overcoming challenges posed by the biofilm infection microenvironment. Possible effects of pH, hypoxia, redox conditions, enzyme activity, and impaired perfusion on nanoparticle activation, drug release, and distribution in biofilms are discussed. Nanoplatforms discussed include lipid carriers, polymeric nanoparticles, hydrogels, nanozymes, metal-organic frameworks, biomimetic systems, and nanomotors. Payloads include antibiotics, antimicrobial peptides, matrix-degrading enzymes, quorum-sensing inhibitors, phages, nucleic acids, gas-releasing agents, and immunoregulatory payloads. Several nanoplatforms are potentially capable of altering the structure of biofilms, affecting host immune responses and promoting tissue healing, as suggested by preclinical studies. Their influence on recurrence and microbiome restoration in patients remains unconfirmed. While some infection-related nanomedicines are clinically proven, most biofilm-optimized nanoformulations have no direct evidenc e of human efficacy to date and require further development of disease models, standardized evaluation, reproducible manufacturing, lesion-level pharmacokinetics, and long-term safety assessment. The design of therapy for infection-specific disease, design optimization facilitated by artificial intelligence, multi-omics stratification of disease, theranostic approaches, and adaptive combination regimens should be explored further.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43190574/",
     "doi": "10.1080/08927014.2026.2776404"
   },
@@ -1139,7 +1348,7 @@
     "authors": "Manamperi KM et al.",
     "publishedDate": "2026-12-15",
     "journal": "Small",
-    "abstract": "The rapid escalation of antimicrobial resistance (AMR) underscores the critical need for innovative antibacterial strategies that transcend conventional antibiotics.&#xa0;Gold nanomaterials have garnered substantial attention owing to their chemical stability, tunable physicochemical properties, and versatile surface functionalization pathways. Crucially, their bactericidal efficacy is influenced by their dimensions and spatial geometry. Here, we consider the antibacterial mechanisms of diverse gold nanostructures, spanning ultrasmall gold nanoclusters (<2&#xa0;nm), spherical nanoparticles, nanorods, nanobipyramids, nanoflowers, and nanostars. We highlight that Au NCs can penetrate bacterial membranes via energy-independent pathways, driving molecule-like intracellular behaviors that trigger reactive oxygen species generation. Conversely, larger anisotropic nanostructures leverage geometry-driven modalities, including membrane stretching, mechanical rupture, and localized surface plasmon resonance-mediated photothermal ablation. Furthermore, the precise roles of structural parameters-such as spike length, aspect ratio, surface charge, and colloidal dispersion state-on bacterial adhesion and membrane deformation are dissected. Finally, we reconcile conflicting literature regarding the intrinsic antibacterial activity of pristine gold nanostructures, emphasizing the confounding influences of surface chemistry and experimental parameters. By synthesizing physicochemical principles with cellular responses, we propose a rigorous framework correlating nanoparticle morphology to specific bactericidal mechanisms, thereby providing rational design rules for next-generation gold-based nanobiotics.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43190350/",
     "doi": "10.1002/smll.77182"
   },
@@ -1150,7 +1359,7 @@
     "authors": "Peng Z et al.",
     "publishedDate": "2026-12-15",
     "journal": "Nanoscale Horiz",
-    "abstract": "Medical applications of colloidal gold,, suspensions of gold nanoparticles, date back several centuries. Today, antimicrobial resistance, exacerbated by the formation of bacterial biofilms, represents a major global health challenge. This review first summarizes the structural organization of bacterial biofilms and discusses current strategies targeting the major components of the extracellular polymeric substance (EPS), including polysaccharides, extracellular DNA, proteins, and bacterial cells. The second part presents the synthesis, physicochemical properties, and biological fate of the main classes of gold nanostructures, with particular emphasis on their surface functionalization and interactions with biological systems. Owing to their unique plasmonic properties, excellent biocompatibility, and versatile surface chemistry, gold nanomaterials constitute attractive platforms for the conjugation of biofilm-targeting molecules, including enzymes, antimicrobial agents, peptides, and nanozymes. Such multifunctional nanoplatforms combine EPS disruption with localized photothermal or photodynamic effects, generating synergistic antibacterial activity that significantly enhances biofilm eradication. The review also discusses the biodistribution, intracellular fate, biosafety, and current challenges associated with the biomedical application of gold nanomaterials, highlighting future perspectives for the development of multifunctional antibiofilm nanotherapies.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43189226/",
     "doi": "10.1039/d6nh00395h"
   },
@@ -1238,7 +1447,7 @@
     "authors": "Zhang J et al.",
     "publishedDate": "2026-12-14",
     "journal": "J Hazard Mater",
-    "abstract": "Submerged macrophytes are widely used to restore nutrient-enriched shallow lakes, yet their effects on antibiotic resistance genes (ARGs) in nitrate-polluted sediments remain unclear. We established 30-day sediment microcosms containing an unplanted control and three planting densities of Vallisneria natans, then analyzed endpoint metagenomes alongside physicochemical properties. Planting lowered the concentrations of nitrate, ammonium, and nitrite, while increasing sediment oxidation-reduction potential, total organic carbon, and low-molecular-weight organic acids. Compared with the control, planting reduced total ARG abundance by 14.3-17.9%, which was mainly driven by reductions in lowest-risk (Rank IV) ARGs. These changes were accompanied by lower abundances of mobile genetic elements and virulence factor genes, as well as genes assigned to type IV secretion systems and biofilm-related pathways. Planting also increased bacterial alpha diversity, shifted community composition, and reduced potential ARG host abundance. Of the 17 recovered metagenome-assembled genomes (MAGs), eight simultaneously carried ARGs, nitrate- or nitrite-reduction genes, and virulence factor genes. Their relative contribution to total MAG abundance decreased from 85.1% in the control to 70.8% at the highest planting density. Based on the partial least squares path modeling analysis, planting-driven shifts in the bacterial community had the strongest direct negative impact on ARG abundance (r&#x202f;=&#x202f;-0.71). These findings link planting-induced sediment changes and microbial community restructuring with lower ARG abundance and reduced genetic potential for ARG dissemination. The results support further evaluation of submerged macrophyte restoration as an ecological approach for jointly managing nitrogen pollution and sediment resistomes.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192509/",
     "doi": "10.1016/j.jhazmat.2026.144514"
   },
@@ -1249,7 +1458,7 @@
     "authors": "Zhu Z et al.",
     "publishedDate": "2026-12-14",
     "journal": "Water Res",
-    "abstract": "Antibiotic contamination impairs biological resource recovery and promotes antibiotic resistance even at low concentrations. However, rapidly detoxifying antibiotics while preserving biological activity for resource recovery remains technically challenging. We developed a dual-chamber syntrophic system that harnesses microbial sulfidogenesis to promote the in situ sulfidation of zero-valent iron and assemble an FeS-EPS interface for florfenicol (FF) detoxification. Sulfur partitioning and solid-phase characterization showed that biogenic S(-II) was incorporated into FeSphases, which interacted with extracellular polymeric substances to facilitate extracellular electron transfer. The resulting interface converted FF removal from a sluggish pseudo-first-order process to biphasic kinetics and increased the initial detoxification rate by 2.6-fold. Electrochemical analyses further revealed enhanced redox activity and electron transfer kinetics, supporting a pseudocapacitive electron transfer mechanism. Rapid extracellular detoxification alleviated oxidative stress, increased cytochrome P450 activity by 2.1-fold, and promoted microalgal growth and intracellular resource reallocation. Metagenomic profiling further revealed coordinated microbial functions associated with fermentation, sulfate reduction, and extracellular redox processes. Notably, floR abundance decreased by 53%, indicating attenuation of florfenicol resistance selection. Overall, these findings establish a bio-abiotic strategy that redirects endogenous sulfidogenesis toward rapid antibiotic detoxification and biological resource recovery while alleviating florfenicol-specific resistance pressure.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192406/",
     "doi": "10.1016/j.watres.2026.127543"
   },
@@ -1260,7 +1469,7 @@
     "authors": "Abdelwahab SI et al.",
     "publishedDate": "2026-12-14",
     "journal": "J Pediatr Health Care",
-    "abstract": "This bibliometric study examined publication patterns, leading contributors, and thematic evolution in pediatric chronic rhinosinusitis (CRS). Scopus searches retrieved 4,560, 1,349, and 470 publications using title-abstract-keywords, abstract-only, and title-only strategies, respectively. From 1933-2025, publications increased steadily after 1990, peaking in 2024 (n = 22). Based on number of publications, the top authors, universities and countries are presented. Thematic evolution (of top 100 most-cited publications) progressed from microbiology and allergy to antibiotic resistance, genetics, imaging, biofilms, surgical innovation, immune dysregulation, evidence-based guidelines, microbiome research, and precision medicine. Pediatric CRS research is shifting toward precision medicine and advanced diagnostics.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43191637/",
     "doi": "10.1016/j.pedhc.2026.10.011"
   },
@@ -1271,7 +1480,7 @@
     "authors": "Liu Y et al.",
     "publishedDate": "2026-12-14",
     "journal": "Immunol Cell Biol",
-    "abstract": "Helicobacter pylori infection is strongly associated with chronic gastritis and gastric cancer. Rising antibiotic resistance highlights vaccine development as a critical strategy for H. pylori control. In this study, bioinformatics approaches were used to characterize functional H. pylori proteins and their immunogenic potential, after which immune responses and protective efficacy against virulent challenge were assessed using different adjuvants and immunization routes. Eight proteins (FlgK, CagA, RlpAf, MCP, TatB, NC, TonB, and SecG) involved in colonization, motility, and virulence were selected for in silico prediction of antigenicity, epitopes, and structures. Recombinant proteins were purified and used to immunize BALB/c mice with aluminum adjuvant via the intramuscular route or with LT-K63 via the intranasal route. Serum IgG, vaginal IgA, and fecal IgA levels were measured, after which the mice were challenged with H. pylori to evaluate their immunogenicity and protection. All the antigens elicited robust serum IgG responses. Intranasal immunization induced the highest levels of vaginal IgA against RlpAf, FlgK, and NC; RlpAf, TatB, and MCP elicited strong fecal IgA responses, whereas SecG-induced weak fecal IgA responses. Mucosal immunization conferred significantly better protection than intramuscular immunization did. FlgK provided the strongest protection, followed by CagA, RlpAf, and NC; SecG provided minimal protection. Proteins with CTL epitopes, high flexibility, and surface accessibility, such as RlpAf and FlgK, elicited superior mucosal immune responses. Antigens with predicted stable structures, such as NC and MCP, maintained potent immune effects under complex conditions.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43188826/",
     "doi": "10.1111/imcb.70180"
   },
@@ -1282,7 +1491,7 @@
     "authors": "Abo-Shama UH et al.",
     "publishedDate": "2026-12-14",
     "journal": "BMC Vet Res",
-    "abstract": "Pseudomonas aeruginosa (P. aeruginosa) is one of the main causes of septicemia in freshwater fishes, causing huge economic losses worldwide in addition to its public health significance. This study was performed to investigate incidence, virulence factors (VFs), and antimicrobial resistance of P. aeruginosa isolated from the diseased Oreochromis niloticus (O. niloticus) and Clarias gariepinus (C. gariepinus) at Assiut and Sohag Governorates, Egypt. Therefore, 100 samples from each of diseased O. niloticus and C. gariepinus were randomly collected from the different fish farms and markets in this area and examined clinically and bacteriologically for P. aeruginosa. Afterward, all P. aeruginosa isolates were phenotypically investigated for some VFs, including haemolytic activity, protease production, lipase production, and biofilm formation, as well as antimicrobial susceptibility with minimum inhibitory concentration (MIC) determination of ciprofloxacin (CIP) for CIP-resistant isolates. Moreover, 20 isolates of P. aeruginosa were investigated by PCR for the presence of certain antimicrobial resistance genes (AMRGs), including mexR, oprL, bla, qnrA, sul1, and tetA genes. It was found that 22% and 29% of the examined O. niloticus and C. gariepinus were infected with P. aeruginosa, respectively, and the infected fishes exhibited various septicemic clinical signs. Investigation of VFs revealed that 92.2%, 88.2%, 88.2%, and 96.1% of P. aeruginosa isolates were &#x3b2;-hemolytic, lipolytic, proteolytic, and biofilm formers, respectively. With respect to isolates' antimicrobial susceptibility, all P. aeruginosa isolates were multidrug-resistant (MDR), sensitive to a narrow range of antimicrobials, and had high multiple antibiotic resistance index values over 0.2. Furthermore, MIC of CIP for CIP-resistant isolates was &#x2265;&#x2009;4&#xa0;&#xb5;g/ml. PCR revealed that all the investigated isolates harbored oprL, bla, qnrA, and sul1 genes, whereas only 60% of them harbored mexR and tetA genes. This study highlighted the main role of P. aeruginosa in septicemia of O. niloticus and C. gariepinus at Assiut and Sohag Governorates, Egypt, and revealed a concerning incidence of MDR P. aeruginosa among the infected fishes in this area, as well as important AMRGs among P. aeruginosa isolates, for the first time to the best of our knowledge, posing a serious risk in the aquatic environment and potential public health concerns.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43188203/",
     "doi": "10.1186/s12917-026-06048-9"
   },
@@ -1293,7 +1502,7 @@
     "authors": "Zhang Z et al.",
     "publishedDate": "2026-12-14",
     "journal": "Pharm Res",
-    "abstract": "Pseudomonas aeruginosa is an opportunistic pathogen with increasing antimicrobial resistance. This study used reverse vaccinology to design a multi-epitope vaccine (MEV) construct based on Type IV pili (T4P)-associated proteins and to evaluate the immunogenicity of the corresponding recombinant protein in mice. Epitopes were computationally screened from T4P-associated proteins based on their predicted antigenicity, non-allergenicity, and non-toxicity. Selected B-cell, cytotoxic T lymphocyte (CTL), and helper T lymphocyte (HTL) epitopes were combined with human &#x3b2;-defensin and dendritic cell-targeting signal peptides. A predicted structural model of the construct was assessed for interaction with Toll-like receptor 4 (TLR4) using molecular docking and molecular dynamics simulations. The corresponding recombinant protein was expressed and purified in Escherichia coli BL21(DE3) and used to immunize BALB/c mice. The designed construct comprised six B-cell, six CTL, and three HTL epitopes. Computational docking generated a candidate MEV-TLR4 interaction model, and molecular dynamics simulations suggested that the modeled complex maintained relative structural stability during the 100-ns trajectory. The selected T-cell epitopes showed a predicted global population coverage of 91.03%. The recombinant protein, with an approximate molecular weight of 35&#xa0;kDa, was successfully expressed and purified. Immunization induced IgG1, IgG2a, and IgG3 responses, increased IFN-&#x3b3; and TNF-&#x3b1; levels, and enhanced splenocyte proliferation. The recombinant multi-epitope protein elicited both humoral and cellular immune responses in BALB/c mice, supporting its immunogenicity under the conditions tested. Further pathogen-challenge studies are required to evaluate its protective efficacy against P. aeruginosa infection.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43187879/",
     "doi": "10.1007/s11095-026-04252-8"
   },
@@ -1384,17 +1593,6 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43186770/",
     "doi": "10.1016/j.biortech.2026.136491"
-  },
-  {
-    "id": "43186033",
-    "source": "PubMed",
-    "title": "Copper-activated MmnRS coordinates antibiotic resistance and virulence through a bifurcated regulatory network in Pseudomonas aeruginosa",
-    "authors": "Duan C et al.",
-    "publishedDate": "2026-12-14",
-    "journal": "PLoS Pathog",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186033/",
-    "doi": "10.1371/journal.ppat.1014850"
   },
   {
     "id": "43184920",
@@ -1999,203 +2197,5 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43166685/",
     "doi": "10.1016/j.ijantimicag.2026.108103"
-  },
-  {
-    "id": "43165745",
-    "source": "PubMed",
-    "title": "Daptomycin and linezolid minimum inhibitory concentration trend for Enterococcus from 2023 to 2025",
-    "authors": "Hafen CW et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Proc (Bayl Univ Med Cent)",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43165745/",
-    "doi": "10.1080/08998280.2026.2770426"
-  },
-  {
-    "id": "43165443",
-    "source": "PubMed",
-    "title": "Antibiotic utilization before, during and after the COVID-19 pandemic in certain urban and rural healthcare districts, KwaZulu-Natal, South Africa: a population-based ATC/DDD analysis",
-    "authors": "Dlungele AP et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Int J Pharm Pract",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43165443/",
-    "doi": "10.1093/ijpp/riag173"
-  },
-  {
-    "id": "43164914",
-    "source": "PubMed",
-    "title": "Mining rare actinomycetes for future medicines using omics and synthetic biology",
-    "authors": "El-Enain IMA et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Appl Microbiol Biotechnol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164914/",
-    "doi": "10.1007/s00253-026-13998-5"
-  },
-  {
-    "id": "43164910",
-    "source": "PubMed",
-    "title": "Towards systems biology-guided phytotherapy for recurrent urinary tract infections in Asian women: integrating multi-omics and network pharmacology",
-    "authors": "Majumder S et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Mol Biol Rep",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164910/",
-    "doi": "10.1007/s11033-026-13283-8"
-  },
-  {
-    "id": "43166197",
-    "source": "PubMed",
-    "title": "Identification of novel antibiotic resistance gene variants in pet café animals",
-    "authors": "Li M et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Ecotoxicol Environ Saf",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43166197/",
-    "doi": "10.1016/j.ecoenv.2026.121173"
-  },
-  {
-    "id": "43164627",
-    "source": "PubMed",
-    "title": "Identification and characterization of the surface layer protein AvsA in outer membrane vesicles, antibiotic resistance, biofilm formation, cell-surface hydrophobicity, and in vivo host colonization in Aeromonas veronii",
-    "authors": "Vieira Da Silva C et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Appl Environ Microbiol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164627/",
-    "doi": "10.1128/aem.01823-26"
-  },
-  {
-    "id": "43164463",
-    "source": "PubMed",
-    "title": "Selective inhibition of respiratory complex I reveals a bioenergetic vulnerability in Francisella",
-    "authors": "Khalid N et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Microbiol Spectr",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43164463/",
-    "doi": "10.1128/spectrum.02879-26"
-  },
-  {
-    "id": "43161423",
-    "source": "PubMed",
-    "title": "Global research trends and knowledge mapping of antibacterial-associated toxicity during treatment of multidrug-resistant bacterial infections: a bibliometric and semantic analysis",
-    "authors": "Muazu A et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "Naunyn Schmiedebergs Arch Pharmacol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43161423/",
-    "doi": "10.1007/s00210-026-06160-5"
-  },
-  {
-    "id": "43153342",
-    "source": "PubMed",
-    "title": "Pertussis Surveillance - United States, 2010-2025",
-    "authors": "Hughes MM et al.",
-    "publishedDate": "2026-12-10",
-    "journal": "MMWR Surveill Summ",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153342/",
-    "doi": "10.15585/mmwr.ss7508a1"
-  },
-  {
-    "id": "43192443",
-    "source": "PubMed",
-    "title": "Antimicrobial susceptibility of rare and infrequently isolated Gram-negative bacteria: activity of cefiderocol and comparator agents against isolates from the SENTRY antimicrobial surveillance program",
-    "authors": "Maher JM et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "Diagn Microbiol Infect Dis",
-    "abstract": "Rare and infrequently isolated Gram-negative bacteria, including non-fermenting species, are recognized as opportunistic and healthcare-associated pathogens and contribute to the growing threat of antimicrobial resistance. This study evaluated 1,483 isolates of rare and uncommon species collected during the SENTRY Antimicrobial Surveillance Program, representing 54 distinct genera and 162 species. Isolates originated from 142 medical centers in 36 different countries. Antimicrobial susceptibility was evaluated for cefiderocol and contemporary agents using CLSI reference methods. Against rare Enterobacterales isolates (n&#x202f;=&#x202f;281) cefiderocol (MIC, 0.06/0.25&#x202f;mg/L; 100% susceptible per CLSI breakpoints) and meropenem (MIC, &#x2264;0.06/&#x2264;0.06&#x202f;mg/L, 100% susceptible) displayed the highest activity. Cefiderocol (MIC0.06/1&#x202f;mg/L) inhibited 94.8% of the 1,202 non-fermentative rare Gram-negative bacteria (NFGNB) at &#x2264;2&#x202f;mg/L; amongst comparators imipenem-relebactam (MIC0.25/1&#x202f;mg/L), meropenem (MIC0.25/4&#x202f;mg/L), and levofloxacin (MIC0.25/2&#x202f;mg/L) displayed the greatest activity. This report expands the available susceptibility data on rare Gram-negative organisms, an important resource as isolation and recognition of uncommon NFGNB and less common Enterobacterales species increases in clinical laboratories and highlights the potential utility of cefiderocol in combating infections caused by such infrequently isolated organisms.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192443/",
-    "doi": "10.1016/j.diagmicrobio.2026.117821"
-  },
-  {
-    "id": "43178618",
-    "source": "PubMed",
-    "title": "Metal Nanoparticles against Biofilms: An Interdisciplinary Review of Copper, Silver, and Gold Nanoparticles from Chemistry and Mechanisms to Microbiology and Medical History",
-    "authors": "Stadick A et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "ACS Nano Med",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178618/",
-    "doi": "10.1021/acsnanomed.6c00095"
-  },
-  {
-    "id": "43170249",
-    "source": "PubMed",
-    "title": "Implementation of doxycycline postexposure prophylaxis to prevent bacterial sexually transmitted infections",
-    "authors": "Fitzpatrick TS et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "Curr Opin Infect Dis",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170249/",
-    "doi": "10.1097/QCO.0000000000001261"
-  },
-  {
-    "id": "43166243",
-    "source": "PubMed",
-    "title": "Discovery of potent and long-lasting anti-MRSA agents inspired by deep-sea brominated flavone scaffolds",
-    "authors": "Cao XZ et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "Bioorg Chem",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43166243/",
-    "doi": "10.1016/j.bioorg.2026.110887"
-  },
-  {
-    "id": "43166164",
-    "source": "PubMed",
-    "title": "Beyond antimicrobial resistance: Pharmacological strategies against bacterial tolerance and persistence",
-    "authors": "Brunel JM",
-    "publishedDate": "2026-12-09",
-    "journal": "Drug Resist Updat",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43166164/",
-    "doi": "10.1016/j.drup.2026.101527"
-  },
-  {
-    "id": "43163789",
-    "source": "PubMed",
-    "title": "Effect of O- and N-containing building blocks on the porosity and antibiotic adsorption of hypercrosslinked polymers",
-    "authors": "Rawat A et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "RSC Adv",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163789/",
-    "doi": "10.1039/d6ra09601h"
-  },
-  {
-    "id": "43161092",
-    "source": "PubMed",
-    "title": "Corrigendum to \"Non-biodegradable microplastics amplify antibiotic resistance and pathogen spread in bay plastisphere\" [J Hazard Mater 510 (2026) 142147]",
-    "authors": "Wei ZW et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "J Hazard Mater",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43161092/",
-    "doi": "10.1016/j.jhazmat.2026.144408"
-  },
-  {
-    "id": "43160410",
-    "source": "PubMed",
-    "title": "ARGs occurrence in aboveground rice tissues: Dual microbial sources and water-soil environmental linkages",
-    "authors": "Jin Q et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "Environ Res",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160410/",
-    "doi": "10.1016/j.envres.2026.126369"
-  },
-  {
-    "id": "43160387",
-    "source": "PubMed",
-    "title": "Pathogenic microorganisms in water bodies: A scoping review of metagenomic approaches and public health implications",
-    "authors": "Molleda-Martínez PE et al.",
-    "publishedDate": "2026-12-09",
-    "journal": "J Microbiol Methods",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43160387/",
-    "doi": "10.1016/j.mimet.2026.107807"
   }
 ]
