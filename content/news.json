@@ -33,6 +33,17 @@
     "doi": "10.1016/j.bioactmat.2026.11.030"
   },
   {
+    "id": "43219709",
+    "source": "PubMed",
+    "title": "Knowledge, attitudes and practices regarding antimicrobial resistance and antimicrobial stewardship among poultry farmers across intensive and backyard production systems in Pakistan",
+    "authors": "Rasheed M et al.",
+    "publishedDate": "2027-03-01",
+    "journal": "Vet Anim Sci",
+    "abstract": "Antimicrobial resistance (AMR) is a severe public health threat driven partly by antimicrobial use in food-producing animals. Poultry farmers' knowledge, attitudes, and practices (KAP) influence antimicrobial stewardship and may contribute to AMR. This study aimed to assess KAP regarding AMR and antimicrobial stewardship among poultry farmers in Pakistan and to identify factors associated with KAP. A structured questionnaire survey was conducted from August to October 2023 and convenience sampling to recruit 386 farmers across Pakistan. Descriptive statistics were used to summarize KAP scores, and Bloom's cut-offs were used to classify KAP levels. Pearson's correlations among KAP domains were assessed, and multiple linear regression analyses were performed to identify factors associated with KAP scores. Overall, the mean KAP percentage scores were 71.22 &#xb1; 19.34 for knowledge, 72.96 &#xb1; 11.82 for attitudes, and 69.77 &#xb1; 10.20 for practices. Based on Bloom's criteria, 38.65%, 32.57%, and 19.70% of farmers demonstrated good knowledge, attitudes, and practices, respectively. Knowledge was positively correlated with attitudes (&#x202f;=&#x202f;0.351) and practices (&#x202f;=&#x202f;0.334), and attitudes were positively correlated with practices (&#x202f;=&#x202f;0.404) (< 0.01). Farm position and farming type were significantly associated with all three KAP domains, while farming experience, training, and access to credible AMR information were associated with at least one KAP domain (< 0.05). These findings indicate gaps in AMR-related KAP and highlight the need for targeted training and improved access to trusted AMR information, particularly for backyard and small-scale producers, to strengthen prudent antimicrobial use in Pakistan's poultry sector.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219709/",
+    "doi": "10.1016/j.vas.2026.100979"
+  },
+  {
     "id": "43169694",
     "source": "PubMed",
     "title": "Effectiveness of pharmacological interventions for preventing adverse events in intensive care units: an overview of systematic reviews",
@@ -451,6 +462,39 @@
     "doi": "10.1080/21505594.2026.2664989"
   },
   {
+    "id": "43217899",
+    "source": "PubMed",
+    "title": "Research progress on the environmental fate and treatment of tetracycline antibiotics in marine environments: A review",
+    "authors": "Ruan Y et al.",
+    "publishedDate": "2026-12-20",
+    "journal": "J Environ Manage",
+    "abstract": "Tetracycline antibiotics (TCs) are typical emerging contaminants, continuously discharged into marine environments because of their extensive use in medical care, livestock farming and aquaculture. Potential threats are posed to marine ecosystems and human health. This review provides a systematic summary of recent research progress on pollution characteristics, transport and transformation behaviors, and treatment technologies of TCs in seawater. Pollution sources are analyzed, including land-based inputs and aquaculture discharges. Spatiotemporal distribution patterns in estuaries and coastal waters are emphasized. Environmental fate mechanisms are discussed in depth. These mechanisms include adsorption-desorption, photolysis, biodegradation, and complexation behaviors under high-salinity and high-ionic-strength conditions. The applicability and limitations of physical adsorption, advanced oxidation processes, biological degradation, and combined technologies in seawater matrices are comprehensively evaluated. Key bottlenecks caused by high-salinity environments are identified. These include adsorption capacity attenuation, restricted access of oxidizing species to the target molecule, and reduced microbial activity in non-adapted communities. Future research should focus on developing salt-tolerant functional materials and optimizing coupled processes. A systematic management strategy should be constructed. This strategy should integrate source reduction and end-of-pipe treatment. The aim is to effectively curb marine antibiotic pollution and the dissemination risks of antibiotic resistance genes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217899/",
+    "doi": "10.1016/j.jenvman.2026.131677"
+  },
+  {
+    "id": "43217715",
+    "source": "PubMed",
+    "title": "Genome-Informed Protein Search Databases Improve Bacterial Antigen Discovery",
+    "authors": "Hjortswang E et al.",
+    "publishedDate": "2026-12-20",
+    "journal": "J Proteome Res",
+    "abstract": "The discovery of protective antigenic targets is essential for developing effective vaccines against bacterial pathogens and mitigating antimicrobial resistance. Despite advances in reverse vaccinology and the integration of mass spectrometry (MS)-based proteomics into antigen discovery, reliable identification of conserved antigens across genetically diverse bacterial populations remains challenging. This is partly because reference-based search databases inadequately represent population-level sequence diversity. Here, we established a computational workflow to construct curated, genome-informed protein databases that capture population diversity while controlling search-space complexity. Application to Streptococcus dysgalactiae enabled definition of the pan-genome and pan-proteome and supported proteome-wide MS searching across protein clustering resolutions. An empirical tuning strategy combining cluster-typic peptides and cluster coverage was used to optimize clustering resolution. Integration with a systems antigen-omics workflow enabled prioritization of conserved, empirically expressed antigens, identification of host- and subspecies-associated antigenic signatures, and assessment of potential cross-reactivity. Application to a substantially larger S. pyogenes data set demonstrated scalability and revealed that optimal clustering parameters are species- and data set-dependent. Overall, integrating population-level genomics with MS-based proteomics reduces reference bias, improves comparability across diverse strains, and strengthens vaccine target discovery and prioritization in genetically heterogeneous bacterial pathogens.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217715/",
+    "doi": "10.1021/acs.jproteome.6c00204"
+  },
+  {
+    "id": "43182022",
+    "source": "PubMed",
+    "title": "Advancements in rapid antimicrobial susceptibility testing for bacterial infections",
+    "authors": "Coppi M et al.",
+    "publishedDate": "2026-12-20",
+    "journal": "Expert Rev Anti Infect Ther",
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182022/",
+    "doi": "10.1080/14787210.2026.2777558"
+  },
+  {
     "id": "43216725",
     "source": "PubMed",
     "title": "A novel snail shell-immobilized agent enhances nitrogen retention and reveals dynamic links between nitrogen cycling and ARGs in cattle manure composting",
@@ -504,6 +548,28 @@
     "abstract": "To describe bacteria recovered from pediatric sputum cultures over eight years by year, age, and clinical setting, with semi-quantitative growth and selected antimicrobial resistance phenotypes. Organism recovery was not interpreted as proof of causative infection. This single-center retrospective laboratory study analyzed positive pediatric sputum culture records dated 2018-2025. Because the export had already been de-duplicated to one record per encounter identifier-reported organism, encounter-organism records were analyzed and specimen positivity was not calculated. Organism names were standardized, growth grades were summarized for selected Gram-negative organisms, and resistance phenotypes were inferred from structured AST fields among records with an interpretable result. Pooled proportions are reported with Wilson 95% confidence intervals; annual values are descriptive. Of 18,195 supplied rows, 18,186 eligible encounter-organism records (16,260 encounter identifiers) remained after exclusions. Streptococcus pneumoniae (23.7%), Haemophilus influenzae (22.0%), Staphylococcus aureus (15.9%), and Moraxella catarrhalis (10.4%) predominated. Among E. coli, K. pneumoniae, A. baumannii complex, and P. aeruginosa, 2,345/3,652 records with an interpretable growth grade (64.2%) were 1+. MRSA was identified in 38.1% of S. aureus records (1,103/2,892), and third-generation cephalosporin resistance in 37.0% of E. coli and 17.7% of K. pneumoniae records. Carbapenem resistance ranged from 0.1% in E. coli to 8.5% in P. aeruginosa. The records describe age-, setting-, and year-specific variation in bacteria recovered from pediatric sputum and frequent low-grade growth among selected Gram-negative organisms. These laboratory findings cannot distinguish infection from colonization or contamination and do not estimate specimen positivity, acquisition, or treatment effects.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43212321/",
     "doi": "10.1007/s10096-026-05741-9"
+  },
+  {
+    "id": "43219227",
+    "source": "PubMed",
+    "title": "Quinolone Derivatives for Diabetic Foot Infections: A Review of Design Strategies, Antimicrobial Activity, and Therapeutic Potential",
+    "authors": "Zayed MF et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "Curr Pharm Des",
+    "abstract": "Diabetic foot infections (DFIs) create devastating and severe complications. They account for most non-traumatic lower-limb amputations globally. Quinoline and its derivatives combine a rigid, planar bicyclic aromatic nucleus with extraordinary amenability to structural diversification, and the scaffold underpins clinically approved agents spanning antimalarials (quinine), fluoroquinolone antibiotics (ciprofloxacin, levofloxacin), and antitubercular drugs (bedaquiline). This review critically evaluates existing hybrid quinoline derivatives containing pharmacophores such as triazoles, imidazoles, benzimidazoles, chalcones, and other heterocyclic moieties as antimicrobial agents for the treatment of DFIs. A critical survey of the literature published between 2010 and 2026. It provides synthetic strategies for quinoline core construction and functionalization, structural analyses, biological evaluation, and mechanistic evidence for quinolone derivatives. The key structural determinants for potency have been identified at C-2, C-3, C-6, C-7, and C-8, with the C-7 basic substituent and the C-3 heterocyclic appendage having the largest influence on broad-spectrum activity. Hybrid architectures of quinoline core and secondary pharmacophores enable inhibition of multiple bacterial targets. Most notably, DNA gyrase/topoisomerase IV and biofilm biosynthetic machinery Conclusion: Quinoline derivatives show promising activity against DFI pathogens, including Methicillin- Resistant S. aureus (MRSA) and Multidrug-Resistant (MDR) Gram-negatives. However, there is a large translational gap, as most promising compounds have not progressed beyond in vitro testing. This gap emphasizes the need for systematic in vivo validation and pharmacokinetic optimization.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219227/",
+    "doi": "10.2174/0113816128536430261207174717"
+  },
+  {
+    "id": "43217611",
+    "source": "PubMed",
+    "title": "Tailored Culture / PCR-Guided Therapy vs Concomitant Quadruple for H. pylori: An Updated Bayesian Systematic Review and Meta-Analysis",
+    "authors": "Das A et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "J Gastrointestin Liver Dis",
+    "abstract": "Helicobacter pylori (H. pylori) infection affects half the global population, causing gastritis, ulcers, and gastric cancer. Declining efficacy of empirical therapies like concomitant quadruple due to antibiotic resistance necessitates susceptibility-guided approaches. This updated meta-analysis evaluated PCR/culture-tailored therapy versus empirical concomitant quadruple or bismuth-augmented triple therapy for H. pylori eradication. Following PRISMA and Cochrane guidelines, we searched PubMed, Embase, Scopus, Web of Science, and Cochrane CENTRAL to August 2025. We included RCTs and observational studies assessing eradication rates (urea breath test negative 4-8 weeks post-treatment), adverse events, and compliance. Risk of bias was evaluated using RoB 2 and Newcastle-Ottawa Scale. Frequentist (random-effects) and Bayesian meta-analyses (non-informative priors, 10,000 simulations) were performed using R software. Eleven studies were included. Tailored therapy showed superior eradication (RR=1.05, 95%CI: 1.01-1.08; Bayesian log-RR 0.046, 95%CrI: 0.005-0.092; moderate heterogeneity I&#xb2;=52%). Adverse events (AEs) were reduced (any AE: RR=0.73, 95%CI: 0.63-0.85; moderate-severe AEs: RR=0.47, 95%CI: 0.29-0.76). Non-compliance decreased (RR=0.64, 95%CI: 0.44-0.93). GRADE certainty was low-to-moderate. PCR/culture-guided tailored therapy outperforms empirical regimens in efficacy, safety, and adherence, supporting its adoption in resistance-prevalent settings to optimize H. pylori management and reduce cancer risk.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217611/",
+    "doi": "10.15403/jgld-6721"
   },
   {
     "id": "43216595",
@@ -680,6 +746,27 @@
     "abstract": "The dissemination of antibiotic resistance genes (ARGs) in the environment poses a serious threat to human health and ecological security. Conjugation is a major route for the horizontal transfer of ARGs, and quorum sensing (QS), a key mechanism of microbial communication, is believed to influence this process. In this study, a conjugation model was established using Escherichia coli DH5&#x3b1; carrying the RP4 plasmid as the donor and E. coli HB101 as the recipient. We examined the effects of exogenous C8-HSL and the QS inhibitor coumarin on plasmid conjugative transfer, and further explored the underlying mechanisms by combining analyses of bacterial physiological and biochemical characteristics with transcriptomic data. The results showed that 0.01&#x202f;mg/L C8-HSL significantly promoted conjugative transfer by 208.85%, whereas coumarin inhibited it by 89.28% at sub-inhibitory concentrations. At the physiological and biochemical levels, both compounds affected cell surface hydrophobicity, lactate dehydrogenase activity, and EPS secretion in the donor-recipient system, with different response trends. Transcriptomic analysis further revealed distinct molecular responses related to conjugative transfer. C8-HSL enhanced QS-related responses and transport functions, and affected biofilm remodeling, cell surface structure, and DNA repair. This was accompanied by overall upregulation of RP4 plasmid tra/trb genes. In contrast, coumarin disrupted QS-related responses, impaired transport and energy metabolism, and downregulated key conjugation genes. Together, these changes likely promoted or suppressed RP4 plasmid conjugative transfer, respectively. These findings provide experimental evidence for controlling the horizontal spread of ARGs through QS-based intervention.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198838/",
     "doi": "10.1016/j.envres.2026.126457"
+  },
+  {
+    "id": "2612.29828",
+    "source": "arXiv",
+    "title": "Contrastive Robustness for Genome Language Models",
+    "authors": "Cheng-You Ho et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "cs.LG",
+    "abstract": "Genome language models (gLMs) like DNABERT-2 offer promising applications such as identifying whether a DNA sequence encodes an antibiotic-resistance protein. However, these models should be robust to nucleotide-level edits that leave the protein unchanged before they are safe for practical use. We use properties of the genetic code to construct synonymous, missense, nonsense, frameshift, and random variants of each gene. Fine-tuned DNABERT-2 reaches 97% accuracy on antibiotic-resistance gene classification. For both DNABERT-2 and Nucleotide Transformer v2, we find no statistically clear difference in flip rates between synonymous and missense edits of the same size. We contrastively fine-tune DNABERT-2 with synonymous positives and missense negatives and show that this roughly halves the synonymous flip rate. However, a DeepFool-inspired targeted search remains effective even after contrastive fine-tuning, and the edits it finds transfer to other models only weakly. Through ablation, we find that missense negatives substantially increase the gap between missense and synonymous flip rates. We also analyze sensitivity to nucleotide position within a codon and find that integrated gradients do not provide a useful explanation at that resolution. Our study builds on prior work on gLM robustness and shows both strengths and weaknesses of existing trustworthy-ML methods for gLMs.",
+    "url": "https://arxiv.org/abs/2612.29828"
+  },
+  {
+    "id": "43217888",
+    "source": "PubMed",
+    "title": "D-glutamate metabolism and MurD-associated peptidoglycan pathways are associated with DDAB adaptation in Campylobacter jejuni",
+    "authors": "Gu Y et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "Int J Food Microbiol",
+    "abstract": "Repeated sublethal exposure to quaternary ammonium compounds may promote adaptation in foodborne pathogens, but the accompanying effects on antibiotic susceptibility remain uncertain. We screened 204 food-chain Campylobacter isolates and selected 79 exhibiting concurrent disinfectant tolerance and antibiotic resistance for detailed phenotypic and genomic characterization. Didecyldimethylammonium bromide (DDAB) and macrolide minimum inhibitory concentrations (MICs) showed heterogeneous co-distribution, with no significant correlation between DDAB and erythromycin (ERY) MICs; recognized macrolide resistance determinants explained only part of the variation. To assess repeated exposure in a strain with low baseline macrolide MICs, C. jejuni Cj.37 underwent stepwise DDAB adaptation. The DDAB MIC increased eightfold (0.24 to 1.95&#x202f;&#x3bc;g/mL), whereas the ERY MIC increased by one twofold dilution step (0.5 to 1&#x202f;&#x3bc;g/mL) without reaching the resistance breakpoint. Both MIC elevations persisted after 15&#x202f;days of DDAB-free passage. DDAB MICs also increased after stepwise exposure in C. jejuni Cj.36 and C. jejuni NCTC11168. Comparative genomic analysis revealed localized sequence differences without large-scale rearrangements. Metabolomic and transcriptomic analyses revealed changes in D-glutamate metabolism and Mur-associated peptidoglycan processes. D-glutamate supplementation reduced DDAB MICs in two of three tested strain backgrounds but not ERY MICs, whereas putative murD-locus mutants exhibited reduced DDAB MICs in all three. These associations do not establish a causal role for MurD or explain the modest ERY MIC shift. Overall, repeated DDAB exposure resulted in a persistent increase in DDAB MIC, whereas the biological significance of the one-dilution ERY MIC shift remains uncertain.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217888/",
+    "doi": "10.1016/j.ijfoodmicro.2026.112196"
   },
   {
     "id": "43216314",
@@ -1836,17 +1923,6 @@
     "doi": "10.4103/aam.aam_1094_26"
   },
   {
-    "id": "43182022",
-    "source": "PubMed",
-    "title": "Advancements in rapid antimicrobial susceptibility testing for bacterial infections",
-    "authors": "Coppi M et al.",
-    "publishedDate": "2026-12-13",
-    "journal": "Expert Rev Anti Infect Ther",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43182022/",
-    "doi": "10.1080/14787210.2026.2777558"
-  },
-  {
     "id": "43181311",
     "source": "PubMed",
     "title": "Probiotic-Associated Alkalihalobacillus clausii Bacteremia in a Previously Healthy Child: Comparative Whole-Genome Sequencing and Review of the Pediatric Literature",
@@ -2120,82 +2196,5 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43170852/",
     "doi": "10.1007/s43630-026-01044-2"
-  },
-  {
-    "id": "43170699",
-    "source": "PubMed",
-    "title": "Development of Efficacious, Broad-Spectrum Metallo-β-Lactamase Inhibitors Based on a Pyrrole-2-carboxylic Acid Scaffold",
-    "authors": "Xiang W et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "ACS Infect Dis",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170699/",
-    "doi": "10.1021/acsinfecdis.6c00246"
-  },
-  {
-    "id": "43170668",
-    "source": "PubMed",
-    "title": "A commensal Neisseria subflava isolate from Japan with high similarity to the central mosaic sequence of Neisseria gonorrhoeae penA-237.001",
-    "authors": "Kanesaka I et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "FEMS Microbiol Lett",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170668/",
-    "doi": "10.1093/femsle/fnag147"
-  },
-  {
-    "id": "43170537",
-    "source": "PubMed",
-    "title": "Development of a Storage Formulation Increasing the Stability of Bacteriophages",
-    "authors": "Denault N et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "ACS Appl Bio Mater",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170537/",
-    "doi": "10.1021/acsabm.6c00992"
-  },
-  {
-    "id": "43170510",
-    "source": "PubMed",
-    "title": "Antimicrobial peptides in combination with antibiotics for multidrug-resistant bacteria: critical evaluation of benefits, challenges, machine learning approaches, and clinical progress",
-    "authors": "Singh Chauhan P et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "Future Microbiol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170510/",
-    "doi": "10.1080/17460913.2026.2777091"
-  },
-  {
-    "id": "43170472",
-    "source": "PubMed",
-    "title": "Metatranscriptomic signatures recovered from radiometrically dated basal ice from a Tibetan glacier",
-    "authors": "Sajjad W et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "Microbiol Spectr",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170472/",
-    "doi": "10.1128/spectrum.03901-26"
-  },
-  {
-    "id": "43170451",
-    "source": "PubMed",
-    "title": "Superantigen enrichment and expanded resistome in Staphylococcus aureus isolates from atopic dermatitis patients in Southwest China",
-    "authors": "Zhou Y et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "Microbiol Spectr",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170451/",
-    "doi": "10.1128/spectrum.02550-26"
-  },
-  {
-    "id": "43170433",
-    "source": "PubMed",
-    "title": "Chelerythrine enhances antibacterial efficacies of aminoglycoside antibiotics against Pseudomonas aeruginosa by increasing membrane potential",
-    "authors": "Zhang Y et al.",
-    "publishedDate": "2026-12-11",
-    "journal": "Microbiol Spectr",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170433/",
-    "doi": "10.1128/spectrum.03111-26"
   }
 ]
