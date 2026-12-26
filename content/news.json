@@ -528,6 +528,39 @@
     "doi": "10.1073/pnas.2619915123"
   },
   {
+    "id": "43242266",
+    "source": "PubMed",
+    "title": "Microbiome and Antimicrobial Resistance Gene Signatures Across Stages of Cervical Carcinogenesis",
+    "authors": "Shruptha P et al.",
+    "publishedDate": "2026-12-25",
+    "journal": "Int J Cancer",
+    "abstract": "Cervical carcinogenesis is associated with high-risk HPV infection and microbial dysbiosis. However, integrated analyses of the microbiome, antimicrobial resistance (AMR) genes, and viral co-infections across histologically defined disease stages are limited. A cross-sectional study of 150 cervical tissue specimens (n&#x2009;=&#x2009;50 each, normal cervix, carcinoma in&#xa0;situ [CIS], and squamous cell carcinoma [SCC]) combined 16S rDNA sequencing, viral genotyping, culture-based methods, AMR gene profiling, and structural modeling (AMR subset, n&#x2009;=&#x2009;25 per group) was performed. Disease progression was characterized by a transition from Lactobacillus-dominated communities in normal samples to the enrichment of Proteobacteria in CIS and SCC, with Klebsiella pneumoniae predominating in CIS and Stenotrophomonas maltophilia in SCC. Alpha diversity significantly increased with disease stage. Tetracycline resistance genes (tetM/tetQ) predominated in normal samples, whereas macrolide (macB) and aminoglycoside resistance genes (strB and ant(6)-Ia) were enriched in CIS and SCC, respectively. Structural modeling predicted that erm(CD) mutations alter SAM binding, whereas mac(A) mutations were predicted to affect ATP-bound mac(B) interaction. HPV45 was detected most frequently in CIS and HPV16 in SCC, with an increase in HPV-HBV-EBV co-infection across disease stages. These findings demonstrate stage-associated differences in microbial composition, AMR gene burden, and viral co-infection patterns across cervical carcinogenesis stages, with implications for infection surveillance and reproductive health management.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242266/",
+    "doi": "10.1002/ijc.70874"
+  },
+  {
+    "id": "43241879",
+    "source": "PubMed",
+    "title": "Long-Term Surveillance of Poultry-Associated Klebsiella pneumoniae Uncovers bla(NDM-5)-Positive Isolates in Henan, China",
+    "authors": "Zhang Y et al.",
+    "publishedDate": "2026-12-25",
+    "journal": "Vet J",
+    "abstract": "Klebsiella pneumoniae (K. pneumoniae) is an important opportunistic pathogen affecting both humans and animals, and the emergence and dissemination of antimicrobial resistance (AMR) in animal-associated populations are of increasing concern. Here, we conducted longitudinal surveillance of 2,539 clinical specimens collected from commercial poultry farms across 18 regions of Henan Province, China, from 2013 to 2023 to characterize the isolation rate from clinical specimens of diseased poultry, antimicrobial resistance, and virulence of poultry-associated K. pneumoniae. A total of 150K. pneumoniae isolates were recovered, corresponding to an overall detection rate of 5.90%. All isolates remained susceptible to tigecycline, whereas resistance to amoxicillin/clavulanate was 96.00%, followed by cefoxitin (19.33%), doxycycline (18.67%), florfenicol (19.33%), and colistin (15.33%); 29 isolates (19.33%) were resistant to at least three antimicrobial agents. Virulence profiling revealed a high prevalence of adhesion- and surface structure-associated genes, including mrkD, uge, and wabG, whereas canonical hypervirulence-associated markers, including rmpA/rmpA2, iucA, and iroB, were relatively uncommon, and peg-344 was not detected. Of particular concern, four isolates (2.67%) exhibited dual resistance to meropenem and ceftazidime/avibactam and carried the carbapenemase gene blatogether with multiple additional resistance determinants. Genomic analyses showed that these isolates predominantly belonged to ST2582 and shared closely related genetic and resistance backgrounds while lacking canonical hypervirulence markers. Collectively, these findings reveal persistent AMR among poultry-associated K. pneumoniae in Henan Province and document the occurrence of poultry-derived bla-positive isolates with dual resistance to meropenem and ceftazidime/avibactam, underscoring the need for sustained One Health surveillance of animal-associated K. pneumoniae and clinically important resistance determinants.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241879/",
+    "doi": "10.1016/j.tvjl.2026.107013"
+  },
+  {
+    "id": "43241865",
+    "source": "PubMed",
+    "title": "Biological characterization and therapeutic efficacy of bacteriophage DP01 against multidrug-resistant hypervirulent Klebsiella pneumoniae",
+    "authors": "Han P et al.",
+    "publishedDate": "2026-12-25",
+    "journal": "Microb Pathog",
+    "abstract": "Serious infections triggered by hypervirulent Klebsiella pneumoniae (hvKp) underline the demand for novel treatment options capable of targeting these bacteria. The use of bacteriophages (phages) constitutes a substitute therapeutic modality for infections caused by hvKp. Phage DP01 was isolated from hospital sewage with bacteriolytic activity against multidrug-resistant (MDR) hvKp. Electron microscopic observations revealed that phage DP01 has a long non-contractile tail. Physiological characteristics of phage DP01 showed that the latent period of growth was 10 min and the burst size was about 308 PFU/cell. Phage DP01 is stable when incubated for 6 h at a wide range of temperatures (4-40&#xb0;C) and pH (5-11). Genome sequencing results showed that DP01 genome was composed of 46,210 bp double-stranded DNA with a G+C content of 48.4%. Bioinformatics analysis showed that phage DP01 genome has 79 open reading frames (ORFs) and three clustered tRNA, and lacks any identifiable virulence or antibiotic resistance genes. Importantly, phage DP01 not only inhibited the growth of MDR-hvKp, but also effectively killed surface bacteria (3.99 logremoval). Furthermore, treatment with phage DP01 at a MOI of 1 conferred complete protection (100% survival) to Galleria mellonella larvae challenged with MDR-hvKp. Demonstrating favorable stability, potent bactericidal activity, and a favorable genomic biosafety profile with no detectable known virulence or antibiotic-resistance genes, phage DP01 exhibits promising potential as an antimicrobial agent for treating infections caused by MDR-hvKp.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241865/",
+    "doi": "10.1016/j.micpath.2026.108986"
+  },
+  {
     "id": "43240969",
     "source": "PubMed",
     "title": "Determinants of antibiotic prescription decision for tonsillopharyngitis in Kosovo: a conjoint analysis study protocol",
@@ -754,7 +787,7 @@
     "authors": "Zhang Q et al.",
     "publishedDate": "2026-12-23",
     "journal": "Bioresour Technol",
-    "abstract": "The effects of air/CO-NBW on methane recovery and antibiotic resistance genes (ARGs) were evaluated in batch anaerobic co-digestion at 20, 35, and 55&#x202f;&#xb0;C. Dewatered sludge and kitchen waste were mixed at a VS ratio of 1:7 and incubated for 53 d with deionized water (DW) or air/CO-NBW. At 35&#x202f;&#xb0;C, MN achieved a measured 53 d cumulative methane yield of 403.34&#x202f;&#xb1;&#x202f;19.38&#x202f;mL CHgVS, 13.48% higher than MD. On day 14, the average total ARG abundance in the NBW group was higher than that in the DW group at both 20&#x202f;&#xb0;C and 55&#x202f;&#xb0;C, but lower at 35&#x202f;&#xb0;C; by day 53, at 55&#x202f;&#xb0;C, the total ARG abundance in the NBW group was 4.54% lower than that in the DW group, while at 35&#x202f;&#xb0;C it was 6.59% lower. Exploratory reactor-level random-forest models used concurrent 53 d measurements and were interpreted as predictive associations.",
+    "abstract": "The effects of air/CO-NBW on methane recovery and antibiotic resistance genes (ARGs) were evaluated in batch anaerobic co-digestion at 20, 35, and 55&#xa0;&#xb0;C. Dewatered sludge and kitchen waste were mixed at a VS ratio of 1:7 and incubated for 53 d with deionized water (DW) or air/CO-NBW. At 35&#xa0;&#xb0;C, MN achieved a measured 53 d cumulative methane yield of 403.34&#xa0;&#xb1;&#xa0;19.38&#xa0;mL CHgVS, 13.48% higher than MD. On day 14, the average total ARG abundance in the NBW group was higher than that in the DW group at both 20&#xa0;&#xb0;C and 55&#xa0;&#xb0;C, but lower at 35&#xa0;&#xb0;C; by day 53, at 55&#xa0;&#xb0;C, the total ARG abundance in the NBW group was 4.54% lower than that in the DW group, while at 35&#xa0;&#xb0;C it was 6.59% lower. Exploratory reactor-level random-forest models used concurrent 53 d measurements and were interpreted as predictive associations.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43234072/",
     "doi": "10.1016/j.biortech.2026.136549"
   },
@@ -921,6 +954,17 @@
     "journal": "cs.LG",
     "abstract": "Randomly splitting bacterial isolates into training and test sets does not account for genetic relationships between isolates. Closely related bacteria often have many genes in common. This can cause us to overestimate how well patterns we discover apply to unseen bacterial types or lineages. In this study, we investigated the effect of this problem using association rule mining and antibiotic resistance prediction. We analyzed 4,775 unique isolates sampled from 1.84 million NCBI Pathogen Detection records across five bacterial species. Using multilocus sequence typing (MLST), we grouped closely related isolates into families and compared three data splitting strategies: random, sequence-type, and family-based splitting. On average, 86.8% of test isolates had close relatives in the training set under random splitting and 68.0% under sequence-type splitting, while family-based splitting eliminated this overlap. We applied the FP-Growth algorithm to discover resistance gene associations in the training set and evaluated their validity in the test set. Across the five species, median association rule retention averaged 81.5%, 69.3%, and 63.8% under the three splitting strategies, respectively. We also evaluated four classification algorithms for predicting resistance to gentamicin and ciprofloxacin. Using only acquired resistance genes, balanced accuracy averaged across the four classifiers decreased from 91.3% to 88.0% for gentamicin and from 85.8% to 70.5% for ciprofloxacin when moving from random to family-based splitting. Including point mutations raised the four-classifier average for ciprofloxacin to 87.9% under family-based splitting. These findings highlight the importance of lineage-aware data splitting when evaluating whether gene associations and antibiotic resistance predictions generalize to unseen bacterial lineages.",
     "url": "https://arxiv.org/abs/2612.39329"
+  },
+  {
+    "id": "43241718",
+    "source": "PubMed",
+    "title": "Listeria monocytogenes infections in cats: A case-series and genomic diversity of bacterial isolates",
+    "authors": "Gross N et al.",
+    "publishedDate": "2026-12-22",
+    "journal": "Vet Microbiol",
+    "abstract": "Listeria monocytogenes is a Gram-positive, saprophytic, facultative intracellular, zoonotic pathogen that is widespread in the environment, facilitating transmission through contaminated food or feed. Although many species are thought to be susceptible, documented infections in cats are rare, with reported manifestations including systemic disease and mesenteric lymphadenitis. Our veterinary diagnostic laboratory identified twelve feline listeriosis cases between 2016 and 2025, which are described in the current study. The affected cats mainly presented with nonspecific clinical signs and abdominal lymphadenomegaly. Histology revealed an abscess-forming lymphadenitis in these cases. In nine cases, the L. monocytogenes isolates were available for whole-genome sequencing. Phylogenetic analysis of the strains, together with available GenBank genomes, showed that feline isolates did not form a distinct cluster but instead grouped with isolates from food and human clinical cases. Six isolates belonged to serogroup IIa, lineage II, and different clonal complexes. The remaining three isolates belonged to the serogroup IVb, lineage I, clonal complex 6, and harbored Listeria pathogenicity island 3. All isolates carried established virulence genes, including different internalins, listeriolysin O, phospholipases, and the bacterial surface protein actA. No acquired antimicrobial resistance genes were detected. Clinical follow-up was not available for all cases, but it showed that surgery and prolonged antimicrobial therapy with aminopenicillins may lead to clinical improvement. Our study demonstrates that listeriosis should be considered in cats with abdominal lymphadenitis, and adequate treatment can result in prolonged survival.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241718/",
+    "doi": "10.1016/j.vetmic.2026.111341"
   },
   {
     "id": "43228457",
@@ -1193,7 +1237,7 @@
     "authors": "O'Brien KA et al.",
     "publishedDate": "2026-12-21",
     "journal": "J Bacteriol",
-    "abstract": "is a gram-positive bacterium that commonly colonizes the nasal passage, axilla, groin, and gastrointestinal tract of adults and adolescents. Although frequently nonpathogenic,can infect most tissue types with clinical outcomes ranging from mild to fatal. The ability ofto persist and infect multiple body sites is driven largely by its metabolism.can metabolize a wide range of niche-specific carbon sources, which contributes significantly to its persistence. Specifically, the utilization of glycolytic intermediates and pyruvate is associated withbacterial burden and survival in the host. In this study, we establish the biological role of a serine hydrolase, FrmB, and evaluate its impact oncarbon metabolism. Using targeted metabolomics onstrains with and without FrmB, we find that FrmB is required for central carbon metabolic homeostasis. We find that FrmB impacts the enzymatic activity of the crucial rate-limiting enzyme, pyruvate dehydrogenase, which links glycolysis to the downstream tricarboxylic acid cycle. Importantly, we find that the metabolic derangements in the absence of FrmB impact the ability ofto utilize pyruvate as a primary carbon source and reduce fitness. Finally, we demonstrate that FrmB is important for the formation of non-stable small-colony variants, a clinically relevant metabolic transition that is associated with chronic infection and antibiotic resistance.IMPORTANCEis an important bacterial pathogen that causes more than 300,000 infections and more than 10,000 deaths each year in the United States.can infect most tissues of the body, in part due to its ability to utilize specific nutrients found in each tissue. Our study uncovers an important role for the serine esterase FrmB, finding that FrmB is required for the ability ofto use a metabolic intermediate, pyruvate, as a primary nutrient source.lacking FrmB cannot form non-stable small-colony variants, a trait that is important for chronic staphylococcal infections. This work furthers our understanding ofnutrient utilization, contributing to the field's understanding of factors governing niche-specific survival of staphylococci.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43221760/",
     "doi": "10.1128/jb.00593-26"
   },
@@ -1204,7 +1248,7 @@
     "authors": "Bernal P",
     "publishedDate": "2026-12-21",
     "journal": "mSystems",
-    "abstract": "Bacteria in complex ecological niches constantly compete with rival microorganisms while defending against predatory bacteriophages. In their recentstudy, Leo et al. combine comparative secretomics and pangenomic analyses to uncover the largest type VI secretion system (T6SS) effector arsenal associated with a single cluster described to date in(K. Leo, C. M. Fridman, A. Haldar, T. Mahata, et al., mSystems e01153-26, 2026, https://doi.org/10.1128/msystems.01153-26). Nearly all of these effectors are orphan genes residing within hypervariable genomic hotspots across the chromosomes and megaplasmids. These loci rarely encode isolated toxins; instead, they form modular \"genomic armories\" that cluster antibacterial T6SS effectors alongside antiphage defense systems, prophages, and antibiotic resistance genes. By mining these hubs, the authors identify both a novel T6SS effector (Pse15) and a widespread antiphage defense system (Juno), illustrating how bacteria integrate offensive and defensive strategies within their accessory genome.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43221676/",
     "doi": "10.1128/msystems.01440-26"
   },
@@ -1215,7 +1259,7 @@
     "authors": "Závora J et al.",
     "publishedDate": "2026-12-21",
     "journal": "J Clin Microbiol",
-    "abstract": "Anaerobic bacteria are important members of the human microbiota but can also cause severe infections. Increasing antimicrobial resistance among anaerobes complicates empirical therapy. Routine susceptibility testing remains challenging. The antimicrobial susceptibility of 222 clinical anaerobic isolates collected between 2021 and 2025 was evaluated against selected clinically relevant agents using the agar dilution method (ADM; reference method), broth microdilution (BMD), the gradient strip method (Etest), and the disc diffusion method (DDM). Resistance rates were determined according to European Committee on Antimicrobial Susceptibility Testing (EUCAST) and Clinical and Laboratory Standards Institute (CLSI) breakpoints. Method performance was assessed using essential agreement (EA), categorical agreement (CA), and error rates. Among the 222 anaerobic isolates evaluated, thegroup (BFG;= 66) showed resistance to clindamycin (28.8%) and piperacillin/tazobactam (39.4%); resistance to metronidazole was uncommon (1.5%), and no resistance to imipenem or meropenem was detected.spp. (= 52) showed higher resistance rates, particularly to penicillin (76.9%), piperacillin/tazobactam (73%), metronidazole (23%), and imipenem (21.2%); meropenem resistance was 5.8%. Amongspp., clindamycin resistance was 56.5%, while no resistance to metronidazole and carbapenems was detected. In method comparison, DDM showed the highest CA with the reference ADM, reaching 92.4%-100%, compared with 76.2%-100% for BMD and 68.6%-100% for Etest. The highest very major error (VME) rates were observed for Etest inspp. (66.6% for metronidazole and 100% for meropenem). Occasional VME were detected for DDM (e.g., 50% for amoxicillin/clavulanate in BFG). DDM appears most suitable for routine testing of all agents. Although resistance to carbapenems and metronidazole was generally not detected, emerging resistance inspp. warrants attention. Anaerobic bacteria, including,spp., andspp., are common members of the human microbiota but can also cause serious infections. Adequate treatment depends on reliable detection of antimicrobial resistance, yet testing these organisms is often difficult and not routinely performed in many laboratories. This study compared several commonly used antimicrobial susceptibility testing methods with the reference standard (agar dilution method) and showed that disk diffusion provided the most consistent and reliable results. These findings support wider use of this simple and accessible method in routine clinical microbiology laboratories, which could improve detection of resistant anaerobic bacteria and help guide appropriate antimicrobial therapy. The study also highlights emerging resistance inspp., including reduced susceptibility to agents that are traditionally deemed effective against anaerobes. Improved surveillance and standardized testing are therefore important for maintaining effective treatment of infections caused by anaerobic bacteria.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43221668/",
     "doi": "10.1128/jcm.01607-26"
   },
@@ -2152,49 +2196,5 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43198750/",
     "doi": "10.1016/j.toxicon.2026.109400"
-  },
-  {
-    "id": "43198713",
-    "source": "PubMed",
-    "title": "Detection and quantification of extracellular antimicrobial resistance genes in agricultural reuse water",
-    "authors": "Elliott N et al.",
-    "publishedDate": "2026-12-16",
-    "journal": "J Microbiol Methods",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198713/",
-    "doi": "10.1016/j.mimet.2026.107809"
-  },
-  {
-    "id": "43198638",
-    "source": "PubMed",
-    "title": "Assessment Of Priorities And Challenges For Peer-To-Peer Exchange Among Infection Prevention And Control Professionals In Europe",
-    "authors": "Helsens N et al.",
-    "publishedDate": "2026-12-16",
-    "journal": "J Hosp Infect",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198638/",
-    "doi": "10.1016/j.jhin.2026.11.021"
-  },
-  {
-    "id": "43198637",
-    "source": "PubMed",
-    "title": "Rapid recolonisation after targeted sink-plumbing replacement in a hospital with widespread drainage contamination by carbapenemase-producing organisms",
-    "authors": "Claeyssens C et al.",
-    "publishedDate": "2026-12-16",
-    "journal": "J Hosp Infect",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198637/",
-    "doi": "10.1016/j.jhin.2026.12.002"
-  },
-  {
-    "id": "43198346",
-    "source": "PubMed",
-    "title": "Microbial interactions with micro- and nano plastics: Mechanisms, biodegradation, and ecological consequences",
-    "authors": "Mishra R et al.",
-    "publishedDate": "2026-12-16",
-    "journal": "Chemosphere",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198346/",
-    "doi": "10.1016/j.chemosphere.2026.145169"
   }
 ]
