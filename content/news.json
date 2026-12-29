@@ -154,6 +154,17 @@
     "doi": "10.1016/j.synbio.2026.05.019"
   },
   {
+    "id": "43250190",
+    "source": "PubMed",
+    "title": "A competition-protection balance explains the evolution of resistance within simple microbial communities",
+    "authors": "Amicone M et al.",
+    "publishedDate": "2027-01-05",
+    "journal": "Proc Natl Acad Sci U S A",
+    "abstract": "Stressful environments can pose a threat to microbial populations, but resistant individuals can emerge, avoiding extinction. Adaptation to stress is classically studied in isolated microbial species, ignoring ecological interactions, a key component of natural ecosystems. A growing body of experimental work has shown that community context can affect resistance evolution due to various mechanisms. Here we set out to identify the minimal components needed to predict the likelihood of acquiring resistance in a focal species embedded within a simple community. To achieve this, we developed a mathematical model based on evolutionary rescue theory and validated it with two experimental systems:evolving under the antibiotic nitrofurantoin alone or with one of 14 bacterial isolates from urinary tract infections, andevolving under ampicillin alone or with ampicillin-degrading. One key factor that emerged from our analyses-the relative strength of competition vs. protection-could explain whether the focal species was more or less likely to evolve resistance in the presence of a partner species. While competition always hinders the emergence of resistance, protection by the partner can rescue the focal species in two ways: i) ecological rescue, when antibiotic removal allows the susceptible population to survive, or ii) evolutionary rescue, when lowering the antibiotic concentration favors the emergence of resistant variants, a previously overlooked evolutionary consequence of detoxification. Overall, by integrating theory and experiments, we propose a framework that clarifies how ecological interactions favor or hinder the evolution of resistance to antibiotics or potentially other stressors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250190/",
+    "doi": "10.1073/pnas.2618042124"
+  },
+  {
     "id": "43236534",
     "source": "PubMed",
     "title": "Infective Endocarditis: Epidemiology, Risk Factors, Pathogenesis, and Therapy",
@@ -171,7 +182,7 @@
     "authors": "Àlvarez-Juste G et al.",
     "publishedDate": "2027-01-01",
     "journal": "J Oral Microbiol",
-    "abstract": "Chlorhexidine is widely used as an antiseptic adjunct in dentistry, but its effects on the oral microbiome and nitrate-nitrite-nitric oxide physiology have raised ecological and systemic concerns. To critically appraise evidence in relation to study design, oral niche, population, outcome type, post-treatment follow-up and clinical translatability. Critical narrative review. Chlorhexidine can induce measurable short-term changes in microbial composition, nitrate-reducing activity, salivary nitrite availability, pH, lactate production and diversity metrics, particularly in saliva- and tongue-associated communities. However, the magnitude and interpretation of these findings depend on formulation, exposure, oral niche, baseline clinical status and the outcomes measured. Evidence supporting persistent dysbiosis, increased caries risk, clinically relevant antimicrobial resistance, durable physiological impairment or long-term microbiome instability remains limited. Although reduced oral nitrate-to-nitrite conversion and salivary nitrite availability have been demonstrated under controlled experimental conditions, pooled evidence suggests that any average effect on resting blood pressure is likely to be small and of uncertain clinical relevance. Many proposed harms derive from surrogate outcomes, short-term studies or extrapolation across oral niches and populations. Overall, evidence supports short-term, exposure-dependent perturbation more consistently than established long-term ecological or systemic harm. These findings support proportionate, indication-driven, short-term use of chlorhexidine as an adjunct to mechanical biofilm control, with interpretation guided by oral niche, reversibility and clinical relevance.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225866/",
     "doi": "10.1080/20002297.2026.2775216"
   },
@@ -526,6 +537,72 @@
     "abstract": "How microbiomes and antibiotic resistance genes (ARGs) are distributed and shared across human-animal-environment interfaces remain a central One Health challenge, largely because of complex ecological interactions and multiple confounding factors. Though occupational exposure has been associated with differences in the microbiomes and resistomes of farmers, the contribution of environmental compartments to these sharing networks remains unclear. We conducted a 1-y longitudinal study combining strain-resolved metagenomics of 500 samples with isolate-based whole-genome sequencing of 28 isolates in an ecologically managed, antibiotic-free farming ecosystem spanning animals, farmers, environmental compartments, and nonexposed individuals. Assembling 6,075 species-level genomes, we show that animal-associated environments formed a prominent interface for strain sharing and ARG-associated horizontal gene transfer, while occupationally exposed farmers were more closely connected to this network than nonfarming residents. Tracking a frequently shared lineage further revealed changes in strain composition and genome-wide diversity consistent with population-genomic turnover, together with nonrandomly distributed gene-level evolutionary signals. Finally,was the most broadly distributed ESKAPE (,,,,, and Entobacter species) pathogen detected, occurring repeatedly across human, animal, and environmental compartments. Together, these findings provide a longitudinal One Health perspective on the ecological connectivity of microbiomes, resistance determinants, and opportunistic pathogens within a farming ecosystem, even in the absence of routine antibiotic use.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43231545/",
     "doi": "10.1073/pnas.2619915123"
+  },
+  {
+    "id": "43250011",
+    "source": "PubMed",
+    "title": "Antibiotic Stewardship in Sub-Saharan African Burn Care: A Scoping Review of Implementation Gaps and a Proposed Phased Roadmap",
+    "authors": "Ibrahim A et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Ann Afr Med",
+    "abstract": "Burn units in sub-Saharan Africa have a high need for antibiotic stewardship. There is little evidence that stewardship is practised in the region in a form adapted to burn care. This scoping review mapped the published literature to establish what stewardship activity has been reported in the region's burn units, what those units report about prescribing and antimicrobial resistance, and what determinants shape implementation. We searched PubMed, African Journals OnLine, African Index Medicus and Google Scholar in English and French for records published between January 2010 and July 2026. A definition of a burn-adapted stewardship program was specified before any source was assessed against it. It required burn-specific empiric prescribing guidance, at least three of the seven Centers for Disease Control and Prevention core elements documented as operating within the burn unit, and at least one reported burn-specific process or outcome measure. No source from sub-Saharan Africa satisfied all three criteria. Burn-adapted stewardship components were identified in South African paediatric burn services, which operate documented empiric protocols with culture-driven de-escalation and a unit-specific antibiogram but report neither governance nor burn-specific measurement. Where prescribing has been examined directly, the case for acting is compelling. In a Malawian burns unit, 84% of prescriptions were judged potentially inappropriate against locally derived criteria, and in a Ugandan cohort empiric therapy was mismatched to the isolated pathogen in 63.6% of patients. Reported resistance is high, but the figures come from small, single-center studies that use different thresholds for resistance. The regional gap therefore appears to be one of consolidation rather than absence. We propose 15 strategies, sequenced by the infrastructure each requires. The entry point is a paper-based World Health Organization Access, Watch, Reserve (AWaRe) prescribing audit that requires no laboratory, no electronic records and no additional staff.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250011/",
+    "doi": "10.4103/aam.aam_1398_26"
+  },
+  {
+    "id": "43245083",
+    "source": "PubMed",
+    "title": "PlasChain: an algorithm for improving long plasmid reconstruction from metagenome assemblies",
+    "authors": "Song H et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Bioinformatics",
+    "abstract": "Plasmids play a critical role in horizontal gene transfer and the spread of antibiotic resistance. However, recovering complete plasmid sequences from metagenomic samples remains highly challenging due to extensive repeat content, structural heterogeneity, and large variation in plasmid size. Existing methods typically identify plasmids from metagenome assemblies by exploiting coverage differences or detecting minimum-weight cycles in assembly graphs. While effective for dominant plasmids, these approaches often fail to recover low-abundance and long plasmids. Here we present PlasChain, a novel algorithm designed to improve plasmid assembly and identification from complex metagenomic data. Building upon the cycle-peeling strategy of SCAPP, PlasChain incorporates contig path information and a cycle-merging procedure to prevent long plasmids from being fragmented into multiple shorter cycles. In addition, PlasChain jointly leverages paired-end read alignments, sequence composition patterns, and coverage variation to filter out assembly artifacts and reduce false positives. We evaluated PlasChain against state-of-the-art methods, including SCAPP, metaplasmidSPAdes, and PlasMAAG, using a diverse set of simulated and real metagenomic datasets. Across nearly all benchmarks, PlasChain demonstrates superior performance in recovering long plasmids while maintaining competitive accuracy in assembling short plasmids. Furthermore, results from a marine metagenomic sample suggest that PlasChain may help recover previously uncharacterized plasmids, including putative megaplasmids that are typically underrepresented in current plasmid databases. The source code and testing data of PlasChain are available at https://github.com/SDU-ACG-Lab/PlasChain. The v1.0.0 release is archived on Zenodo at https://doi.org/10.5281/zenodo.24215979. This manuscript is accompanied by a supplementary file.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245083/",
+    "doi": "10.1093/bioinformatics/btag961"
+  },
+  {
+    "id": "43244923",
+    "source": "PubMed",
+    "title": "Genomic epidemiology and an expanded SXT-like element in sporadic Vibrio cholerae and Vibrio paracholerae from inland China",
+    "authors": "Li H et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Microbiol Spectr",
+    "abstract": "Non-O1/non-O139(NOVC) infections are reported worldwide, but genomic epidemiological data from inland non-endemic settings remain limited. We performed short-read whole-genome sequencing of 17 sporadic human-derivedisolates collected in Xi'an, an inland metropolis of northwestern China, during 2021-2025, with additional long-read sequencing of one multidrug-resistant isolate. Genome-based species delineation identified 16 isolates as NOVC and 1 as, a recently described sister species that may be misidentified asby routine phenotypic methods. The isolates were distributed across multiple branches of the core genome multilocus sequence typing (cgMLST)-based minimum spanning tree, with no dominant lineage in this collection; geographic sources and transmission routes could not be determined. The targeted Type VI secretion system core-gene set was detected in all 16 NOVC isolates, whereas detection ofandvaried among isolates. Type III secretion system 2-associated genes were detected in 4 NOVC isolates and theisolate: 2 carried all 11 targeted genes, whereas 3 carried 10 of 11. Detection of,, and, as well as VPI-2 coverage, also varied. Antimicrobial resistance profiles were heterogeneous. SN25VC126 carried 13 resistance-gene types across its genome and harbored a fully resolved 112,421-bp expanded SXT-like integrative and conjugative element (ICE) integrated at thelocus, with two resistance-associated regions. Comparisons with two closely related Chinese food safety surveillance isolates from 2018 identified similarities in cgMLST background, available ICE backbone regions, and resistance-gene content. These relationships do not establish continuous persistence or food-to-human transmission but support integrated One Health genomic and phenotypic surveillance across clinical and food surveillance settings.IMPORTANCENon-O1/non-O139causes sporadic human infections worldwide, yet its genomic diversity and resistance dynamics in inland non-endemic settings are poorly understood. This study provides a comprehensive genomic analysis of 17 human-derivedisolates from Xi'an, China, including the identification of one isolate as the recently described species,, highlighting the value of genome-based species delineation. The isolates represented diverse lineages and showed variable profiles of virulence-associated and resistance genes. Long-read sequencing resolved a 112,421-bp expanded SXT-like integrative and conjugative element (ICE) in the multidrug-resistant isolate SN25VC126. Comparisons with two closely related Chinese food safety surveillance isolates from 2018 revealed similarities in core genome multilocus sequence typing background, available ICE backbone regions, and resistance-gene content, although continuous persistence and food-to-human transmission could not be established. These findings provide genomic data from an underrepresented inland setting and support integrated One Health surveillance ofacross clinical, food, and environmental sectors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244923/",
+    "doi": "10.1128/spectrum.01483-26"
+  },
+  {
+    "id": "43244912",
+    "source": "PubMed",
+    "title": "Molecular characteristics of Vibrio parahaemolyticus isolated from clinical and environmental samples in Shijiazhuang, China",
+    "authors": "Jia B et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Microbiol Spectr",
+    "abstract": "A total of 95strains were recovered from diarrheal stool samples (48 isolates), seafood (46 isolates), and temporary aquaculture water (1 isolate) in Shijiazhuang, China, between 2013 and 2024. The serotypes, sequence types (STs), antimicrobial resistance phenotypes, resistance genes, and virulence gene profiles of these isolates were systematically analyzed. The results showed that the 95 isolates were classified into 39 STs and 28 serotypes. Clinical isolates were predominantly ST-3 (87.5%) and serotype O3:K6 (81.25%), whereas environmental isolates exhibited high genetic diversity in both STs and serotypes, including eight novel STs and one new allele (631). The overall antimicrobial resistance rate was 23.16%, with resistance mainly to colistin, ampicillin, and streptomycin, albeit at low levels. A total of 23 resistance genes were detected; environmental isolates carried a greater variety of resistance genes than clinical isolates, although some genes appeared to be \"silent.\" Regarding virulence genes, all isolates carried the thermolabile hemolysin gene (, 100%). The positivity rate of the thermostable direct hemolysin gene () was significantly higher in clinical isolates (93.75%) than in environmental isolates (29.79%), and no isolate carried the-related hemolysin gene (). Clinical isolates also carried significantly higher numbers of virulence genes associated with type III secretion system 1 (T3SS1), type III secretion system 2 (T3SS2), and its secreted effectors, and the mannose-sensitive hemagglutinin (MSHA) type IV pili, compared with environmental isolates. Phylogenetic analysis revealed that most clinical isolates clustered together, whereas a small number of clinical isolates were homologous to environmental isolates.IMPORTANCEis a common foodborne pathogen that poses a significant threat to human health. However, studies investigating the molecular characteristics ofin inland areas of North China remain limited. Existing reports are mostly based on single-source or short-term samples and lack systematic research covering multiple years and diverse isolation sources. This study elucidates the molecular characteristics and differences in antimicrobial resistance and virulence between clinical and environmentalisolates in the Shijiazhuang area, highlights the potential risk of infection posed by environmental isolates, and provides a scientific basis for the prevention and control of diseases caused by this pathogen, clinical antimicrobial therapy, and source tracing in the region.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244912/",
+    "doi": "10.1128/spectrum.02261-26"
+  },
+  {
+    "id": "43244906",
+    "source": "PubMed",
+    "title": "Centralized genomic surveillance reveals temporal changes in carbapenemase gene patterns among carbapenemase-producing Enterobacterales in New South Wales, Australia, 2019-2023, and detects multi-institutional clusters",
+    "authors": "Howard-Jones AR et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Microbiol Spectr",
+    "abstract": "The prevalence of carbapenemase-producing Enterobacterales (CPE) is increasing worldwide. A centralized genomic surveillance program across New South Wales, Australia, provided an opportunity for cross-institutional monitoring of emerging CPE trends. Suspected CPE from laboratories in New South Wales were referred to the state public health genomics reference laboratory for Illumina short-read whole genome sequencing. Antimicrobial resistance genes, clusters of related isolates, and in selected cases, plasmid replicons, were identified from sequence data. From 1 July 2019-1 July 2023, 1,383 CPEs were sequenced. The most common organisms carrying a carbapenemase gene werespp. (= 448 isolates, 32.4%),spp. (= 374, 27.0%), and(= 314, 22.7%).-like (= 970 isolates, 70.1%),(= 302, 21.8%)-like (= 91, 6.6%), and-like genes (= 42, 3.0%) were the most frequently detected. Some isolates carry two (= 53) or three (= 2) distinct carbapenemase genes. The odds of carrying a-like gene increased during Australia's COVID-19 travel restriction period versus pre-COVID, then reduced, but not to pre-COVID levels. The odds ofcarriage dropped significantly during COVID and, for bothand-like genes, increased significantly after versus during COVID. Cross-institutional CPE clusters and spread of a distinct plasmid variant were identified. Our statewide genomic surveillance program for CPEs highlights the essential function of a statewide reference laboratory service to promptly detect and respond to cross-jurisdictional outbreaks, including plasmid clusters. Centralized genomic surveillance should be prioritized to ensure early detection of CPE clusters beyond hospital boundaries and to enable prompt public health responses to this escalating AMR threat.IMPORTANCEThe prevalence of antimicrobial resistance is escalating globally. Increasing rates of CPEs are a particular concern due to their ability to resist almost all first-line &#x3b2;-lactam antibiotics and carbapenems, severely limiting treatment options. Centralized genomic surveillance is essential to monitor epidemiological trends in CPEs, including cross-border introduction of resistance genes and outbreaks that span jurisdictional boundaries. This statewide surveillance program revealed escalating prevalence ofand-like genes in New South Wales up to the end of the study period (2023), on a predominantbackground. This cross-sectional study highlights the critical role of centralized programs in unveiling multi-institutional outbreaks.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244906/",
+    "doi": "10.1128/spectrum.01980-26"
+  },
+  {
+    "id": "43244892",
+    "source": "PubMed",
+    "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds",
+    "authors": "Hu Z et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Environ Sci Technol",
+    "abstract": "Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244892/",
+    "doi": "10.1021/acs.est.6c10883"
   },
   {
     "id": "43243909",
@@ -1193,7 +1270,7 @@
     "authors": "Salako AO et al.",
     "publishedDate": "2026-12-22",
     "journal": "JMIR Res Protoc",
-    "abstract": "Mass drug administration (MDA) of azithromycin (AZM) has been shown to reduce childhood morbidity and mortality in high-mortality settings in sub-Saharan Africa, with the greatest benefits observed among infants. In 2020, the World Health Organization (WHO) conditionally recommended MDA of AZM for child survival in countries with high infant and under-5 mortality rates. However, concerns remain regarding antimicrobial resistance (AMR), safety in infants aged 1 month to 11 months, and the feasibility and cost-effectiveness of delivering MDA of AZM through existing child health platforms. Context-specific evidence is needed to inform national policy decisions in Nigeria. This paper describes the protocol for the Safety and Antimicrobial Resistance of Mass Drug Administration of Azithromycin among Children in Nigeria (SARMAAN) project, which aims to evaluate the safety, AMR implications, operational feasibility, and cost-effectiveness of MDA of AZM delivered through established child health platforms in high-mortality Nigerian settings. The SARMAAN project is a prospective, community-based, repeated, cross-sectional study conducted over 36 months in 6 Nigerian states meeting WHO mortality thresholds. Independent samples of children aged 1 month to 11 months were assessed at baseline and at 6, 12, 18, and 24 months following MDA delivery. AZM was administered through 4 established child health platforms: Neglected Tropical Diseases, Seasonal Malaria Chemoprevention, Polio Eradication Initiative, and the National Programme on Immunization. Primary outcomes include safety, assessed through active and passive pharmacovigilance over a 14-day monitoring window following each dose, with key end points including the incidence of adverse events (vomiting, diarrhea, fever, rash) and serious adverse events (requiring hospitalization, life-threatening events, or death) and population-level prevalence of AZM resistance among selected enteric and respiratory bacterial pathogens. Secondary outcomes include trends in caregiver-reported morbidity and mortality, costs and cost-effectiveness using microcosting and modeling approaches, and feasibility and acceptability assessed through qualitative methods. The project was funded in October 2020, and protocol development and stakeholder engagement activities commenced in January 2021. Baseline data collection began on May 22, 2021, following community entry and enumeration. The 36-month study was completed on December 15, 2024, with final results submitted for publication in July 2026. The SARMAAN project will generate critical population-level evidence on the safety, AMR implications, operational feasibility, and economic considerations of MDA of AZM in high-mortality Nigerian settings. Findings will inform national policy and guide the responsible integration and potential scale-up of MDA of AZM within existing child health systems.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43227335/",
     "doi": "10.2196/95708"
   },
@@ -1204,7 +1281,7 @@
     "authors": "Ke S et al.",
     "publishedDate": "2026-12-22",
     "journal": "mSystems",
-    "abstract": "Acute pancreatitis (AP) is a global health issue associated with significant morbidity. Emerging evidence suggests that the gut-pancreas axis contributes to AP development and clinical course. However, how the gut microbiome changes following an AP episode and its relationship with a history of recurrent AP, disease severity, and exocrine pancreatic function remain unclear. We analyzed 128 stool samples from 46 participants collected at baseline (= 46), 3 months (= 36), and 12 months (= 46) in a human study. Shotgun metagenomic sequencing was employed for species- and strain-level profiling and antibiotic resistance gene (ARG) annotation. Microbiome-wide association analysis using MaAsLin2 with covariate adjustment and machine learning models identified bacterial features associated with fecal elastase-1 (FE-1) levels and prior history of AP. Our cohort included 30 participants with index AP and 16 with preexisting AP. Mild AP was associated with higher Shannon diversity, greater strain stability, and fewer ARGs than moderately severe or severe AP., a bacterium with anti-inflammatory properties, was significantly depleted in severe AP., a urolithin-producing bacterium, was positively associated with FE-1 levels.was identified as the top-ranked microbial feature in distinguishing index AP from those with preexisting AP. Profiling of ARGs demonstrated a persistent core of ARGs over time, with disease-associated increases in total ARG burden and enrichment of ARGs associated with opportunistic pathogens. These findings suggest the gut microbiome assessed up to 12 months after AP is associated with recurrent AP, disease severity, and exocrine pancreatic function and generate hypotheses for validation in larger longitudinal cohorts.IMPORTANCEAcute pancreatitis (AP) affects millions of people worldwide and can lead to recurrent disease and long-term pancreatic dysfunction, yet little is known about how the gut microbiome changes during recovery. By following patients for 1 year after an episode of AP, we identified specific gut bacteria, bacterial strains, and antibiotic resistance genes associated with disease severity, recurrent pancreatitis, and pancreatic exocrine function. These findings provide a longitudinal metagenomic views of the gut microbiome after AP and suggest that persistent microbiome alterations may accompany disease progression and recovery. Our study identifies candidate microbial biomarkers for AP and generates testable hypotheses for developing microbiome-based strategies to improve long-term outcomes after AP.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43226564/",
     "doi": "10.1128/msystems.00908-26"
   },
@@ -1215,7 +1292,7 @@
     "authors": "Nie H et al.",
     "publishedDate": "2026-12-22",
     "journal": "Chem Soc Rev",
-    "abstract": "Antimicrobial resistance (AMR) is a growing global public health crisis which urgently needs innovations in diagnostic technologies. Conventional techniques have inherent limitations in terms of analytical sensitivity and portability in the diagnosis of drug-resistant bacteria. The specificity of phages to the host bacteria has been refined over billions of years of arms-race evolution. By endowing phages with the adjustable optical, electrical, and catalytic properties afforded by nanotechnology, hybrid phage sensing systems can achieve exceptionally high specificity and signal amplification. Tools from synthetic biology enable programmable phages to detect pathogens and deliver targeted therapies. Additionally, nanotechnology significantly lowers the detection thresholds while allowing for multiplexed, real-time analysis in complex matrices. The integration of synthetic biology and nanotechnology in hybrid phage sensing systems signifies a major advancement in the battle against AMR, providing scalable and portable diagnostics that render precision healthcare accessible on a global scale. Despite their promise, challenges, including phage-bacterial coevolutionary resistance, persist. This review explores the transformative potential of hybrid phage systems, bioengineered phages empowered with nanotechnology, as next-generation solutions for bacterial sensing, and discusses future directions.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43226023/",
     "doi": "10.1039/d6cs01335j"
   },
@@ -1259,7 +1336,7 @@
     "authors": "Ramadan M et al.",
     "publishedDate": "2026-12-21",
     "journal": "RSC Adv",
-    "abstract": "The environmental impact of Ordinary Portland cement (OPC) production, together with the limited availability of ground granulated blast-furnace slag (GGBFS) in Egypt, necessitates the development of sustainable alternative binders. This study investigates the valorization of rock wool waste (RWW) as a supplementary aluminosilicate precursor through the partial replacement of GGBFS (20 wt%) in alkali-activated composites. To develop a high-performance multifunctional composite, the slag-RWW blend was modified with 1, 2, and 3 wt% ZrAl-COLDH, with particular emphasis on enhancing fresh-state behavior, strength, microstructural refinement, and antimicrobial resistance. The prepared pastes were cured under ambient conditions and accelerated hydrothermal curing (125 &#xb0;C/2.3 bar/4 h). The results showed that the reference slag-RWW composite (AAC) achieved compressive strengths of 31 and 66 MPa after 3 and 28 days, respectively, while the incorporation of 2 wt% LDH increased the corresponding strengths of AAC-2LDH composites to 45 and 80 MPa. Autoclave curing further enhanced performance, yielding compressive strengths of 62 MPa for the unmodified composite and 85 MPa for the LDH-modified system after only 4 h of treatment. Microstructural characterization by XRD, FTIR, SEM, and BET/BJH analyses confirmed the formation of CSH hydrates, CASH plates, hydrotalcite-like phases, zeolitic structures, and Zr-containing aluminosilicate networks, accompanied by pore refinement and matrix densification. Furthermore, the AAC-2LDH hardened disc exhibited pronounced antimicrobial activity against a range of microbial strains. These findings demonstrate that the combined utilization of RWW and ZrAl-COLDH provides an effective strategy for reducing dependence on both OPC and increasingly scarce slag resources while producing high-performance, multifunctional alkali-activated composites suitable for sustainable and rapid-strength precast construction applications.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225887/",
     "doi": "10.1039/d6ra10409f"
   },
@@ -1270,7 +1347,7 @@
     "authors": "Rai A et al.",
     "publishedDate": "2026-12-21",
     "journal": "Ther Deliv",
-    "abstract": "The vaccine playbook on the world is transforming. With the emergence of new pathogens and the concomitant increase in antimicrobial resistance. Bioengineered carriers can determine the quality and longevity of immunity by the concomitant administration of antigens and adjuvants, directing them to the lymph nodes and regulating their release. We have mentioned the most popular platforms - lipid and polymer nanoparticles, virus-like particles, inorganic systems, and self-assembling proteins/peptides - in this review and relate the design decisions to immune responses. Clinical translation has been demonstrated by LNP-based mRNA vaccines against COVID-19, with two representative vaccines, mRNA-1273 and BNT162b2, achieving approximately 94.1% and 95% efficacy, respectively, in pivotal Phase III trials. New computational tools are also making their way to the field, including AI-assisted carrier-design, epitope prediction, andsafety screening. The same is applied to veterinary medicine and safety in food. However, it is vital to address the following questions: how to successfully scale production, prove safety and biodistribution over the long term, control costs, and adapt to changing regulatory requirements. We have faith that, with caution and optimism, nanovaccines will deliver safer, more effective, and patient-specific vaccination if we continue to strengthen connections across immunology, data-driven design, and material science.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43224193/",
     "doi": "10.1080/20415990.2026.2780515"
   },
@@ -1281,7 +1358,7 @@
     "authors": "Visentin A et al.",
     "publishedDate": "2026-12-21",
     "journal": "Clin Microbiol Infect",
-    "abstract": "Rapid microbiological diagnostic tests (RDTs) have been developed to shorten the time to pathogen identification and antimicrobial resistance detection. To compare RDTs with conventional microbiology on patient-important, process-of-care, or healthcare resource-utilisation outcomes. Systematic review and meta-analysis. MEDLINE, Scopus, Cochrane Library, and grey literature from inception to April 2026. randomised controlled trials (RCTs) or comparative non-randomised studies with minimum 200 patients and concurrent controls or confounder-adjusted analyses reporting on at least one patient-important outcome: mortality, antibiotic-related adverse events, readmission, hospitalization, quality-of-life, or patient satisfaction. Secondary outcomes included time to appropriate therapy, length of stay, ICU admission, antibiotic duration, and costs. Patients with suspected bacterial infections receiving RDTs versus conventional diagnostics. Assessment of risk of bias: Cochrane RoB2 (RCTs) and the ROBINS-I (non-randomised studies). Methods of data synthesis: Meta-analyses used random-effects models where estimable. Risk differences (RDs) with 95% CIs were calculated for dichotomous outcomes. Certainty of evidence was assessed using GRADE. Forty-three studies including 26,068 patients with BSIs or pneumonia met the inclusion criteria. RDTs were not associated with a difference in mortality (RD=0.00, 95%CI -0.01 to 0.01; moderate-certainty evidence), hospital admission, antibiotic-related adverse events, or readmission (moderate-, low-, and very-low certainty evidence, respectively). These findings were largely consistent across subgroups, although few studies specifically targeted patients with severe infections and the potential benefit in those receiving ineffective empirical therapy remains uncertain. Heterogeneous definitions and reporting limited quantitative synthesis of several secondary outcomes. Current evidence does not show that microbiological RDTs improve patient-important outcomes in the populations studied. Future trials should distinguish the potential benefits of earlier initiation of effective therapy and earlier de-escalation, target the populations most likely to benefit, investigate underrepresented infectious syndromes, and evaluate RDTs as components of care pathways using standardised outcomes.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43223452/",
     "doi": "10.1016/j.cmi.2026.12.016"
   },
@@ -1688,7 +1765,7 @@
     "authors": "Ferreira BS et al.",
     "publishedDate": "2026-12-18",
     "journal": "Lasers Med Sci",
-    "abstract": "Staphylococcus aureus is a Gram-positive pathogen frequently associated with severe infections, and rising antimicrobial resistance has driven the search for alternative therapies. Antimicrobial photodynamic therapy (PDT) is a promising approach owing to its multitarget oxidative mechanism and low likelihood of inducing resistance. This study evaluated an in vitro PDT protocol against S. aureus by comparing methylene blue (MB) formulations (solution and gel; both Chimiolux, DMC Equipamentos, S&#xe3;o Carlos, SP, Brazil), evaluating incubation time, and assessing the cytotoxicity of the MB solution in L929 fibroblasts. Planktonic S. aureus (ATCC 6538) in exponential phase was treated with MB at 0.005% and 0.01% (solution) or 0.01% (gel), with an incubation period of 3-5&#xa0;min, followed by red-light irradiation (660&#xa0;nm, 200 mW, 60&#xa0;J per point); bacterial viability (ability to form colonies) was determined by colony counts and expressed as CFU/mL. L929 fibroblasts exposed to the MB solution, with or without irradiation, were evaluated at 24 and 48&#xa0;h by MTT reduction (cellular reducing activity), Crystal Violet staining (adherent cell density), and Griess assay (nitrite). Laser alone and MB alone caused no or modest reductions in CFU/mL (at most&#x2009;~&#x2009;0.5 log10), whereas PDT caused reductions of at least 3 log10. The MB solution, combined with light, produced partial inactivation after 3&#xa0;min and no detectable colonies after 5&#xa0;min at both concentrations (detection limit&#x2009;&#x2264;&#x2009;10&#xb3; CFU/mL), whereas the gel showed no antimicrobial effect. In fibroblasts (three to four independent experiments), PDT consistently decreased MTT reduction to 16-34% of the control at 24&#xa0;h and 8-18% at 48&#xa0;h, although after correction for multiple comparisons the difference was significant only for 0.005%/5 min at 48&#xa0;h; Crystal Violet retention decreased less and more variably (21-66% of control, not significant), laser alone and MB alone did not differ significantly from the control, and no relevant increase in nitrite was detected. These findings show that MB-solution PDT effectively inactivates S. aureus, particularly with a 5-minute incubation; however, the conditions that achieved no detectable bacterial growth were also associated with a marked decrease in MTT reduction in fibroblasts, including at the lowest concentration tested and under suspension-based conditions that may overestimate cytotoxicity, indicating an efficacy-toxicity trade-off in this in vitro model that requires further refinement and validation before any clinical application. Clinical trial number: not applicable.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43224124/",
     "doi": "10.1007/s10103-026-05137-3"
   },
@@ -1880,6 +1957,16 @@
     "doi": "10.1080/09603123.2026.2781269"
   },
   {
+    "id": "2612.29828",
+    "source": "arXiv",
+    "title": "Contrastive Robustness for Genome Language Models",
+    "authors": "Cheng-You Ho et al.",
+    "publishedDate": "2026-12-18",
+    "journal": "cs.LG",
+    "abstract": "Genome language models (gLMs) like DNABERT-2 offer promising applications such as identifying whether a DNA sequence encodes an antibiotic-resistance protein. However, these models should be robust to nucleotide-level edits that leave the protein unchanged before they are safe for practical use. We use properties of the genetic code to construct synonymous, missense, nonsense, frameshift, and random variants of each gene. Fine-tuned DNABERT-2 reaches 97% accuracy on antibiotic-resistance gene classification. For both DNABERT-2 and Nucleotide Transformer v2, we find no statistically clear difference in flip rates between synonymous and missense edits of the same size. We contrastively fine-tune DNABERT-2 with synonymous positives and missense negatives and show that this roughly halves the synonymous flip rate. However, a DeepFool-inspired targeted search remains effective even after contrastive fine-tuning, and the edits it finds transfer to other models only weakly. Through ablation, we find that missense negatives substantially increase the gap between missense and synonymous flip rates. We also analyze sensitivity to nucleotide position within a codon and find that integrated gradients do not provide a useful explanation at that resolution. Our study builds on prior work on gLM robustness and shows both strengths and weaknesses of existing trustworthy-ML methods for gLMs.",
+    "url": "https://arxiv.org/abs/2612.29828"
+  },
+  {
     "id": "43198838",
     "source": "PubMed",
     "title": "Molecular mechanisms by which quorum sensing regulates the conjugative transfer of antibiotic resistance plasmid",
@@ -1891,14 +1978,15 @@
     "doi": "10.1016/j.envres.2026.126457"
   },
   {
-    "id": "2612.29828",
-    "source": "arXiv",
-    "title": "Contrastive Robustness for Genome Language Models",
-    "authors": "Cheng-You Ho et al.",
-    "publishedDate": "2026-12-18",
-    "journal": "cs.LG",
-    "abstract": "Genome language models (gLMs) like DNABERT-2 offer promising applications such as identifying whether a DNA sequence encodes an antibiotic-resistance protein. However, these models should be robust to nucleotide-level edits that leave the protein unchanged before they are safe for practical use. We use properties of the genetic code to construct synonymous, missense, nonsense, frameshift, and random variants of each gene. Fine-tuned DNABERT-2 reaches 97% accuracy on antibiotic-resistance gene classification. For both DNABERT-2 and Nucleotide Transformer v2, we find no statistically clear difference in flip rates between synonymous and missense edits of the same size. We contrastively fine-tune DNABERT-2 with synonymous positives and missense negatives and show that this roughly halves the synonymous flip rate. However, a DeepFool-inspired targeted search remains effective even after contrastive fine-tuning, and the edits it finds transfer to other models only weakly. Through ablation, we find that missense negatives substantially increase the gap between missense and synonymous flip rates. We also analyze sensitivity to nucleotide position within a codon and find that integrated gradients do not provide a useful explanation at that resolution. Our study builds on prior work on gLM robustness and shows both strengths and weaknesses of existing trustworthy-ML methods for gLMs.",
-    "url": "https://arxiv.org/abs/2612.29828"
+    "id": "43244978",
+    "source": "PubMed",
+    "title": "Corrigendum to: Tilapia aquaculture as a reservoir of antimicrobial resistance and zoonotic bacteria: evidence from Makassar, Indonesia",
+    "authors": "Mursalim MF et al.",
+    "publishedDate": "2026-12-17",
+    "journal": "Pol J Vet Sci",
+    "abstract": "Following publication of the article, the authors notified the Editorial Office of errors affecting selected numerical values and the presentation of antimicrobial resistance data. At the request of the Editorial Board, the authors re-examined the relevant results against the original isolate-level experimental records and submitted a final set of corrections. The corrections concern selected data presented in Tables 3-6, the definition and presentation of the multiple antibiotic resistance (MAR) index, corresponding passages in the Results and Discussion, Figure 3, and the unit used for salinity. The authors confirm that these corrections do not affect the overall interpretation or conclusions of the study. The originally published article remains unchanged. This Corrigendum provides a transparent record of the corrections reported and verified by the authors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244978/",
+    "doi": "10.24425/pjvs.2026.19213"
   },
   {
     "id": "43242826",
@@ -2108,93 +2196,5 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43205711/",
     "doi": "10.1016/j.jgar.2026.12.009"
-  },
-  {
-    "id": "43205682",
-    "source": "PubMed",
-    "title": "A proline 21-independent lysis protein E from a new Microviridae phage suggests a distinct transmembrane arrangement",
-    "authors": "Guo A et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "Int J Biol Macromol",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205682/",
-    "doi": "10.1016/j.ijbiomac.2026.155636"
-  },
-  {
-    "id": "43205225",
-    "source": "PubMed",
-    "title": "Horizontal dissemination potential of companion animal-associated bla(CTX-M) at the One Health interface: Conjugative transferability and cross-source genetic relatedness",
-    "authors": "Zhang B et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "Ecotoxicol Environ Saf",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205225/",
-    "doi": "10.1016/j.ecoenv.2026.121201"
-  },
-  {
-    "id": "43205198",
-    "source": "PubMed",
-    "title": "VASS: A multi-assay AI screening score for Klebsiella pneumoniae antibacterial candidates",
-    "authors": "Koppolu HKR et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "J Mol Graph Model",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205198/",
-    "doi": "10.1016/j.jmgm.2026.109697"
-  },
-  {
-    "id": "43205023",
-    "source": "PubMed",
-    "title": "Antimicrobial stewardship in intensive care medicine - past, present and future",
-    "authors": "Lanckohr C et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "J Crit Care",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43205023/",
-    "doi": "10.1016/j.jcrc.2026.155854"
-  },
-  {
-    "id": "43204940",
-    "source": "PubMed",
-    "title": "Co-designing a One Health-focused antimicrobial resistance mitigation intervention with tribal school communities in eastern India: A mixed-methods development study",
-    "authors": "Jha SS et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "Public Health",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204940/",
-    "doi": "10.1016/j.puhe.2026.106597"
-  },
-  {
-    "id": "43204216",
-    "source": "PubMed",
-    "title": "Sleep deprivation promotes plasmid conjugation via microbiota-derived skatole",
-    "authors": "Sun J et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "Cell Rep",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43204216/",
-    "doi": "10.1016/j.celrep.2026.118451"
-  },
-  {
-    "id": "43202961",
-    "source": "PubMed",
-    "title": "In vitro activity of combination formulations of the novel metallo-β-lactamase (MBL) inhibitor APC148 with comparator treatments against 176 MBL-containing Enterobacterales isolates from the SENTRY Antimicrobial Surveillance Program (2019-2022)",
-    "authors": "Smith V et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "Antimicrob Agents Chemother",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202961/",
-    "doi": "10.1128/aac.00368-26"
-  },
-  {
-    "id": "43202952",
-    "source": "PubMed",
-    "title": "Global landscape of Staphylococcus aureus prophages",
-    "authors": "Kornienko M et al.",
-    "publishedDate": "2026-12-17",
-    "journal": "mSystems",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202952/",
-    "doi": "10.1128/msystems.01433-26"
   }
 ]
