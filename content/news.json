@@ -198,6 +198,39 @@
     "doi": "10.1073/pnas.2618042124"
   },
   {
+    "id": "43266323",
+    "source": "PubMed",
+    "title": "Neural networks combining curated resistance genes and genome-wide annotations for antimicrobial resistance prediction",
+    "authors": "Sola F et al.",
+    "publishedDate": "2027-01-01",
+    "journal": "Bioinform Adv",
+    "abstract": "Machine learning approaches for predicting antimicrobial resistance (AMR) from whole-genome sequencing data show promise, yet how genomic feature representations affect prediction robustness across diverse antibiotics remains poorly understood. We compared genomic feature representations for AMR prediction spanning 112 antibiotics using 20&#xa0;632 bacterial isolates from the NCBI National Database of Antibiotic-Resistant Organisms (NDARO). We evaluated curated AMR gene presence/absence, genome-wide BAKTA annotations clustered at UniRef50 and UniRef90 thresholds, and combinations thereof using neural network architectures. Our main findings are: (i) a model trained on a compact set of curated AMR genes substantially outperforms the de-facto rule-based reference tool, AMRFinderPlus, by +0.37 mean F1; (ii) compact AMR-focused cluster sets (1047-1901 features) perform comparably to genome-wide ones (20&#xa0;407-25&#xa0;647 features) when combined with curated genes, offering favourable accuracy-efficiency trade-offs; (iii) broader annotations help specifically where resistance is not carried by acquired genes; and (iv) under leave-one-species-out evaluation, models still generalize, although the benefits of genome-wide features should be interpreted separately for each antibiotic and target species. Per-species analysis corroborates these findings within individual species, and Integrated Gradients attribution reveals that non-AMR gene clusters contribute predictive information in a drug-class-specific manner. Code is available at https://github.com/DEAL-US/AMR-prediction. Data is publicly available through NCBI NDARO (https://www.ncbi.nlm.nih.gov/pathogens/isolates) and BAKTA annotations are accessible at BioStudies (https://www.ebi.ac.uk/biostudies/studies/S-BSST2698).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266323/",
+    "doi": "10.1093/bioadv/vbag354"
+  },
+  {
+    "id": "43265840",
+    "source": "PubMed",
+    "title": "Factors associated with antimicrobial-resistant bacteria acquisition in hospitalised horses before and after implementation of an Antimicrobial Stewardship Programme",
+    "authors": "Lanci A et al.",
+    "publishedDate": "2027-01-01",
+    "journal": "Equine Vet J",
+    "abstract": "A recent clinical audit at an Equine Veterinary Teaching Hospital showed reduced antimicrobial-resistant bacteria (AMRb) colonisation following implementation of an Antimicrobial Stewardship Programme (ASP). To identify and compare factors associated with AMRb acquisition in hospitalised horses before (A1) and after (A2) implementation of an ASP. Retrospective cohort study. Data from 328 hospitalised foals and adult horses were analysed. Nasal and rectal swabs collected at admission/birth (T0) and discharge/euthanasia/death (T1) were selectively cultured for methicillin-resistant staphylococci (MRS), third-generation cephalosporin-resistant Gram-negative bacteria (3GCR-GNB) and carbapenem-resistant Gram-negative bacteria. Acquisition was defined as a new AMRb species detected at T1 but not T0. Least Absolute Shrinkage and Selection Operator followed by multivariable logistic regression identified associated factors separately by cycle. In A1, disease during hospitalisation (odds ratio [OR] 6.82, p&#x2009;=&#x2009;0.03), foal status (OR 6.57, p&#x2009;=&#x2009;0.004) and March-May hospitalisation (OR 6.80, p&#x2009;=&#x2009;0.002) were associated with overall AMRb acquisition; foal status was also associated with MRS (OR 2.50, p&#x2009;=&#x2009;0.007) and 3GCR-GNB acquisition (OR 8.26, p&#x2009;<&#x2009;0.001). In A2, Ward 3 versus other wards was associated with increased odds of overall AMRb (OR 3.54, p&#x2009;=&#x2009;0.002) and 3GCR-GNB acquisition (OR 3.52, p&#x2009;=&#x2009;0.001) and foal status was associated with increased odds of 3GCR-GNB acquisition (OR 4.43, p&#x2009;<&#x2009;0.001). Among foals, intravenous catheter placement (OR 97.61, p&#x2009;=&#x2009;0.002), nasogastric tube placement (OR 71.04, p&#x2009;=&#x2009;0.001) and longer systemic antimicrobial treatment (OR 2.00, p&#x2009;<&#x2009;0.001) were associated with MRS acquisition. The absence of genotypic analyses prevented assessment of genetic relatedness and distinction between persistence and acquisition. Limited subgroup events may have produced unstable estimates. Factors associated with AMRb acquisition differed between cycles. After ASP implementation, residual associations mainly involved foals and healthcare-related exposures, supporting targeted surveillance and infection control in high-risk patients.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265840/",
+    "doi": "10.1002/evj.70391"
+  },
+  {
+    "id": "43262583",
+    "source": "PubMed",
+    "title": "Bacteriophages for treating drug resistant gram-positive infections in humans: a patent review",
+    "authors": "Chicuasuque Rodriguez LA et al.",
+    "publishedDate": "2027-01-01",
+    "journal": "Expert Opin Ther Pat",
+    "abstract": "Antimicrobial resistance has renewed interest in bacteriophage therapy as an alternative strategy for treating drug-resistant bacterial infections. This review examines the patent landscape of bacteriophage-based technologies targeting Gram-positive infections in humans. Patents published between 2010 and 2025 were retrieved from Espacenet using the term 'bacteriophage' and IPC classification A61P31 (anti-infectives, i.e. antibiotics, antiseptics, chemotherapeutics). Twenty-five patents met the defined scope. China and South Korea accounted for most filings, while biotechnology companies were the predominant applicants.and Enterococcus spp. were the main bacterial targets. Patented technologies encompassed phage characterization, antibiofilm activity, stability, pharmaceutical formulations, and different routes of administration. Bacteriophages have considerable potential as therapeutic tools against multidrug-resistant Gram-positive infections, but their clinical translation requires greater standardization of manufacturing, quality control, susceptibility testing, dosing, and regulatory pathways. Future advances are expected to emphasize optimized formulations, phage cocktails, engineered phages, and personalized phage selection. Rather than replacing antibiotics, bacteriophages may become complementary components of precision antimicrobial therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262583/",
+    "doi": "10.1080/13543776.2026.2785857"
+  },
+  {
     "id": "43262247",
     "source": "PubMed",
     "title": "Ultrasound-Driven Recovery of Flavonoids From Tithonia diversifolia Leaves: Evaluation of In Vitro Antibacterial and Antibiofilm Activities Against Resistant Pathogens",
@@ -300,7 +333,7 @@
     "authors": "Narasimhan P et al.",
     "publishedDate": "2027-01-01",
     "journal": "Risk Anal",
-    "abstract": "On August 6, 2026, King et&#xa0;al. reported in Science the first generative design of complete, functional bacteriophage genomes using genome language models, an advance with plausible near-term relevance to antimicrobial resistance, and clear longer-term implications for synthetic genomics more broadly. This perspective argues that the achievement should be welcomed on its scientific merits while its governance implications are treated with equal seriousness and not as a secondary concern to be addressed after the fact. We discuss five important dimensions of risk: dual use of genome models, the relationship between design viability and sequence divergence, loss of monitorability after open release, governance gaps, and the detection gaps. We do not claim that the study demonstrates a capability to design human pathogens, and the risks we describe are prospective. Our argument concerns the interval between demonstrated capability and the oversight arrangements for it. We conclude that prerelease biosecurity risk assessment, structured access for models with credible design capability, and mandatory reporting of design success rates stratified by divergence from natural sequence should be treated as conditions of publication and release rather than voluntary practice and we set out how such requirements could be imposed by journals, funders, synthesis providers, hosting platforms, and existing international mechanisms.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244298/",
     "doi": "10.1111/risa.70467"
   },
@@ -311,7 +344,7 @@
     "authors": "Balcázar JL",
     "publishedDate": "2027-01-01",
     "journal": "Environ Microbiol",
-    "abstract": "Current models of microbial resilience primarily rely on bacterial genetic determinants that directly counteract environmental stress, including antibiotic resistance genes, efflux pumps, and detoxification pathways. However, these mechanisms depend on sufficient bioenergetic capacity to remain functional, whereas the factors that preserve host bioenergetics remain largely overlooked. The viral metabolic buffer hypothesis proposes that bacteriophage-encoded auxiliary metabolic genes (AMGs) may contribute to microbial resilience by transiently sustaining host bioenergetics, delaying bioenergetic collapse, and prolonging the activity of endogenous bacterial defence systems. The physiological and ecological consequences of this buffering are likely to depend on the infection strategy, the metabolic state of individual cells, and the environmental context. Whereas metabolic support during lytic infection may prolong cellular functioning before lysis, metabolic support during lysogeny may additionally contribute to bacterial persistence. This hypothesis expands the ecological role of phages beyond host mortality and horizontal gene transfer by identifying the virome as a potential regulator of microbial resilience. If supported experimentally, it would extend current models towards an integrated view in which microbial resilience emerges from the interaction between bacterial defence mechanisms and the buffering capacity of associated viromes.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243780/",
     "doi": "10.1111/1462-2920.70543"
   },
@@ -393,6 +426,28 @@
     "doi": "10.1016/j.fm.2026.105279"
   },
   {
+    "id": "43265991",
+    "source": "PubMed",
+    "title": "A Novel Obolenskvirus, vB_AbaM_ZC21, Preserves the Viability of A549 Human Lung Cells Exposed to Multidrug-Resistant Acinetobacter baumannii",
+    "authors": "Zaki BM et al.",
+    "publishedDate": "2026-12-31",
+    "journal": "Phage (New Rochelle)",
+    "abstract": "The rising threat of antimicrobial resistance necessitates the development of traditional and nontraditional solutions, such as bacteriophage therapy. Sinceis becoming resistant to most available antibiotics, we aimed to discover novel phages with therapeutic potential against this priority pathogen. Host enrichment was applied to local wastewater, and the isolated phage was characterized phenotypically (host range, morphology, replication kinetics, and stability) and genomically. Its effects on human cells were assessed with and without bacterial exposure. Phage vB_AbaM_ZC21, a myovirus that lysed 5/29isolates, demonstrated a 13-min latent period and burst size of 120 PFU/cell. It tolerated a wide range of temperatures and pH, was safe for human cells, and preserved them after bacterial exposure. Its genome, with 92 genes, lacks genetic markers associated with lysogeny, toxigenesis, or diversity generation. vB_AbaM_ZC21 represents a novel species within the genus. These findings warrant further investigation into vB_AbaM_ZC21's therapeutic applicability.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265991/",
+    "doi": "10.1177/26416549261521329"
+  },
+  {
+    "id": "43265316",
+    "source": "PubMed",
+    "title": "Enterobacter cloacae complex strains carrying IncQ1-type plasmid-borne blaKPC-2 and chromosomally encoded blaIMI-4in treated hospital wastewater from Brazil",
+    "authors": "Magaldi M et al.",
+    "publishedDate": "2026-12-31",
+    "journal": "J Appl Microbiol",
+    "abstract": "Treated hospital wastewater represents an important setting for the surveillance of clinically relevant antimicrobial resistance. This study aimed to characterize carbapenem-resistant Enterobacter cloacae complex (ECC) recovered from treated hospital wastewater in Rio de Janeiro, Brazil. Treated wastewater samples from hospital wastewater treatment plants yielded bacterial isolates identified by MALDI-TOF MS, including Enterobacter spp. Carbapenem resistance was assessed based on meropenem minimum inhibitory concentration (MIC) and carbapenemases screening, and resistant ECC isolates underwent whole-genome sequencing and characterization. Enterobacter kobei CCVSU 9456 (ST2070) exhibited an extensively drug-resistant phenotype and harbored two predicted mobilizable plasmids: a 15.35-kb IncQ1 plasmid carrying blaKPC-2 and a second, 9.49-kb plasmid carrying blaGES-5. Enterobacter roggenkampii CCVSU 11440 (ST2132) carried chromosomal blaIMI-4, revealing distinct plasmid- and chromosome-associated architectures of carbapenem resistance. Both exhibited high-level colistin resistance and harbored additional antimicrobial resistance determinants alongside genes associated with metal and biocide tolerance and virulence-related traits. To our knowledge, ST2070 and ST2132 represent the first documented occurrences of these sequence types in Brazil, expanding limited genomic and epidemiological information. Treated hospital wastewater contained poorly characterized ECC lineages combining clinically relevant resistance with environmentally relevant adaptive traits. The coexistence of plasmid-borne and chromosomal carbapenem resistance determinants supports wastewater genomic surveillance for detecting emerging resistance platforms at the clinical-environmental interface.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265316/",
+    "doi": "10.1093/jambio/lxag329"
+  },
+  {
     "id": "43263359",
     "source": "PubMed",
     "title": "Evaluation of Antimicrobial Photodynamic Inactivation Against Clinically Resistant Acinetobacter baumannii, Pseudomonas aeruginosa, and Klebsiella pneumoniae Strains",
@@ -435,17 +490,6 @@
     "abstract": "There has been a growing interest in graphene oxide (GO) and its derivatives as antimicrobial materials owing to the increasing threat of antibiotic resistance and biofilm-mediated infections. Nevertheless, GO-based compounds demonstrate a wide range of activity against bacteria, which is mostly related to the variations in the characteristics of the material used and bacteria and the conditions under which the study was conducted. This review provides an analysis of GO, reduced GO (rGO), and nanocomposites containing GO in terms of their antimicrobial and antibiofilm properties by considering the mechanisms and the factors causing such variability. Various mechanisms for inactivation of bacteria by these materials are presented, namely, the interaction between GO nanosheets and cell membranes, phospholipid interactions, oxidative stress, bacterial entrapment, and photothermal effects. The effect of material features and bacterial cell wall composition on the antimicrobial activity is examined as well. The reason for lack of evidence that GO-based materials can distinguish Gram-positive and Gram-negative bacteria is explained too. In addition, the difference between prevention of the initial adhesion of bacteria to the surface and biofilm formation and biofilm disruption is highlighted. The potential safety concerns related to GO and rGO include mammalian cell toxicity, interference with the assay, immune response, biodistribution, and therapeutic window dependent on the formulation used. The applications of GO-based materials in wound dressings, coating of implants, and water disinfection are discussed too.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262905/",
     "doi": "10.1016/j.biopha.2026.120123"
-  },
-  {
-    "id": "43262583",
-    "source": "PubMed",
-    "title": "Bacteriophages for treating drug resistant gram-positive infections in humans: a patent review",
-    "authors": "Chicuasuque Rodriguez LA et al.",
-    "publishedDate": "2026-12-31",
-    "journal": "Expert Opin Ther Pat",
-    "abstract": "Antimicrobial resistance has renewed interest in bacteriophage therapy as an alternative strategy for treating drug-resistant bacterial infections. This review examines the patent landscape of bacteriophage-based technologies targeting Gram-positive infections in humans. Patents published between 2010 and 2025 were retrieved from Espacenet using the term 'bacteriophage' and IPC classification A61P31 (anti-infectives, i.e. antibiotics, antiseptics, chemotherapeutics). Twenty-five patents met the defined scope. China and South Korea accounted for most filings, while biotechnology companies were the predominant applicants. Staphylococcus aureus and Enterococcus spp. were the main bacterial targets. Patented technologies encompassed phage characterization, antibiofilm activity, stability, pharmaceutical formulations, and different routes of administration. Bacteriophages have considerable potential as therapeutic tools against multidrug-resistant Gram-positive infections, but their clinical translation requires greater standardization of manufacturing, quality control, susceptibility testing, dosing, and regulatory pathways. Future advances are expected to emphasize optimized formulations, phage cocktails, engineered phages, and personalized phage selection. Rather than replacing antibiotics, bacteriophages may become complementary components of precision antimicrobial therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43262583/",
-    "doi": "10.1080/13543776.2026.2785857"
   },
   {
     "id": "43262226",
@@ -811,6 +855,28 @@
     "doi": "10.1080/21505594.2026.2664989"
   },
   {
+    "id": "43265615",
+    "source": "PubMed",
+    "title": "Virus-host interactions influence the persistence of resistance and virulence genes in aquatic microplastic biofilms",
+    "authors": "Liu B et al.",
+    "publishedDate": "2026-12-30",
+    "journal": "Environ Int",
+    "abstract": "Microplastic biofilms (\"plastisphere\") accumulate dense, functionally distinct microbial communities in aquatic environments, raising concern about their role in the persistence and dissemination of antibiotic resistance genes (ARGs) and virulence factor genes (VFGs) relevant to water quality and ecological risk. However, how virus-host interactions within these biofilms influence the distribution of resistance and virulence traits remains poorly understood. Using a 100-day in situ river microcosm deployment of five microplastic polymers, we reconstructed 505 non-redundant metagenome-assembled genomes (nrMAGs) and 3,248 viral operational taxonomic units (vOTUs) to characterise virus-host associations, resistome/virulome profiles, and antiviral defence systems within plastisphere communities. Plastisphere communities were compositionally and functionally distinct from surrounding water and sediment, with elevated ARG abundance, particularly on polyethylene terephthalate (PET) surfaces. We identified 428 virus-host interaction pairs, predominantly involving viruses predicted to have a temperate lifestyle, and found that viral genomes carried auxiliary metabolic genes (AMGs) putatively linked to host metabolic and competitive functions. In a small subset of cases, putative horizontal gene transfer events involving ARGs and VFGs occurred between bacterial hosts sharing viral infections, indicating that viruses may, in specific instances, contribute to resistance gene mobility within biofilm communities; at the same time, hosts associated with viruses showed a negative relationship between antiviral defence system abundance and ARG/VFG carriage, consistent with a potential constraint on this exchange process. Together, these findings indicate that plastisphere biofilms function as ecologically distinct microhabitats in which viral activity and host defence jointly shape the distribution of antibiotic resistance and virulence traits, with implications for how microplastic pollution is factored into the assessment and management of resistance gene dissemination in aquatic systems.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265615/",
+    "doi": "10.1016/j.envint.2026.110691"
+  },
+  {
+    "id": "43264474",
+    "source": "PubMed",
+    "title": "Antibiotic utilization and factors correlated with inappropriate antibiotic treatment in hospitalized infants with community-acquired pneumonia: a single-center retrospective cross-sectional study",
+    "authors": "Li Y et al.",
+    "publishedDate": "2026-12-30",
+    "journal": "Transl Pediatr",
+    "abstract": "Community-acquired pneumonia (CAP) is a leading cause of hospitalization in infants, and inappropriate antibiotic use accelerates antimicrobial resistance. Data from primary care hospitals are scarce. We characterized antibiotic use and identified factors associated with inappropriate prescribing in hospitalized infants with CAP. We retrospectively reviewed 311 infants aged 1-12 months hospitalized with CAP between January 2020 and December 2023. Appropriateness was assessed independently by two senior pediatricians and one clinical pharmacist against the guidelines in force during the study period, across four dimensions: indication, drug selection, route of administration, and treatment duration. Univariate and multivariable logistic regression analyses were performed. All 311 infants received antibiotics; 98.39% intravenously and 97.43% third-generation cephalosporins. Inappropriate use was identified in 106 infants (34.08%), mainly inappropriate drug selection (18.65%), inappropriate duration (17.36%), and use without indication (15.76%). Longer disease duration [odds ratio (OR) 1.256, 95% confidence interval (CI): 1.050-1.503; P=0.01] and abnormal chest radiography (OR 6.476, 95% CI: 1.452-28.880; P=0.01) were independently associated with inappropriate use. Positive sputum culture was associated with lower odds (OR 0.331, 95% CI: 0.178-0.614; P<0.001), an association that likely reflects the evaluation framework and oropharyngeal contamination rather than definitive evidence of bacterial infection. One-third of antibiotic prescriptions for hospitalized infants with CAP in this primary care hospital were inappropriate. Priority interventions are stricter indication control, restriction of intravenous and broad-spectrum therapy, and wider use of rapid etiological testing.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264474/",
+    "doi": "10.21037/tp-2026-1046"
+  },
+  {
     "id": "43262364",
     "source": "PubMed",
     "title": "Inferred microbial antagonism and facilitation shape microbiome diversity and function across natural, agricultural, and mining soils",
@@ -976,6 +1042,28 @@
     "doi": "10.1097/QCO.0000000000001268"
   },
   {
+    "id": "43264786",
+    "source": "PubMed",
+    "title": "Structural Optimization of Photosensitizers for the Inhibition of Gram-Negative K. pneumoniae",
+    "authors": "Arnaut ZA et al.",
+    "publishedDate": "2026-12-29",
+    "journal": "ACS Omega",
+    "abstract": "Antimicrobial resistance has intensified the search for alternative therapies against priority pathogens such asand. Antimicrobial photodynamic therapy (aPDT) is attractive, as it kills microorganisms through multitarget oxidative damage, limiting the development of resistance. The present work optimized and evaluated well-established photosensitizers that are already widely reported in the literature. Herein, six porphyrin-based photosensitizers with distinct charge, amphiphilicity, size, and absorption profiles were tested. Initial screening identified cationic imidazolyl derivatives effective against Gram-negative bacteria. Among them, the dicationic chlorin DIC-2+ showed the highest potency, achieving complete inactivation ofat 10 &#x3bc;M with 20 J/cm, and displayed a 5-log reduction under 10 &#x3bc;M, 60 J/cmagainst the resistant strain. Regarding, DIC-2+ achieved full eradication at 5 &#x3bc;M with 10 J/cm. Photophysical analysis suggested optimal activity at intermediate photostability. These results highlight rational structural modulation of cationic chlorins as promising photosensitizers for aPDT.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264786/",
+    "doi": "10.1021/acsomega.6c05705"
+  },
+  {
+    "id": "43264702",
+    "source": "PubMed",
+    "title": "Computational and Experimental Testing of Natural Products Against Staphylococcus aureus",
+    "authors": "Marbán-González A et al.",
+    "publishedDate": "2026-12-29",
+    "journal": "ACS Omega",
+    "abstract": "Antimicrobial resistance is a major global health challenge, driven by the emergence and spread of bacterial mechanisms that reduce antibiotic effectiveness. Among clinically relevant pathogens, antibiotic-resistantrepresents a significant public health concern. Natural products (NPs), recognized for their structural diversity and antimicrobial properties, represent a potential source of inhibitors of enoyl-acyl carrier protein reductase (FabI), a key enzyme in the type II fatty acid synthesis (FAS-II) pathway involved in bacterial membrane lipid biosynthesis. The Latin American Natural Products Database (LANaPDB) and Natural Products Database of Veracruz, Mexico (NatUV DB) provide chemically diverse collections of NPs that can be explored for potential bioactive compounds. Herein, we present a computational workflow integrating structure- and ligand-based approaches to prioritize NP candidates for experimental evaluation. Experimentally evaluated NPs from two independent research groups revealed limited antibacterial activity for kaurenoic acid, botogenin, and taxoquinone against the testedstrains. Additional analyses of the LANaPDB and NatUV DB collections identified structurally related NPs as candidates for future whole-cell antibacterial evaluation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264702/",
+    "doi": "10.1021/acsomega.6c06382"
+  },
+  {
     "id": "43262740",
     "source": "PubMed",
     "title": "Atrazine reshapes soil-earthworm resistomes and mobilomes and enhances antibiotic resistance dissemination potential",
@@ -1139,6 +1227,17 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43231545/",
     "doi": "10.1073/pnas.2619915123"
+  },
+  {
+    "id": "43265616",
+    "source": "PubMed",
+    "title": "Urban gradients drive microbial community structure in a Metropolitan Park",
+    "authors": "Venegas-Anticoi C et al.",
+    "publishedDate": "2026-12-28",
+    "journal": "Environ Int",
+    "abstract": "Urban green spaces support biodiversity and ecosystem functioning, but their soils and sediments may also act as reservoirs of resistance genes. Microbial and resistance responses to urbanization gradients within cities remain poorly understood. Here, we combined Local Climate Zones (LCZs) derived from remote sensing with long-read metagenomics and genome-resolved analyses to investigate how urban gradients shape microbial community structure and resistance profiles. We collected soil and sediment in the English Garden (Munich, Germany) across four sites spanning three LCZs (compact low-rise, scattered trees, and low plants), along the River Isar, including both stream sides for soil. Beta-diversity analyses revealed strong habitat filtering, with sediment communities clustering by site, whereas soils overlapped. Richness remained stable, whereas evenness varied, with both compact low-rise sites showing similar stream-side differences in soil. We recovered 80 species-level metagenome-assembled genomes (MAGs), including site-specific ammonia-oxidizing archaea near the traffic road and cyanobacteria in residential-area sediments. Metal resistance genes (MRGs) were widespread across habitats and hosts, and some differed even between sites of the same LCZ. Antibiotic resistance genes (ARGs) were scarce and dominated by &#x3b2;-lactam, aminoglycoside and rifamycin genes. Most ARGs, including sul1 and an OXA-1041-like &#x3b2;-lactamase, occurred on unassembled reads, whereas contig-level ARGs spanned many environmental genera. ARG-MRG co-localization was limited to three contigs and one MAG without additional mobile-element genes, providing no evidence of co-selection. Thus, microbial diversity reflected LCZs, whereas resistance functions responded mainly to site. Integrating LCZs with long-read metagenomics provides a framework to link urban gradients, microbial ecology, and resistance determinants within One Health.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265616/",
+    "doi": "10.1016/j.envint.2026.110689"
   },
   {
     "id": "43262926",
@@ -1312,7 +1411,7 @@
     "authors": "Hu Z et al.",
     "publishedDate": "2026-12-28",
     "journal": "Environ Sci Technol",
-    "abstract": "Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43244892/",
     "doi": "10.1021/acs.est.6c10883"
   },
@@ -1323,7 +1422,7 @@
     "authors": "Yuri P et al.",
     "publishedDate": "2026-12-28",
     "journal": "Jpn J Infect Dis",
-    "abstract": "Non-E. coli carbapenem-resistant Gram-negative bacilli (GNB) represent important multidrug-resistant pathogens. This isolate-based study investigated antimicrobial susceptibility, resistance determinants, and virulence profiles of 76 non-E. Coli carbapenem-resistant urinary GNB from Yogyakarta, Indonesia (2019-2021). Antimicrobial susceptibility was tested by broth microdilution, while resistance determinants and selected virulence genes were examined by polymerase chain reaction (PCR) and DNA sequencing. The isolates comprised Acinetobacter baumannii (n = 46), Pseudomonas spp. (n = 20), and Enterobacterales (n = 10). Susceptibility to carbapenems and ciprofloxacin was extremely low, whereas colistin retained the highest activity. Amikacin susceptibility was lower in A. baumannii than in Pseudomonas spp. and Enterobacterales. Carbapenemase gene profiles were species-specific: blaand blawere common in A. baumannii, blain Pseudomonas spp., and blain Enterobacterales. The blagene was also detected in Pseudomonas spp., although its enzymatic activity could not be determined. The mcr-4 gene was detected more frequently than mcr-2, but mcr carriage alone did not fully explain phenotypic colistin resistance. In A. baumannii, bfmS and epsA were detected more frequently in colistin-susceptible/intermediate isolates. These findings highlight the heterogeneity of resistance and virulence profiles among non-E. coli carbapenem-resistant urinary GNB, hence support the value of targeted regional antimicrobial resistance surveillance.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243909/",
     "doi": "10.7883/yoken.JJID.2026.157"
   },
@@ -1356,7 +1455,7 @@
     "authors": "Feng F et al.",
     "publishedDate": "2026-12-27",
     "journal": "Bioresour Technol",
-    "abstract": "Anaerobic treatment of antibiotic-containing organic wastewater must simultaneously attenuate antibiotic residues, maintain methanogenic performance, and limit resistance-associated risks, yet these objectives can be strongly influenced by interactions among reactive materials, organic matrices, and microbial processes. This study combined organic-matrix and sludge-interface experiments, sequential chemical-biological conversion, and semi-continuous operation to elucidate how sulfidated nanoscale zero-valent iron (S-nZVI) coordinates tetracycline (TC) attenuation while sustaining methanogenic performance. Organic matter in the synthetic wastewater markedly inhibited S-nZVI-mediated TC transformation, decreasing TC removal from 89.6% to 55.4%, accompanied by weakened electrochemical reactivity and increased interfacial charge-transfer resistance. In contrast, the sludge interface partially offsets this inhibition, potentially by facilitating localized TC retention and contact with S-nZVI. Sequential experiments further showed that S-nZVI pre-transformation rapidly lowered parent-TC exposure and altered the intermediate pool entering the subsequent biological stage; several TC-derived intermediates were further converted after microbial intervention, while substantial methane production remained dependent on biodegradable co-substrates. During semi-continuous operation at elevated influent TC concentrations, the S-nZVI reactor exhibited approximately 90% TC removal and higher methane production than the CK-with TC reactor. Endpoint microbial and functional-gene profiles were consistent with greater acetoclastic methanogenic potential under S-nZVI-assisted operation. Meanwhile, lower residual TC coincided with lower relative abundances of several TC-related antibiotic resistance genes, integrase- and transposase-associated mobile genetic elements. These findings establish a mechanistic framework linking organic-matrix interference, sludge-interfacial regulation, and chemical-biological complementarity to coordinated contaminant attenuation, sustained methanogenesis, and changes in antibiotic resistance profiles in anaerobic wastewater treatment.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243833/",
     "doi": "10.1016/j.biortech.2026.136574"
   },
@@ -1367,7 +1466,7 @@
     "authors": "Thng C et al.",
     "publishedDate": "2026-12-27",
     "journal": "Clin Microbiol Infect",
-    "abstract": "Gonorrhoea is a major global sexually transmitted infection, with rising incidence and antimicrobial resistance highlighting the need for effective prevention strategies. Observational evidence of cross-protection against Neisseria gonorrhoeae from meningococcal serogroup B vaccines has reinvigorated gonococcal vaccine development, with multiple vaccine candidates now in pre-clinical and clinical development. This review summarises evidence for meningococcal B vaccine cross-protection against gonorrhoea, advances in gonococcal-specific vaccines, and key challenges and priorities for vaccine development and gonorrhoea control. PubMed/MEDLINE, Embase, Scopus, and ClinicalTrials.gov were searched for publications and trials relating to N. gonorrhoeae, vaccination, meningococcal B vaccines, and relevant clinical and observational studies. Observational studies suggest that vaccines containing meningococcal B outer membrane vesicles provide moderate protection against gonorrhoea, supported by evidence of cross-reactive systemic and mucosal immune responses to the four-component meningococcal B (4CMenB) vaccine in animal models and humans. However, recent randomised controlled trials in men at high risk of infection have not demonstrated protection by 4CMenB. Vaccine effectiveness may differ across populations, including those with lower exposure to N. gonorrhoeae. Antigenic variation, immune evasion, limited understanding of protective immunity, and the absence of established correlates of protection remain key barriers to gonococcal vaccine development. Several gonococcal-specific vaccine candidates are now advancing through pre-clinical and clinical development, while ongoing vaccine trials and human challenge studies with 4CMenB may help define protective immune responses and accelerate vaccine evaluation. The role of 4CMenB in gonorrhoea prevention will be informed by ongoing trials in men and women with differing exposure to N. gonorrhoeae, as efficacy may vary according to the population. Future vaccine development should prioritise defining immune correlates of protection, identifying conserved targets, and demonstrating efficacy across diverse populations and infection sites. Vaccination should be integrated with diagnostics, antimicrobial stewardship and surveillance to maximise its contribution to gonorrhoea control.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243822/",
     "doi": "10.1016/j.cmi.2026.12.021"
   },
@@ -1378,7 +1477,7 @@
     "authors": "Zubair A et al.",
     "publishedDate": "2026-12-27",
     "journal": "Microb Pathog",
-    "abstract": "Multidrug-resistant (MDR) bacterial pathogens are one of the most formidable threats to contemporary medicine. The World Health Organization (WHO) has estimated that if AMR is left unchecked, it could kill more than 10 million people each year by 2050 and become the top killer after cancer. For 80 years, classical antibiotics have been the core of infection management. Still, they have become less effective due to enzymatic degradation, over-expression of efflux pumps, target-site modification, and sequestration in biofilms. In this context, the use of monoclonal antibodies (mAbs) has proven to be a fascinating alternative or complementary treatment. In contrast to classical antimicrobials, mAbs act through mechanisms that involve the immune system, neutralization of bacterial virulence factors, disruption of bacterial biofilms, and opsonophagocytic clearance, all without creating the selective pressure that leads to classical antimicrobial resistance. This review provides a history of the science of antibacterial mAbs, clarifies the diversity of mechanisms by which mAbs overcome MDR, describes key clinical and preclinical programs for ESKAPE pathogens, Clostridioides difficile, and Bacillus anthracis, and critically assesses current challenges such as lack of broad activity, high production costs, and immunogenicity. New formats such as bispecific antibodies, antibody-antibiotic conjugates (AACs), and single-domain nanobodies are reviewed, as are synergistic combination approaches to bacteriophage therapy.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243798/",
     "doi": "10.1016/j.micpath.2026.108988"
   },
@@ -1411,7 +1510,7 @@
     "authors": "Qi FY et al.",
     "publishedDate": "2026-12-26",
     "journal": "Environ Pollut",
-    "abstract": "The agricultural soil resistome is of growing concern for the threat it poses to human health. Northeast China is a major grain-producing region, but the spatial patterns of resistome-related health risks in this region and their relationships with geographical factors are still unclear. We characterized the community structure of the agricultural soil resistome in Northeast China across 203 agricultural fields sampled in July and August from 2021 to 2023, and conducted qualitative and quantitative assessments of potential resistome-related health risks. We collected 83 geographical variables covering climatic conditions, soil properties, socioeconomic indicators, land use and agricultural management, and found that mineral fertilizer and pesticide applications were among the main geographical factors associated with potential resistome-related health risks. Using machine learning, we generated, to our knowledge, the first map of potential health risks of the agricultural soil resistome in Northeast China (5 arcmin). Furthermore, a significant positive correlation was observed between the health risk index of the soil resistome and the diversity of potential pathogens in paddy fields (&#x3c1;&#x202f;=&#x202f;0.38, P&#x202f;=&#x202f;0.0086). This association suggests that elevated potential resistome-associated health risks may co-occur with more diverse assemblages of putative pathogens. Overall, these results suggest that intensive agricultural management is a major geographical factor of the potential resistome-related health risk in Northeast China. This study provides a scientific basis for formulating policies to control antibiotic resistance gene pollution of farmland in Northeast China.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243231/",
     "doi": "10.1016/j.envpol.2026.129825"
   },
@@ -1949,7 +2048,7 @@
     "authors": "Fofanah BD et al.",
     "publishedDate": "2026-12-22",
     "journal": "J Infect Public Health",
-    "abstract": "Antimicrobial resistance (AMR) is a major global health threat, and implementation of AMR National Action Plans (AMR-NAPs) remains challenging in low- and middle-income countries (LMICs). This study evaluates the implementation of Sierra Leone's first AMR-NAP (2018-2022). We conducted a national program implementation evaluation using a two-pronged approach combining stakeholder consensus end-term review of the AMR-NAP activities with a 5-year longitudinal analysis of Tracking AMR Country Self-Assessment Survey (TrACSS: 2020-2024). Funding information and completion status of activities were rated using the traffic light system. Objectives and interventions categorised as 'Desired/Optimal' (&#x2265;75%), 'Minimal/Threshold' (50-74%), and 'Undesired/Suboptimal' (<50%), and national AMR capacities were rated using TrACSS indicators (n&#x202f;=&#x202f;44) on a five-point scale (A-E). There was suboptimal implementation of the AMR-NAP in Sierra Leone, with only 48% (n&#x202f;=&#x202f;57/118) of the planned activities completed. The completion rate was highest for objective 1 (AMR Governance, 88% (n&#x202f;=&#x202f;7/8) and lowest for objective 5 (Optimal antimicrobial use, 30% (n&#x202f;=&#x202f;7/23). Only 28% (n&#x202f;=&#x202f;9/32) of its interventions achieved the desired targets, and most interventions were implemented for objectives 1, 2 (AMR Awareness), and 4 (Infection Control). The 5-year TrACSS showed increase in the number of capacities developed across the One Health sectors, especially in 2022 (23%, n&#x202f;=&#x202f;10/44), 2023 (25%, n&#x202f;=&#x202f;11/44), and 2024 (34%, n&#x202f;=&#x202f;15/44), but cumulatively remained suboptimal (19%, n&#x202f;=&#x202f;41/220). Funding constraints persisted; 27/109 (24.8%) fundable activities were fully funded, 24/109 (22.0%) partially, leaving 58/109 (53.2%) unfunded. Our findings likely reflect the operational realities of implementing AMR-NAPs in many LMICs. Sierra Leone's AMR-NAP was ambitious, and substantial funding gaps were observed alongside incomplete implementation of more than half of its activities. Governance improved, but significant gaps remain across other objectives and sectors. Future AMR-NAPs must prioritise realistic context-specific goals and integrate AMR into domestic financing and monitoring frameworks for accountability and sustainability.",
+    "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43243449/",
     "doi": "10.1016/j.jiph.2026.103472"
   },
@@ -2095,104 +2194,5 @@
     "abstract": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225887/",
     "doi": "10.1039/d6ra10409f"
-  },
-  {
-    "id": "43223452",
-    "source": "PubMed",
-    "title": "Rapid diagnostic tests for bacterial infections: what evidence supports routine use? A systematic review and meta-analysis",
-    "authors": "Visentin A et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "Clin Microbiol Infect",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223452/",
-    "doi": "10.1016/j.cmi.2026.12.016"
-  },
-  {
-    "id": "43223363",
-    "source": "PubMed",
-    "title": "An expanded and versatile plasmid toolkit for Myxococcus xanthus",
-    "authors": "Iniesta AA",
-    "publishedDate": "2026-12-21",
-    "journal": "J Microbiol Methods",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223363/",
-    "doi": "10.1016/j.mimet.2026.107811"
-  },
-  {
-    "id": "43223348",
-    "source": "PubMed",
-    "title": "Evaluation of the In Vitro Antimicrobial Activity of Lefamulin Against Community-Acquired Pneumonia Pathogens by Disk Diffusion: A Multicenter Study in China",
-    "authors": "Zhang G et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "J Glob Antimicrob Resist",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223348/",
-    "doi": "10.1016/j.jgar.2026.12.014"
-  },
-  {
-    "id": "43223346",
-    "source": "PubMed",
-    "title": "Phylogenomic relationships and plasmid diversification of OXA-181-producing Klebsiella pneumoniae isolates from Taiwan",
-    "authors": "Chen CM et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "J Glob Antimicrob Resist",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223346/",
-    "doi": "10.1016/j.jgar.2026.12.010"
-  },
-  {
-    "id": "43223335",
-    "source": "PubMed",
-    "title": "Evaluation of safety/tolerability, efficacy, and pharmacokinetics of an inhaled multiphage therapeutic in patients with cystic fibrosis and chronic pulmonary Pseudomonas aeruginosa infection",
-    "authors": "Kolar S et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "Respir Med",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223335/",
-    "doi": "10.1016/j.rmed.2026.109378"
-  },
-  {
-    "id": "43223296",
-    "source": "PubMed",
-    "title": "Temporal trends of hospitalization with a diagnosis of multiple antibiotic resistance in the United States",
-    "authors": "Matsuzaki S et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "Am J Infect Control",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43223296/",
-    "doi": "10.1016/j.ajic.2026.12.011"
-  },
-  {
-    "id": "43222838",
-    "source": "PubMed",
-    "title": "Pragmatic evaluation of the implementation of a multiple-site decontamination protocol in brain-injured patients: A before-and-after study in a French intensive care unit (NeuroMSD)",
-    "authors": "Leclercq T et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "J Crit Care",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43222838/",
-    "doi": "10.1016/j.jcrc.2026.155869"
-  },
-  {
-    "id": "43222672",
-    "source": "PubMed",
-    "title": "Reducing Over-the-Counter Antibiotic Dispensing in Chinese Community Pharmacies: Protocol for a Randomized Controlled Trial",
-    "authors": "Wang J et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "JMIR Res Protoc",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43222672/",
-    "doi": "10.2196/97354"
-  },
-  {
-    "id": "43222641",
-    "source": "PubMed",
-    "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
-    "authors": "Mishra P et al.",
-    "publishedDate": "2026-12-21",
-    "journal": "J Am Chem Soc",
-    "abstract": "",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43222641/",
-    "doi": "10.1021/jacs.6c04842"
   }
 ]
